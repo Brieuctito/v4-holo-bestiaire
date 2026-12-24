@@ -10,3 +10,20 @@ Ce que ça implique pour un usage Instagram / TikTok :
 
 Le détail par espèce (auteur, licence, lien vers la page Commons) est dans `data/photos.json`.
 Avant toute publication, vérifier le lien Commons de la photo utilisée : une licence peut avoir été corrigée depuis.
+
+## Modèles 3D (mode Hologuess)
+- Narval : « Narwhal - animated » par nolanfa, CC BY 4.0, https://sketchfab.com/3d-models/narwhal-animated-509282b5e29d40c9aee278676e5fd3af
+- Fennec : « Fennec Fox » par yanix, CC BY 4.0, https://sketchfab.com/3d-models/fennec-fox-32bdd73dbf4949c28e56fe350d036033
+- Fourmilier : « Anteaters » par iRahulRajput, CC BY 4.0
+- Axolotl : « Axolotl » par varin, CC BY 4.0
+- Ayu : « Ayu Sweetfish » par ffish.asia / floraZia.com, CC0
+- Crocodile du Nil : « Nile Crocodile (Crocodylus niloticus) Animated » par Animal Animator, CC BY 4.0
+- Pangolin : « Pangolins Mammal 3d model free » par iRahulRajput, CC BY 4.0
+- Saïga : « saiga antelope animal 3d model free » par iRahulRajput, CC BY 4.0
+- Esturgeon : « Ship Sturgeon » par GentryHS EAST, CC BY 4.0
+- Oie des neiges : « Snow goose Bird 3d model free » par iRahulRajput, CC BY 4.0
+- Poisson-lune : « Sunfish / Poisson Lune » par Batton, CC BY 4.0
+- Thon rouge : « Tuna Fish » par GoldenZtuff, CC BY 4.0
+- Limule : « Limulus Polyphemus » par APEX UniLaSalle, CC BY-NC-SA 4.0 (usage non commercial uniquement, à retirer si le projet devient payant)
+Modèles allégés (textures retirées, géométrie simplifiée) pour l'affichage holographique.
+three.js : licence MIT (vendor/three/LICENSE).

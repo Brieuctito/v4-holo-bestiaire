@@ -1,0 +1,110 @@
+{
+ "monodon_monoceros": {
+  "file": "models/monodon_monoceros.glb",
+  "anim": "swim",
+  "title": "Narwhal - animated",
+  "author": "nolanfa",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/narwhal-animated-509282b5e29d40c9aee278676e5fd3af",
+  "yaw": 1.57
+ },
+ "vulpes_zerda": {
+  "file": "models/vulpes_zerda.glb",
+  "title": "Fennec Fox",
+  "author": "yanix",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/fennec-fox-32bdd73dbf4949c28e56fe350d036033",
+  "yaw": 0.6
+ },
+ "myrmecophaga_tridactyla": {
+  "file": "models/myrmecophaga_tridactyla.glb",
+  "title": "Anteaters",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 1.57
+ },
+ "ambystoma_mexicanum": {
+  "file": "models/ambystoma_mexicanum.glb",
+  "title": "Axolotl",
+  "author": "varin",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/Varin",
+  "yaw": 0.3
+ },
+ "plecoglossus_altivelis": {
+  "file": "models/plecoglossus_altivelis.glb",
+  "title": "CC0 Ayu Sweetfish",
+  "author": "ffish.asia / floraZia.com",
+  "license": "CC0 1.0",
+  "source": "https://sketchfab.com/ffishAsia-and-floraZia",
+  "yaw": 0
+ },
+ "crocodylus_niloticus": {
+  "file": "models/crocodylus_niloticus.glb",
+  "anim": "Idle_Bask_Gape",
+  "title": "Nile Crocodile (Crocodylus niloticus) Animated",
+  "author": "Animal Animator",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/animalanimator",
+  "yaw": 1.57
+ },
+ "smutsia_temminckii": {
+  "file": "models/smutsia_temminckii.glb",
+  "title": "Pangolins Mammal 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 1.57
+ },
+ "saiga_tatarica": {
+  "file": "models/saiga_tatarica.glb",
+  "title": "saiga antelope animal 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 0.4
+ },
+ "acipenser_nudiventris": {
+  "file": "models/acipenser_nudiventris.glb",
+  "title": "Ship Sturgeon",
+  "author": "GentryHS EAST",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/gentryhsEAST",
+  "yaw": 0.3
+ },
+ "anser_caerulescens": {
+  "file": "models/anser_caerulescens.glb",
+  "title": "Snow goose Bird 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 0.4
+ },
+ "mola_mola": {
+  "file": "models/mola_mola.glb",
+  "title": "Sunfish / Poisson Lune",
+  "author": "Batton",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/batton",
+  "yaw": 1.57
+ },
+ "thunnus_thynnus": {
+  "file": "models/thunnus_thynnus.glb",
+  "anim": "Swim",
+  "title": "Tuna Fish",
+  "author": "GoldenZtuff",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/dhjwdwd",
+  "yaw": 1.57
+ },
+ "limulus_polyphemus": {
+  "file": "models/limulus_polyphemus.glb",
+  "title": "Limulus Polyphemus",
+  "author": "APEX UniLaSalle",
+  "license": "CC BY-NC-SA 4.0",
+  "nc": true,
+  "source": "https://sketchfab.com/apex.unilasalle",
+  "yaw": 0
+ }
+}
