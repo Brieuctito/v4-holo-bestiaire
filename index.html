@@ -340,7 +340,7 @@ input{font:inherit}
 #entry .maxb{right:56px;color:#bfefff;border:1px solid rgba(127,233,255,.3);background:rgba(4,16,22,.6)}
 #codex .maxb{right:14px;top:16px;color:var(--ink-2);border:1px solid rgba(91,70,48,.3);background:rgba(239,227,199,.7)}
 #hgPanel .maxb{right:52px;color:#bfefff;border:1px solid rgba(127,233,255,.3)}
-.maxb .i2{display:none}.max .maxb .i1,body.hgbig #hgPanel .maxb .i1{display:none}.max .maxb .i2,body.hgbig #hgPanel .maxb .i2{display:block}
+.maxb .i2{display:none}#entry .maxb.shrink .i1{display:none}#entry .maxb.shrink .i2{display:block}.max .maxb .i1,body.hgbig #hgPanel .maxb .i1{display:none}.max .maxb .i2,body.hgbig #hgPanel .maxb .i2{display:block}
 
 /* MODE FICHE : la fiche devient l'élément principal, l'hologramme glisse à sa droite */
 #codex{transition:opacity .45s var(--ease),translate .45s var(--ease)}
@@ -403,6 +403,21 @@ body.hgbig #hgPanel{z-index:9}
 .final p b{color:#fff;font-style:normal}.final p small{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.06em;color:var(--rubric);margin-top:4px}
 .final .pbtn[data-act=keep]{background:var(--rubric);border-color:var(--rubric);color:#1b0f02}
 /* ===================== HOLOGUESS ===================== */
+
+/* PORTE-MONNAIE D'ÉCLATS : toujours visible en haut */
+.chip.wallet{display:inline-flex;align-items:center;gap:7px;color:#ffe2a8;border-color:rgba(255,181,71,.55);background:rgba(40,24,6,.55);box-shadow:0 0 16px rgba(255,181,71,.16) inset}
+.chip.wallet .gem{font-size:14px;color:#ffb547;text-shadow:0 0 10px rgba(255,181,71,.8);animation:gemPulse 3.2s ease-in-out infinite}
+.chip.wallet b{font:700 13px/1 var(--mono);color:#fff3d6;min-width:2ch;text-align:right}
+.chip.wallet.bump{animation:bump .6s var(--ease)}
+.chip.wallet.down{animation:walletDown .5s var(--ease)}
+@keyframes gemPulse{50%{opacity:.6;transform:scale(.88)}}
+@keyframes walletDown{30%{transform:translateX(-4px);border-color:#ff6b5a}60%{transform:translateX(3px)}}
+.shardFly{position:fixed;z-index:60;font:700 14px/1 var(--mono);color:#ffcf7a;text-shadow:0 0 12px rgba(255,181,71,.9);pointer-events:none}
+#guessBar .bal{margin-left:auto;align-self:center;font:500 11px/1 var(--mono);letter-spacing:.08em;color:#ffcf7a;white-space:nowrap}
+#guessBar .bal b{color:#fff3d6}
+@media (max-width:860px){.chip.wallet .lbl{display:none}}
+@media (max-width:560px){#topbar{gap:8px}#topbar .chip{padding:9px 10px}#surprise{font-size:0}#surprise::before{content:"✦";font-size:13px;letter-spacing:0}}
+@media (max-width:430px){.brand b{display:none}}
 .chip.holo{display:inline-flex;align-items:center;gap:7px;color:#bff6ff;border-color:rgba(127,233,255,.55);box-shadow:0 0 18px rgba(127,233,255,.18) inset}
 .chip.holo b{font-weight:700;color:var(--rubric)}
 .chip.holo.bump{animation:bump .6s var(--ease)}
@@ -518,8 +533,9 @@ body.hg #entry{visibility:hidden!important}
 <!-- HUD -->
 <div class="hud" id="topbar">
   <div class="brand"><img src="assets/logo.svg" alt=""><div><b>Faune Facts Atlas</b><span data-i="brandsub">Holo-bestiaire · v4</span></div></div>
+  <button class="chip wallet" id="wallet" data-ia="wallet_a"><span class="gem">◈</span><b id="shardN">30</b><span class="lbl" data-i="wallet_l">éclats</span></button>
   <button class="chip gold" id="surprise" data-i="surprise">✦ Surprends-moi</button>
-  <button class="chip holo" id="hgBtn" title=""><span data-i="hg_btn">Hologuess</span><b id="shardN">5</b>◈</button>
+  <button class="chip holo" id="hgBtn" title=""><span data-i="hg_btn">Hologuess</span></button>
   <button class="chip hide-m" id="spinBtn" data-i="spin_on">Rotation : on</button>
   <button class="chip" id="langBtn">EN</button>
   <button class="chip" id="helpBtn" data-ia="help_a">?</button>
@@ -539,7 +555,7 @@ body.hg #entry{visibility:hidden!important}
 </aside>
 
 <article class="hud page" id="entry" aria-live="polite">
-  <button class="maxb" id="maxEntry" data-ia="enlarge" data-tip="enlarge"><svg class="i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><svg class="i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7"/></svg></button>
+  <button class="maxb shrink" id="maxEntry" data-tip="enlarge"><svg class="i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><svg class="i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7"/></svg></button>
   <button class="close" id="closeEntry" data-ia="close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <div class="stamp" id="stamp"></div>
   <div class="scroll" id="entryBody"></div>
@@ -547,7 +563,7 @@ body.hg #entry{visibility:hidden!important}
     <p class="gmsg" id="gMsg" aria-live="polite"></p>
     <div class="final" id="gFinal" hidden><p></p><div class="grow"><button type="button" class="pbtn" data-act="refine"></button><button type="button" class="pbtn ink" data-act="keep"></button></div></div>
     <div class="grow"><input id="gIn" type="text" data-iph="guess_ph" placeholder="Écris son nom…" data-ia="guess_ph"><button class="pbtn ink" type="submit" data-i="guess_go">Valider</button></div>
-    <div class="grow"><button type="button" class="pbtn" id="gHint"><span data-i="hint_b">Indice</span><span class="cost">−1◈</span></button><button type="button" class="pbtn" id="gGive"><span data-i="give">Révéler</span><span class="cost">−3◈</span></button></div>
+    <div class="grow"><button type="button" class="pbtn" id="gHint"><span data-i="hint_b">Indice</span><span class="cost">−1◈</span></button><button type="button" class="pbtn" id="gGive"><span data-i="give">Révéler</span><span class="cost">−3◈</span></button><span class="bal"><span data-i="bal_l">Solde</span> <b class="balN">30</b> ◈</span></div>
   </form>
   <footer>
     <button class="pbtn" id="prevE">←</button>
@@ -631,7 +647,7 @@ const I18N={
   hg_model:"Hologramme 3D : {a} · {l}",hg_model_full:"Hologramme 3D : « {t} » par {a} · {l}",hg_all:"Tu as identifié toutes les projections disponibles. D'autres arrivent.",
   shards:"éclats",shard_tip:"Éclats holographiques : gagne-les en devinant, dépense-les en indices et révélations.",
   broke:"Il te manque {n} éclat(s). Gagne-en en devinant une énigme ou un Hologuess.",
-  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
+  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
   tour:[["La Terre","Fais-la tourner en glissant, zoome à la molette ou en pinçant. Chaque losange est une créature inconnue."],
         ["Le codex","Toutes les créatures que tu as consignées. Touche une ligne pour voler jusqu'à elle. Le bouton ⤢ l'ouvre en grand."],
         ["Hologuess","Seule la silhouette 3D est projetée : devine l'animal. Plus la créature est obscure (◆◆◆), plus elle rapporte d'éclats ◈, que tu dépenses en indices."],
@@ -659,7 +675,7 @@ const I18N={
   hg_model:"3D hologram: {a} · {l}",hg_model_full:"3D hologram: “{t}” by {a} · {l}",hg_all:"You've identified every available projection. More are coming.",
   shards:"shards",shard_tip:"Holographic shards: earn them by guessing, spend them on hints and reveals.",
   broke:"You need {n} more shard(s). Earn some by solving a riddle or a Hologuess.",
-  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
+  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
   tour:[["The Earth","Spin it by dragging, zoom with the wheel or a pinch. Each diamond is an unknown creature."],
         ["The codex","Every creature you have logged. Tap a row to fly to it. The ⤢ button opens it full size."],
         ["Hologuess","Only the 3D silhouette is projected: guess the animal. The more obscure the creature (◆◆◆), the more shards ◈ it earns, to spend on hints."],
@@ -758,7 +774,7 @@ function layout(){
   const halfFree=Math.max(110,Math.min(g[0]-leftPad,W-rightPad-g[0])-22), vert=Math.max(90,(floor-top)/2);
   const base=Math.min(halfFree/1.14,vert*.97,420);
   // mode fiche : l'hologramme quitte le pupitre et se place à droite de la fiche
-  const focus=entryShown&&!mobile&&!document.body.classList.contains('hg');
+  const focus=entryShown&&!entryCompact&&!mobile&&!document.body.classList.contains('hg');
   document.body.classList.toggle('focus',focus);
   focusT+=((focus?1:0)-focusT)*.09;
   const ex=Math.max(24,0)+Math.min(900,W*.6-24), free=W-ex;
@@ -768,7 +784,9 @@ function layout(){
   view.cx=g[0]+((ex+free/2)-g[0])*focusT;
   view.cy=(top+vert+view.rise)+((H/2+6+view.rise)-(top+vert+view.rise))*focusT;
 }
-let focusT=0;
+let focusT=0, entryCompact=false;
+function syncMaxEntry(){const b=document.getElementById('maxEntry');if(!b)return;const k=entryCompact?'enlarge':'shrink';
+  b.setAttribute('aria-label',t(k));b.setAttribute('title',t(k));b.classList.toggle('shrink',!entryCompact);}
 /* sprite lumineux pré-rendu par couleur (évite shadowBlur coûteux) */
 const sprites={};
 function sprite(col){
@@ -1113,6 +1131,7 @@ function setGuess(mys){
   if(mys){hintLvl=0;riddleErr=0;gIn.value='';gMsg.textContent=t('who');if(W>860)setTimeout(()=>{if(mystery)gIn.focus({preventScroll:true});},900);}
 }
 function renderEntry(a,isNew,mys){
+  syncMaxEntry();
   const mask=mys?maskName(a):(x=>x);
   const f=facts(a).map(mask), iu=a.statut_conservation||'NE', col=CAT_COLOR[a.category];
   const [hook,rest]=splitHook(f[0]||''), paras=[rest,...f.slice(1)].filter(Boolean);
@@ -1152,7 +1171,7 @@ function renderEntry(a,isNew,mys){
   else gsap.set(st,{opacity:0});
 }
 function closeEntry(){
-  if(!entryShown)return;if(entry.classList.contains('max'))Panels.closeAll();entryShown=false;selected=null;mystery=null;renderList();
+  if(!entryShown)return;entryCompact=false;syncMaxEntry();if(entry.classList.contains('max'))Panels.closeAll();entryShown=false;selected=null;mystery=null;renderList();
   gsap.to(entry,{scaleY:REDUCED?1:.02,opacity:0,duration:.3,ease:'power2.in',onComplete:()=>entry.style.visibility='hidden'});
 }
 function step(d){if(!selected)return;const pool=ANIMALS.filter(a=>found.has(a.id));const i=pool.indexOf(selected);const n=pool[(i+d+pool.length)%pool.length];if(n)select(n,{fly:true});}
@@ -1364,11 +1383,19 @@ function openBook(){
 const Shards={
   n:(()=>{let v=store.get('shards',30);if(!store.get('boost30',false)){v=Math.max(v,30);store.set('shards',v);store.set('boost30',true);}return v;})(),
   render(bump){const el=document.getElementById('shardN');if(el)el.textContent=this.n;const w=document.getElementById('hgWallet');if(w)w.textContent=this.n+' ◈';
-    if(bump&&!REDUCED){const b=document.getElementById('hgBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');}},
-  add(k){this.n+=k;store.set('shards',this.n);this.render(true);},
+    document.querySelectorAll('.balN').forEach(b=>b.textContent=this.n);
+    if(bump&&!REDUCED){const b=document.getElementById('wallet');const c=bump==='down'?'down':'bump';b.classList.remove('bump','down');void b.offsetWidth;b.classList.add(c);}},
+  // petit « +n ◈ » qui s'envole vers le porte-monnaie
+  fly(k){const w=document.getElementById('wallet');if(!w||REDUCED)return;const r=w.getBoundingClientRect(),d=document.createElement('div');
+    d.className='shardFly';d.textContent=(k>0?'+':'−')+Math.abs(k)+' ◈';if(k<0)d.style.color='#ff9a8a';document.body.appendChild(d);
+    const x0=k>0?innerWidth/2:r.left+r.width/2,y0=k>0?innerHeight*.45:r.bottom+6;
+    gsap.fromTo(d,{left:x0,top:y0,xPercent:-50,opacity:0,scale:k>0?1.4:1},
+      k>0?{left:r.left+r.width/2,top:r.top+r.height/2,opacity:1,scale:.8,duration:.9,ease:'power2.in',onComplete:()=>{d.remove();}}
+         :{top:y0+30,opacity:1,duration:.8,ease:'power1.out',onComplete:()=>gsap.to(d,{opacity:0,duration:.3,onComplete:()=>d.remove()})});},
+  add(k){this.n+=k;store.set('shards',this.n);this.fly(k);if(REDUCED)this.render(true);else setTimeout(()=>this.render(true),850);},
   spend(k,msgEl){if(this.n<k){if(msgEl)msgEl.textContent=t('broke').replace('{n}',k-this.n);
       if(!REDUCED&&msgEl)gsap.fromTo(msgEl,{x:-6},{x:0,duration:.5,ease:'elastic.out(1,.3)'});return false;}
-    this.n-=k;store.set('shards',this.n);this.render(true);return true;}
+    this.n-=k;store.set('shards',this.n);this.fly(-k);this.render('down');return true;}
 };
 
 /* =========================================================================
@@ -1590,7 +1617,8 @@ const Panels=(()=>{
     if(el.id==='codex'&&on)document.getElementById('codex').classList.add('open');
   }
   function closeAll(){document.querySelectorAll('.max').forEach(e=>e.classList.remove('max'));dim.classList.remove('on');}
-  document.getElementById('maxEntry').onclick=()=>set(entry,!entry.classList.contains('max'));
+  // la fiche s'ouvre en grand ; ce bouton la réduit sur le côté (et inversement)
+  document.getElementById('maxEntry').onclick=()=>{entryCompact=!entryCompact;syncMaxEntry();};
   document.getElementById('maxCodex').onclick=e=>{e.stopPropagation();const c=document.getElementById('codex');set(c,!c.classList.contains('max'));};
   dim.onclick=closeAll;
   addEventListener('keydown',e=>{if(e.key==='Escape'&&document.querySelector('.max')){e.stopImmediatePropagation();closeAll();}},true);
@@ -1651,6 +1679,7 @@ tome.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDe
 
 /* ---------- Commandes ---------- */
 document.getElementById('closeEntry').onclick=closeEntry;
+document.getElementById('wallet').onclick=()=>toast(t('wallet_help'));
 document.getElementById('prevE').onclick=()=>step(-1);
 document.getElementById('nextE').onclick=()=>step(1);
 if(document.getElementById('exPost'))document.getElementById('exPost').onclick=()=>exportCard('post');
