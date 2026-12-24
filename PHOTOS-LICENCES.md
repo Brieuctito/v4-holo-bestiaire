@@ -36,3 +36,15 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Baleine à bosse, grand dauphin, hippocampe, poisson-clown, pieuvre commune, squille, saumon atlantique, grand requin-marteau : « Animals Of The Sea » par The WarVet, CC BY 4.0
 Modèles allégés (textures retirées, géométrie simplifiée) pour l'affichage holographique.
 three.js : licence MIT (vendor/three/LICENSE).
+
+## Sons
+
+Bruitages enregistrés (domaine public, Wikimedia Commons, issus de PDSounds), découpés et allégés :
+- `assets/sfx/pages.mp3` et `assets/sfx/pose.mp3` : « Old book » par cori, domaine public. https://commons.wikimedia.org/wiki/File:Old_book.ogg
+- `assets/sfx/page.mp3` : « Turning a page » par planish, domaine public. https://commons.wikimedia.org/wiki/File:Turning_a_page.ogg
+
+Musiques d'ambiance (Pixabay, licence de contenu Pixabay), normalisées et réencodées :
+- `assets/sfx/musique1.mp3` : « The Mountain – Animal Documentary » par The_Mountain, Pixabay (n° 132366).
+- `assets/sfx/musique2.mp3` : « Mystery Mystic Mystical Music » par Monume, Pixabay (n° 636281).
+
+Tous les autres sons (cloches, éclats, projecteur, balayage, ambiance, bougie) sont synthétisés dans le navigateur par le code de l'Atlas.
