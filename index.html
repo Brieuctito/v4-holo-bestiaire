@@ -1157,9 +1157,12 @@ function guessKind(a,g){const G=clean(g);if(G.length<3)return null;
 function precisePattern(a){const n=nm(a).replace(/\(.*?\)/g,'').trim().split(/\s+/);return n.map((w,i)=>i===0?w:[...w].map(c=>/\p{L}/u.test(c)?'_':c).join(' ')).join('   ');}
 function guessWarm(a,g){const gw=clean(g).split(' ');return nameList(a).some(n=>n.split(' ').some(w=>w.length>=4&&!STOP.has(w)&&gw.includes(w)));}
 function maskName(a){const ws=new Set();
-  [a.nom_commun,a.nom_commun_en,(a.nom_scientifique||'').split(' ')[0]].filter(Boolean).forEach(n=>n.replace(/[()'’,]/g,' ').split(/[\s-]+/).forEach(w=>{if(w.length>=4&&!STOP.has(norm(w)))ws.add(w.toLowerCase());}));
+  // on masque le nom, le genre ET tous les alias (ex. « fourmilier » pour le tamanoir), accents ou non
+  [a.nom_commun,a.nom_commun_en,(a.nom_scientifique||'').split(' ')[0],...(a.alias||[]),...(a.exact||[])].filter(Boolean).forEach(n=>n.replace(/[()'’,]/g,' ').split(/[\s-]+/).forEach(w=>{if(w.length>=4&&!STOP.has(norm(w)))ws.add(norm(w));}));
   if(!ws.size)return x=>x;
-  const re=new RegExp('(^|[^\\p{L}])('+[...ws].map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(s|x)?(?=[^\\p{L}]|$)','giu');
+  const AC={a:'[aàâäá]',e:'[eéèêë]',i:'[iîïí]',o:'[oôöó]',u:'[uùûüú]',c:'[cç]',n:'[nñ]'};
+  const pat=w=>[...w.replace(/[.*+?^${}()|[\]\\]/g,'')].map(c=>AC[c]||c).join('');
+  const re=new RegExp('(^|[^\\p{L}])('+[...ws].sort((x,y)=>y.length-x.length).map(pat).join('|')+')(s|x|es)?(?=[^\\p{L}]|$)','giu');
   return x=>(x||'').replace(re,'$1▒▒▒');}
 function pattern(n,l){return n.replace(/\(.*?\)/g,'').trim().split(/\s+/).map(w=>[...w].map((c,i)=>/\p{L}/u.test(c)&&!(i===0||(l>1&&i%2===0))?'_':c).join(' ')).join('   ');}
 function setGuess(mys){
