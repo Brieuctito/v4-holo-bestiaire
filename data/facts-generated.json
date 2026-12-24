@@ -39,7 +39,8 @@
    "question_en": "Why lose your ink where almost nothing hunts you?",
    "source": "https://en.wikipedia.org/wiki/Grimpoteuthis",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Grimpoteuthidae"
   },
   {
    "id": "vampyroteuthis_infernalis",
@@ -72,7 +73,8 @@
    "question_en": "How do you survive where oxygen is almost absent?",
    "source": "https://en.wikipedia.org/wiki/Vampire_squid",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Vampyroteuthidae"
   },
   {
    "id": "phycodurus_eques",
@@ -104,7 +106,8 @@
    "question_en": "Is it better to flee fast or to vanish through camouflage?",
    "source": "https://en.wikipedia.org/wiki/Leafy_seadragon",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Syngnathidae"
   },
   {
    "id": "salpidae",
@@ -137,7 +140,8 @@
    "question_en": "How can a jelly-like animal play a role in the planet's climate?",
    "source": "https://en.wikipedia.org/wiki/Salp",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Salpidae"
   },
   {
    "id": "anoplogaster_cornuta",
@@ -169,7 +173,8 @@
    "question_en": "Why do so many deep-sea animals rise to the surface at night?",
    "source": "https://en.wikipedia.org/wiki/Anoplogaster_cornuta",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Anoplogastridae"
   },
   {
    "id": "bathypterois_grallator",
@@ -201,7 +206,8 @@
    "question_en": "Being both male and female: an advantage or a last resort in the abyssal dark?",
    "source": "https://en.wikipedia.org/wiki/Bathypterois_grallator",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Ipnopidae"
   },
   {
    "id": "condylura_cristata",
@@ -233,7 +239,8 @@
    "question_en": "How do you see the world by touch in 120 milliseconds?",
    "source": "https://en.wikipedia.org/wiki/Star-nosed_mole",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Talpidae"
   },
   {
    "id": "argyroneta_aquatica",
@@ -264,7 +271,8 @@
    "question_en": "How does a spider breathe underwater without gills?",
    "source": "https://en.wikipedia.org/wiki/Diving_bell_spider",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Dictynidae"
   },
   {
    "id": "herpailurus_yagouaroundi",
@@ -297,7 +305,8 @@
    "question_en": "Why do so few cats live in pairs?",
    "source": "https://en.wikipedia.org/wiki/Jaguarundi",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Felidae"
   },
   {
    "id": "pudu_puda",
@@ -327,7 +336,8 @@
    "question_en": "What advantages come with being the world's smallest deer?",
    "source": "https://en.wikipedia.org/wiki/Southern_pudu",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Cervidae"
   },
   {
    "id": "orycteropus_afer",
@@ -359,7 +369,8 @@
    "question_en": "What would happen to the aardvark cucumber if the aardvark disappeared?",
    "source": "https://en.wikipedia.org/wiki/Aardvark",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Orycteropodidae"
   },
   {
    "id": "cuon_alpinus",
@@ -390,7 +401,8 @@
    "question_en": "Why does a wild dog whistle instead of howling like a wolf?",
    "source": "https://en.wikipedia.org/wiki/Dhole",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Canidae"
   },
   {
    "id": "dolichotis_patagonum",
@@ -420,7 +432,8 @@
    "question_en": "Why is lifelong monogamy so rare among rodents?",
    "source": "https://en.wikipedia.org/wiki/Patagonian_mara",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Caviidae"
   },
   {
    "id": "capra_falconeri",
@@ -450,7 +463,8 @@
    "question_en": "Can regulated hunting really save a species?",
    "source": "https://en.wikipedia.org/wiki/Markhor",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Bovidae"
   },
   {
    "id": "speothos_venaticus",
@@ -482,7 +496,8 @@
    "question_en": "What does DNA reveal when looks deceive about animal kinship?",
    "source": "https://en.wikipedia.org/wiki/Bush_dog",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Canidae"
   },
   {
    "id": "proteus_anguinus",
@@ -521,7 +536,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Olm",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Proteidae"
   },
   {
    "id": "milnesium_tardigradum",
@@ -566,7 +582,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Milnesium_tardigradum",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Milnesiidae"
   },
   {
    "id": "daubentonia_madagascariensis",
@@ -605,7 +622,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Aye-aye",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Daubentoniidae"
   },
   {
    "id": "heterocephalus_glaber",
@@ -644,7 +662,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Naked_mole-rat",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Bathyergidae"
   },
   {
    "id": "ornithorhynchus_anatinus",
@@ -683,7 +702,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Platypus",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Ornithorhynchidae"
   },
   {
    "id": "alpheus_pistol",
@@ -726,7 +746,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Alpheus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Alpheidae"
   },
   {
    "id": "brachinus_bombardier",
@@ -771,7 +792,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Brachinus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Carabidae"
   },
   {
    "id": "menura_novaehollandiae",
@@ -810,7 +832,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Superb_lyrebird",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Menuridae"
   },
   {
    "id": "odontodactylus_scyllarus",
@@ -852,7 +875,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Odontodactylus_scyllarus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Odontodactylidae"
   },
   {
    "id": "turritopsis_dohrnii",
@@ -893,7 +917,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Turritopsis_dohrnii",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Oceaniidae"
   },
   {
    "id": "saiga_tatarica",
@@ -936,7 +961,8 @@
     "saiga",
     "saiga antelope"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Bovidae"
   },
   {
    "id": "balaeniceps_rex",
@@ -975,7 +1001,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Shoebill",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Balaenicipitidae"
   },
   {
    "id": "myxine_glutinosa",
@@ -1014,7 +1041,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Myxine_glutinosa",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Myxinidae"
   },
   {
    "id": "cymothoa_exigua",
@@ -1053,7 +1081,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Cymothoa_exigua",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Cymothoidae"
   },
   {
    "id": "moloch_horridus",
@@ -1092,7 +1121,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Thorny_devil",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Agamidae"
   },
   {
    "id": "somniosus_microcephalus",
@@ -1133,7 +1163,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Greenland_shark",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Somniosidae"
   },
   {
    "id": "mellivora_capensis",
@@ -1175,7 +1206,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Honey_badger",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Mustelidae"
   },
   {
    "id": "euperipatoides_velvet",
@@ -1215,7 +1247,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Euperipatoides",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Peripatopsidae"
   },
   {
    "id": "uroplatus_leaftail",
@@ -1254,7 +1287,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Uroplatus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Gekkonidae"
   },
   {
    "id": "casuarius_casuarius",
@@ -1293,7 +1327,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Southern_cassowary",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Casuariidae"
   },
   {
    "id": "glaucus_atlanticus",
@@ -1334,7 +1369,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Glaucus_atlanticus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Glaucidae"
   },
   {
    "id": "myrmecobius_fasciatus",
@@ -1373,7 +1409,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Numbat",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Myrmecobiidae"
   },
   {
    "id": "cryptoprocta_ferox",
@@ -1412,7 +1449,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Fossa_(animal)",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Eupleridae"
   },
   {
    "id": "pseudoryx_nghetinhensis",
@@ -1451,7 +1489,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Saola",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Bovidae"
   },
   {
    "id": "chlamyphorus_truncatus",
@@ -1490,7 +1529,8 @@
    "verifie": true,
    "source": "https://en.wikipedia.org/wiki/Pink_fairy_armadillo",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Chlamyphoridae"
   },
   {
    "id": "vombatus_ursinus",
@@ -1529,7 +1569,8 @@
    "question_en": "Why might cube-shaped droppings be an evolutionary advantage rather than a mere curiosity?",
    "source": "https://en.wikipedia.org/wiki/Common_wombat",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Vombatidae"
   },
   {
    "id": "enhydra_lutris",
@@ -1568,7 +1609,8 @@
    "question_en": "If an otter selects and keeps a specific tool, where does 'culture' begin in animals?",
    "source": "https://en.wikipedia.org/wiki/Sea_otter",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Mustelidae"
   },
   {
    "id": "bradypus_variegatus",
@@ -1605,7 +1647,8 @@
    "question_en": "Why risk your life on the ground each week when you could defecate from the tree?",
    "source": "https://en.wikipedia.org/wiki/Brown-throated_sloth",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Bradypodidae"
   },
   {
    "id": "hippopotamus_amphibius",
@@ -1646,7 +1689,8 @@
    "question_en": "How did such a massive, dangerous animal become so dependent on water?",
    "source": "https://en.wikipedia.org/wiki/Hippopotamus",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Hippopotamidae"
   },
   {
    "id": "limosa_lapponica",
@@ -1687,7 +1731,8 @@
    "question_en": "How does the bird 'know' it has enough reserves for 11 days over open ocean?",
    "source": "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Scolopacidae"
   },
   {
    "id": "opisthocomus_hoazin",
@@ -1726,7 +1771,8 @@
    "question_en": "Are these wing claws an ancestral relic or a recent re-invention?",
    "source": "https://en.wikipedia.org/wiki/Hoatzin",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Opisthocomidae"
   },
   {
    "id": "ptilonorhynchus_violaceus",
@@ -1763,7 +1809,8 @@
    "question_en": "If a bird crafts an illusion to impress, where is the line between instinct and aesthetics?",
    "source": "https://en.wikipedia.org/wiki/Satin_bowerbird",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Ptilonorhynchidae"
   },
   {
    "id": "indicator_indicator",
@@ -1800,7 +1847,8 @@
    "question_en": "How could such a partnership arise between a wild species and humans?",
    "source": "https://en.wikipedia.org/wiki/Greater_honeyguide",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Indicatoridae"
   },
   {
    "id": "toxotes_jaculatrix",
@@ -1841,7 +1889,8 @@
    "question_en": "How does a fish 'grasp' refraction without ever studying optics?",
    "source": "https://en.wikipedia.org/wiki/Banded_archerfish",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Toxotidae"
   },
   {
    "id": "macropinna_microstoma",
@@ -1878,7 +1927,8 @@
    "question_en": "What use is a transparent head in the near-total darkness of the deep?",
    "source": "https://en.wikipedia.org/wiki/Macropinna",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Opisthoproctidae"
   },
   {
    "id": "labroides_dimidiatus",
@@ -1916,7 +1966,8 @@
    "question_en": "Is passing the mirror test enough to claim self-awareness in a fish?",
    "source": "https://en.wikipedia.org/wiki/Bluestreak_cleaner_wrasse",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Labridae"
   },
   {
    "id": "sepia_officinalis",
@@ -1956,7 +2007,8 @@
    "question_en": "How do you mimic colours you may not even perceive?",
    "source": "https://en.wikipedia.org/wiki/Common_cuttlefish",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Sepiidae"
   },
   {
    "id": "pipa_pipa",
@@ -1993,7 +2045,8 @@
    "question_en": "Carrying young under your skin: ultimate protection or hidden vulnerability?",
    "source": "https://en.wikipedia.org/wiki/Common_Surinam_toad",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Pipidae"
   },
   {
    "id": "basiliscus_plumifrons",
@@ -2030,7 +2083,8 @@
    "question_en": "Why does growing bigger make such a spectacular feat harder?",
    "source": "https://en.wikipedia.org/wiki/Plumed_basilisk",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Corytophanidae"
   },
   {
    "id": "atta_cephalotes",
@@ -2067,7 +2121,8 @@
    "question_en": "If ants 'farm' and 'medicate' their crops, what is agriculture, really?",
    "source": "https://en.wikipedia.org/wiki/Atta_cephalotes",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Formicidae"
   },
   {
    "id": "danaus_plexippus",
@@ -2107,7 +2162,8 @@
    "question_en": "How can route information pass across several generations without learning?",
    "source": "https://en.wikipedia.org/wiki/Monarch_butterfly",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Nymphalidae"
   },
   {
    "id": "pharomachrus_mocinno",
@@ -2144,7 +2200,8 @@
    "question_en": "Why does an animal become a national or sacred symbol for a civilisation?",
    "source": "https://en.wikipedia.org/wiki/Resplendent_quetzal",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Trogonidae"
   },
   {
    "id": "phocoena_sinus",
@@ -2181,7 +2238,8 @@
    "question_en": "Can we save a species when its extinction is collateral damage from another trade?",
    "source": "https://en.wikipedia.org/wiki/Vaquita",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Phocoenidae"
   },
   {
    "id": "vultur_gryphus",
@@ -2220,7 +2278,8 @@
    "question_en": "How can such a heavy bird fly for hours while barely spending energy?",
    "source": "https://en.wikipedia.org/wiki/Andean_condor",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Cathartidae"
   },
   {
    "id": "myrmecophaga_tridactyla",
@@ -2265,7 +2324,8 @@
     "fourmilier geant",
     "giant anteater"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Myrmecophagidae"
   },
   {
    "id": "panthera_onca",
@@ -2291,20 +2351,21 @@
    "photo_url": "",
    "photo_credit": "",
    "fun_facts": [
-    "Le jaguar a la morsure la plus puissante des grands félins rapportée à sa taille : il tue d'un coup de crocs à travers le crâne, là où lions et tigres visent la gorge. Excellent nageur, il chasse caïmans et tortues, et son nom viendrait du tupi yaguara, « celui qui tue d'un bond »."
+    "Le jaguar a la morsure la plus puissante des grands félins rapportée à sa taille : il tue d'un coup de crocs à travers le crâne, là où lions et tigres visent la gorge. Excellent nageur, il chasse caïmans et tortues."
    ],
    "fun_facts_en": [
-    "The jaguar has the most powerful bite of the big cats for its size: it kills with a single canine strike through the skull, where lions and tigers go for the throat. A strong swimmer, it hunts caimans and turtles, and its name is said to come from the Tupi yaguara, 'he who kills with one leap'."
+    "The jaguar has the most powerful bite of the big cats for its size: it kills with a single canine strike through the skull, where lions and tigers go for the throat. A strong swimmer, it hunts caimans and turtles."
    ],
-   "fun_fact": "Le jaguar a la morsure la plus puissante des grands félins rapportée à sa taille : il tue d'un coup de crocs à travers le crâne, là où lions et tigres visent la gorge. Excellent nageur, il chasse caïmans et tortues, et son nom viendrait du tupi yaguara, « celui qui tue d'un bond ».",
-   "fun_fact_en": "The jaguar has the most powerful bite of the big cats for its size: it kills with a single canine strike through the skull, where lions and tigers go for the throat. A strong swimmer, it hunts caimans and turtles, and its name is said to come from the Tupi yaguara, 'he who kills with one leap'.",
+   "fun_fact": "Le jaguar a la morsure la plus puissante des grands félins rapportée à sa taille : il tue d'un coup de crocs à travers le crâne, là où lions et tigres visent la gorge. Excellent nageur, il chasse caïmans et tortues.",
+   "fun_fact_en": "The jaguar has the most powerful bite of the big cats for its size: it kills with a single canine strike through the skull, where lions and tigers go for the throat. A strong swimmer, it hunts caimans and turtles.",
    "verifie": true,
    "category": "mammifere",
    "question": "Pourquoi le jaguar vise-t-il le crâne quand les autres félins visent la gorge ?",
    "question_en": "Why does the jaguar target the skull when other cats go for the throat?",
    "source": "https://en.wikipedia.org/wiki/Jaguar",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Felidae"
   },
   {
    "id": "phyllobates_terribilis",
@@ -2341,7 +2402,8 @@
    "question_en": "If the poison comes from diet, what truly 'belongs' to the animal?",
    "source": "https://en.wikipedia.org/wiki/Golden_poison_frog",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Dendrobatidae"
   },
   {
    "id": "eunectes_murinus",
@@ -2378,7 +2440,8 @@
    "question_en": "Suffocating rather than crushing: why is this strategy so effective?",
    "source": "https://en.wikipedia.org/wiki/Green_anaconda",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Boidae"
   },
   {
    "id": "ramphastos_toco",
@@ -2415,7 +2478,8 @@
    "question_en": "One organ for eating, courtship and temperature control: compromise or masterpiece?",
    "source": "https://en.wikipedia.org/wiki/Toco_toucan",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Ramphastidae"
   },
   {
    "id": "mellisuga_helenae",
@@ -2452,7 +2516,8 @@
    "question_en": "What are the physical limits to shrinking a warm-blooded animal?",
    "source": "https://en.wikipedia.org/wiki/Bee_hummingbird",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Trochilidae"
   },
   {
    "id": "aptenodytes_forsteri",
@@ -2490,7 +2555,8 @@
    "question_en": "Why breed in the depths of polar winter rather than in the warm season?",
    "source": "https://en.wikipedia.org/wiki/Emperor_penguin",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Spheniscidae"
   },
   {
    "id": "rangifer_tarandus",
@@ -2531,7 +2597,8 @@
    "question_en": "How can an eye literally change colour to adapt to the season?",
    "source": "https://en.wikipedia.org/wiki/Reindeer",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Cervidae"
   },
   {
    "id": "thaumoctopus_mimicus",
@@ -2570,7 +2637,8 @@
    "question_en": "Choosing which animal to mimic depending on the threat: instinct or decision?",
    "source": "https://en.wikipedia.org/wiki/Mimic_octopus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Octopodidae"
   },
   {
    "id": "hapalochlaena_maculosa",
@@ -2607,7 +2675,8 @@
    "question_en": "Why flash such a visible warning rather than stay hidden?",
    "source": "https://en.wikipedia.org/wiki/Southern_blue-ringed_octopus",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Octopodidae"
   },
   {
    "id": "dermochelys_coriacea",
@@ -2645,7 +2714,8 @@
    "question_en": "How does a 'cold-blooded' reptile keep its body warm in icy water?",
    "source": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Dermochelyidae"
   },
   {
    "id": "rhincodon_typus",
@@ -2684,7 +2754,8 @@
    "question_en": "How does the world's largest fish get by on the tiniest prey?",
    "source": "https://en.wikipedia.org/wiki/Whale_shark",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Rhincodontidae"
   },
   {
    "id": "andrias_japonicus",
@@ -2721,7 +2792,8 @@
    "question_en": "Breathing only through skin: what maximum size does that allow?",
    "source": "https://en.wikipedia.org/wiki/Japanese_giant_salamander",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Cryptobranchidae"
   },
   {
    "id": "carlito_syrichta",
@@ -2758,7 +2830,8 @@
    "question_en": "Huge, fixed eyes: what evolutionary trade-off does that reveal?",
    "source": "https://en.wikipedia.org/wiki/Philippine_tarsier",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Tarsiidae"
   },
   {
    "id": "macrotermes_bellicosus",
@@ -2795,7 +2868,8 @@
    "question_en": "Can a colony-level 'intelligence' exist without any individual thinking it?",
    "source": "https://en.wikipedia.org/wiki/Macrotermes_bellicosus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Termitidae"
   },
   {
    "id": "scarus_parrotfish",
@@ -2833,7 +2907,8 @@
    "question_en": "What if some of the sand on your holiday beach had literally passed through a fish?",
    "source": "https://en.wikipedia.org/wiki/Scarus",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Scaridae"
   },
   {
    "id": "chironex_fleckeri",
@@ -2872,7 +2947,8 @@
    "question_en": "What use are sophisticated eyes to an animal with no central brain?",
    "source": "https://en.wikipedia.org/wiki/Chironex_fleckeri",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Chirodropidae"
   },
   {
    "id": "chrysocyon_brachyurus",
@@ -2911,7 +2987,8 @@
    "question_en": "Why such long legs for an animal that doesn't chase its prey?",
    "source": "https://en.wikipedia.org/wiki/Maned_wolf",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Canidae"
   },
   {
    "id": "tapirus_terrestris",
@@ -2950,7 +3027,8 @@
    "question_en": "What does a forest lose when its main tree-planter disappears?",
    "source": "https://en.wikipedia.org/wiki/South_American_tapir",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Tapiridae"
   },
   {
    "id": "hydrochoerus_hydrochaeris",
@@ -2989,7 +3067,8 @@
    "question_en": "Why do so many species seek the capybara's company?",
    "source": "https://en.wikipedia.org/wiki/Capybara",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Caviidae"
   },
   {
    "id": "desmodus_rotundus",
@@ -3028,7 +3107,8 @@
    "question_en": "If a bat remembers its debts, what does that say about its social memory?",
    "source": "https://en.wikipedia.org/wiki/Common_vampire_bat",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Phyllostomidae"
   },
   {
    "id": "gulo_gulo",
@@ -3069,7 +3149,8 @@
    "question_en": "How can such a small animal dominate predators ten times heavier?",
    "source": "https://en.wikipedia.org/wiki/Wolverine",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Mustelidae"
   },
   {
    "id": "arctictis_binturong",
@@ -3106,7 +3187,8 @@
    "question_en": "What use is such a recognisable scent in the dense canopy?",
    "source": "https://en.wikipedia.org/wiki/Binturong",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Viverridae"
   },
   {
    "id": "sarcophilus_harrisii",
@@ -3143,7 +3225,8 @@
    "question_en": "How can a cancer become contagious between individuals?",
    "source": "https://en.wikipedia.org/wiki/Tasmanian_devil",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Dasyuridae"
   },
   {
    "id": "setonix_brachyurus",
@@ -3180,7 +3263,8 @@
    "question_en": "Is a smile just an anatomical illusion, or does it shape how we treat an animal?",
    "source": "https://en.wikipedia.org/wiki/Quokka",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Macropodidae"
   },
   {
    "id": "balaenoptera_musculus",
@@ -3219,7 +3303,8 @@
    "question_en": "What food can sustain the largest body in the history of life?",
    "source": "https://en.wikipedia.org/wiki/Blue_whale",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Balaenopteridae"
   },
   {
    "id": "physeter_macrocephalus",
@@ -3258,7 +3343,8 @@
    "question_en": "What does a brain six times larger than ours think about, in the silence of the deep?",
    "source": "https://en.wikipedia.org/wiki/Sperm_whale",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Physeteridae"
   },
   {
    "id": "suricata_suricatta",
@@ -3295,7 +3381,8 @@
    "question_en": "An alarm call coded for each danger: is that already a form of language?",
    "source": "https://en.wikipedia.org/wiki/Meerkat",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Herpestidae"
   },
   {
    "id": "vulpes_zerda",
@@ -3335,7 +3422,8 @@
    "alias": [
     "fennec"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Canidae"
   },
   {
    "id": "tachyglossus_aculeatus",
@@ -3372,7 +3460,8 @@
    "question_en": "Laying eggs AND nursing: what does the echidna reveal about the origin of mammals?",
    "source": "https://en.wikipedia.org/wiki/Short-beaked_echidna",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Tachyglossidae"
   },
   {
    "id": "solenodon_paradoxus",
@@ -3409,7 +3498,8 @@
    "question_en": "How did a lineage cross the dinosaur extinction almost unchanged?",
    "source": "https://en.wikipedia.org/wiki/Hispaniolan_solenodon",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Solenodontidae"
   },
   {
    "id": "diomedea_exulans",
@@ -3446,7 +3536,8 @@
    "question_en": "How can a bird sleep and fly at the same time over the ocean?",
    "source": "https://en.wikipedia.org/wiki/Snowy_albatross",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Diomedeidae"
   },
   {
    "id": "sterna_paradisaea",
@@ -3486,7 +3577,8 @@
    "question_en": "Why chase summer at both ends of the planet, at the cost of such a journey?",
    "source": "https://en.wikipedia.org/wiki/Arctic_tern",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Laridae"
   },
   {
    "id": "buceros_bicornis",
@@ -3523,7 +3615,8 @@
    "question_en": "Sealing yourself in on purpose: ultimate protection or risky gamble?",
    "source": "https://en.wikipedia.org/wiki/Great_hornbill",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Bucerotidae"
   },
   {
    "id": "phoenicopterus_roseus",
@@ -3563,7 +3656,8 @@
    "question_en": "Are we too the colour of what we eat?",
    "source": "https://en.wikipedia.org/wiki/Greater_flamingo",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Phoenicopteridae"
   },
   {
    "id": "strigops_habroptilus",
@@ -3600,7 +3694,8 @@
    "question_en": "What does it cost, and what is it worth, to save a species one bird at a time?",
    "source": "https://en.wikipedia.org/wiki/Kākāpō",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Strigopidae"
   },
   {
    "id": "bubo_scandiacus",
@@ -3638,7 +3733,8 @@
    "question_en": "How does a bird 'decide' its clutch size based on food to come?",
    "source": "https://en.wikipedia.org/wiki/Snowy_owl",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Strigidae"
   },
   {
    "id": "alcedo_atthis",
@@ -3676,7 +3772,8 @@
    "question_en": "What can evolution still teach us about designing our machines?",
    "source": "https://en.wikipedia.org/wiki/Common_kingfisher",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Alcedinidae"
   },
   {
    "id": "upupa_epops",
@@ -3717,7 +3814,8 @@
    "question_en": "Can disgust be as effective a weapon as flight?",
    "source": "https://en.wikipedia.org/wiki/Common_hoopoe",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Upupidae"
   },
   {
    "id": "dryocopus_martius",
@@ -3755,7 +3853,8 @@
    "question_en": "Why wouldn't a human brain survive what the woodpecker inflicts on itself daily?",
    "source": "https://en.wikipedia.org/wiki/Black_woodpecker",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Picidae"
   },
   {
    "id": "paradisaea_raggiana",
@@ -3792,7 +3891,8 @@
    "question_en": "Can extreme beauty be a handicap as much as an asset?",
    "source": "https://en.wikipedia.org/wiki/Raggiana_bird-of-paradise",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Paradisaeidae"
   },
   {
    "id": "amphiprion_ocellaris",
@@ -3830,7 +3930,8 @@
    "question_en": "If sex can change with the group, what truly determines it?",
    "source": "https://en.wikipedia.org/wiki/Ocellaris_clownfish",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Pomacentridae"
   },
   {
    "id": "hippocampus_hippocampus",
@@ -3868,7 +3969,8 @@
    "question_en": "What defines each sex's role if even pregnancy can switch sides?",
    "source": "https://en.wikipedia.org/wiki/Short-snouted_seahorse",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Syngnathidae"
   },
   {
    "id": "mobula_birostris",
@@ -3907,7 +4009,8 @@
    "question_en": "A big brain in a fish: what for?",
    "source": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Mobulidae"
   },
   {
    "id": "mola_mola",
@@ -3950,7 +4053,8 @@
     "poisson lune",
     "sunfish"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Molidae"
   },
   {
    "id": "architeuthis_dux",
@@ -3987,7 +4091,8 @@
    "question_en": "What's left to discover about an animal we've almost never seen alive?",
    "source": "https://en.wikipedia.org/wiki/Giant_squid",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Architeuthidae"
   },
   {
    "id": "nautilus_pompilius",
@@ -4025,7 +4130,8 @@
    "question_en": "Why do some life forms almost stop evolving?",
    "source": "https://en.wikipedia.org/wiki/Chambered_nautilus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Nautilidae"
   },
   {
    "id": "limulus_polyphemus",
@@ -4068,7 +4174,8 @@
     "horseshoe crab",
     "limule"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Limulidae"
   },
   {
    "id": "sphyrna_mokarran",
@@ -4107,7 +4214,8 @@
    "question_en": "Such a strange head: a hunting advantage or a hydrodynamic constraint?",
    "source": "https://en.wikipedia.org/wiki/Great_hammerhead",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Sphyrnidae"
   },
   {
    "id": "cetorhinus_maximus",
@@ -4144,7 +4252,8 @@
    "question_en": "How did the gentle giant of the seas become so vulnerable?",
    "source": "https://en.wikipedia.org/wiki/Basking_shark",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Cetorhinidae"
   },
   {
    "id": "electrophorus_electricus",
@@ -4181,7 +4290,8 @@
    "question_en": "How does an animal generate, without harming itself, the electricity that fells its prey?",
    "source": "https://en.wikipedia.org/wiki/Electrophorus_electricus",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Gymnotidae"
   },
   {
    "id": "synanceia_verrucosa",
@@ -4219,7 +4329,8 @@
    "question_en": "Hiding to hunt or to defend: where is the line?",
    "source": "https://en.wikipedia.org/wiki/Synanceia_verrucosa",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Synanceiidae"
   },
   {
    "id": "birgus_latro",
@@ -4257,7 +4368,8 @@
    "question_en": "What does an animal gain, and lose, by leaving the sea for good?",
    "source": "https://en.wikipedia.org/wiki/Coconut_crab",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Coenobitidae"
   },
   {
    "id": "tridacna_gigas",
@@ -4295,7 +4407,8 @@
    "question_en": "Half animal, half solar garden: where does the animal end?",
    "source": "https://en.wikipedia.org/wiki/Giant_clam",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Tridacnidae"
   },
   {
    "id": "varanus_komodoensis",
@@ -4333,7 +4446,8 @@
    "question_en": "Reproducing alone: a survival advantage or a genetic dead end?",
    "source": "https://en.wikipedia.org/wiki/Komodo_dragon",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Varanidae"
   },
   {
    "id": "furcifer_pardalis",
@@ -4370,7 +4484,8 @@
    "question_en": "What if the chameleon changed colour to speak rather than to hide?",
    "source": "https://en.wikipedia.org/wiki/Panther_chameleon",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Chamaeleonidae"
   },
   {
    "id": "ophiophagus_hannah",
@@ -4407,7 +4522,8 @@
    "question_en": "Why does a hunter of snakes have so much to fear in turn?",
    "source": "https://en.wikipedia.org/wiki/King_cobra",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Elapidae"
   },
   {
    "id": "amblyrhynchus_cristatus",
@@ -4444,7 +4560,8 @@
    "question_en": "Shrinking to survive: how far can a body reconfigure itself?",
    "source": "https://en.wikipedia.org/wiki/Marine_iguana",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Iguanidae"
   },
   {
    "id": "conraua_goliath",
@@ -4481,7 +4598,8 @@
    "question_en": "Building a nest of stones: where does animal engineering begin?",
    "source": "https://en.wikipedia.org/wiki/Goliath_frog",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Conrauidae"
   },
   {
    "id": "gavialis_gangeticus",
@@ -4518,7 +4636,8 @@
    "question_en": "Why specialise to the extreme when versatility seems safer?",
    "source": "https://en.wikipedia.org/wiki/Gharial",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Gavialidae"
   },
   {
    "id": "macrochelys_temminckii",
@@ -4555,7 +4674,8 @@
    "question_en": "Fishing with a living lure: instinctive trickery or learned?",
    "source": "https://en.wikipedia.org/wiki/Alligator_snapping_turtle",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Chelydridae"
   },
   {
    "id": "siphonops_annulatus",
@@ -4592,7 +4712,8 @@
    "question_en": "Giving your own skin to eat: how far does parental investment go?",
    "source": "https://en.wikipedia.org/wiki/Siphonops_annulatus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Siphonopidae"
   },
   {
    "id": "apis_mellifera",
@@ -4635,7 +4756,8 @@
    "question_en": "Can a hive be more 'intelligent' than any of its bees?",
    "source": "https://en.wikipedia.org/wiki/Western_honey_bee",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Apidae"
   },
   {
    "id": "magicicada_septendecim",
@@ -4672,7 +4794,8 @@
    "question_en": "Why would a prime number offer a survival advantage?",
    "source": "https://en.wikipedia.org/wiki/Magicicada_septendecim",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Cicadidae"
   },
   {
    "id": "scarabaeus_sacer",
@@ -4710,7 +4833,8 @@
    "question_en": "What's left to understand about an insect that reads the sky to roll straight?",
    "source": "https://en.wikipedia.org/wiki/Scarabaeus_sacer",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Scarabaeidae"
   },
   {
    "id": "conus_geographus",
@@ -4748,7 +4872,8 @@
    "question_en": "How can a deadly poison become a medicine?",
    "source": "https://en.wikipedia.org/wiki/Conus_geographus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Conidae"
   },
   {
    "id": "euphausia_superba",
@@ -4786,7 +4911,8 @@
    "question_en": "What happens to an entire ocean if its smallest link disappears?",
    "source": "https://en.wikipedia.org/wiki/Antarctic_krill",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Euphausiidae"
   },
   {
    "id": "selene_vomer",
@@ -4827,7 +4953,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Lookdown",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Carangidae"
   },
   {
    "id": "breviceps_macrops",
@@ -4867,7 +4994,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Desert_rain_frog",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Brevicipitidae"
   },
   {
    "id": "trichobatrachus_robustus",
@@ -4908,7 +5036,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Hairy_frog",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Arthroleptidae"
   },
   {
    "id": "elysia_marginata",
@@ -4950,7 +5079,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Elysia_marginata",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Plakobranchidae"
   },
   {
    "id": "ampulex_compressa",
@@ -4992,7 +5122,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Emerald_cockroach_wasp",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Ampulicidae"
   },
   {
    "id": "chrysomallon_squamiferum",
@@ -5032,7 +5163,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Scaly-foot_gastropod",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Peltospiridae"
   },
   {
    "id": "lophiomys_imhausi",
@@ -5072,7 +5204,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Maned_rat",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Muridae"
   },
   {
    "id": "pitohui_dichrous",
@@ -5112,7 +5245,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Hooded_pitohui",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Oriolidae"
   },
   {
    "id": "ramisyllis_multicaudata",
@@ -5153,7 +5287,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Ramisyllis_multicaudata",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Syllidae"
   },
   {
    "id": "bipes_biporus",
@@ -5193,7 +5328,8 @@
    ],
    "source": "https://en.wikipedia.org/wiki/Mexican_mole_lizard",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Bipedidae"
   },
   {
    "id": "adineta_vaga",
@@ -5231,7 +5367,8 @@
    "question_en": "Can a lineage last millions of years without sex if it steals other species' genes?",
    "source": "https://en.wikipedia.org/wiki/Adineta",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Adinetidae"
   },
   {
    "id": "lithobates_sylvaticus",
@@ -5269,7 +5406,8 @@
    "question_en": "What really separates death from a complete pause of life?",
    "source": "https://en.wikipedia.org/wiki/Wood_frog",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Ranidae"
   },
   {
    "id": "apus_apus",
@@ -5307,25 +5445,27 @@
    "question_en": "How can a brain sleep without the bird falling out of the sky?",
    "source": "https://en.wikipedia.org/wiki/Common_swift",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Apodidae"
   },
   {
    "id": "carapus_bermudensis",
-   "nom_commun": "Aurin des Bermudes",
+   "nom_commun": "Aurin",
    "nom_commun_en": "Pearlfish",
-   "nom_scientifique": "Carapus bermudensis",
+   "nom_scientifique": "Carapus acus",
    "coord": [
-    32.3,
-    -64.8
+    38.5,
+    15.0
    ],
    "geographie": [
+    "europe",
     "ocean_atlantique"
    ],
    "habitat": [
-    "herbiers et récifs, à l'intérieur des holothuries"
+    "herbiers de posidonie de Méditerranée, à l'intérieur des holothuries"
    ],
    "habitat_en": [
-    "seagrass and reefs, inside sea cucumbers"
+    "Mediterranean seagrass meadows, inside sea cucumbers"
    ],
    "statut_conservation": "NE",
    "photo_url": "",
@@ -5342,9 +5482,17 @@
    "category": "marin",
    "question": "Où passe la frontière entre colocation et parasitisme ?",
    "question_en": "Where is the line between sharing a home and parasitism?",
-   "source": "https://en.wikipedia.org/wiki/Carapidae",
+   "source": "https://en.wikipedia.org/wiki/Carapus_acus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "alias": [
+    "aurin",
+    "poisson perle",
+    "pearlfish",
+    "carapus",
+    "fierasfer"
+   ],
+   "famille": "Carapidae"
   },
   {
    "id": "euplectella_aspergillum",
@@ -5381,7 +5529,8 @@
    "question_en": "What can a brainless sponge teach engineers?",
    "source": "https://en.wikipedia.org/wiki/Venus'_flower_basket",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Euplectellidae"
   },
   {
    "id": "mastophora_bolas",
@@ -5419,7 +5568,8 @@
    "question_en": "Can an animal without language be said to lie?",
    "source": "https://en.wikipedia.org/wiki/Mastophora",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Araneidae"
   },
   {
    "id": "nestor_notabilis",
@@ -5456,7 +5606,8 @@
    "question_en": "Does laughter exist outside mammals?",
    "source": "https://en.wikipedia.org/wiki/Kea",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Strigopidae"
   },
   {
    "id": "macroscelides_proboscideus",
@@ -5493,7 +5644,8 @@
    "question_en": "How much do looks count when classifying life?",
    "source": "https://en.wikipedia.org/wiki/Karoo_round-eared_sengi",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Macroscelididae"
   },
   {
    "id": "cystophora_cristata",
@@ -5531,7 +5683,8 @@
    "question_en": "Why does life on drifting ice push young to grow up so fast?",
    "source": "https://en.wikipedia.org/wiki/Hooded_seal",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Phocidae"
   },
   {
    "id": "bathynomus_giganteus",
@@ -5568,7 +5721,8 @@
    "question_en": "How long can a body live on its reserves?",
    "source": "https://en.wikipedia.org/wiki/Bathynomus_giganteus",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Cirolanidae"
   },
   {
    "id": "urocitellus_parryii",
@@ -5606,7 +5760,8 @@
    "question_en": "Why wake up regularly during hibernation?",
    "source": "https://en.wikipedia.org/wiki/Arctic_ground_squirrel",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Sciuridae"
   },
   {
    "id": "gyps_rueppelli",
@@ -5643,7 +5798,8 @@
    "question_en": "What does an ecosystem lose when its cleaners disappear?",
    "source": "https://en.wikipedia.org/wiki/Rüppell's_vulture",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Accipitridae"
   },
   {
    "id": "phrynosoma_cornutum",
@@ -5680,7 +5836,8 @@
    "question_en": "Why does this weapon work only against some predators?",
    "source": "https://en.wikipedia.org/wiki/Texas_horned_lizard",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Phrynosomatidae"
   },
   {
    "id": "chaenocephalus_aceratus",
@@ -5718,7 +5875,8 @@
    "question_en": "What will become of this fish if the Southern Ocean warms?",
    "source": "https://en.wikipedia.org/wiki/Blackfin_icefish",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Channichthyidae"
   },
   {
    "id": "malurus_cyaneus",
@@ -5755,7 +5913,8 @@
    "question_en": "Can you learn before you are even born?",
    "source": "https://en.wikipedia.org/wiki/Superb_fairywren",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Maluridae"
   },
   {
    "id": "suncus_etruscus",
@@ -5794,7 +5953,8 @@
    "question_en": "Is there a minimum size for being a mammal?",
    "source": "https://en.wikipedia.org/wiki/Etruscan_shrew",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Soricidae"
   },
   {
    "id": "ectophylla_alba",
@@ -5831,7 +5991,8 @@
    "question_en": "How can being white help you hide in a green forest?",
    "source": "https://en.wikipedia.org/wiki/Honduran_white_bat",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Phyllostomidae"
   },
   {
    "id": "plecoglossus_altivelis",
@@ -5876,7 +6037,8 @@
     "poisson sucre",
     "sweetfish"
    ],
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Plecoglossidae"
   },
   {
    "id": "crocodylus_niloticus",
@@ -5919,7 +6081,8 @@
     "crocodile du nil",
     "crocodile"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Crocodylidae"
   },
   {
    "id": "acipenser_nudiventris",
@@ -5965,7 +6128,8 @@
     "ship sturgeon",
     "esturgeon a ventre nu"
    ],
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Acipenseridae"
   },
   {
    "id": "anser_caerulescens",
@@ -6011,7 +6175,8 @@
     "snow goose",
     "goose"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Anatidae"
   },
   {
    "id": "thunnus_thynnus",
@@ -6057,7 +6222,8 @@
     "bluefin tuna",
     "bluefin"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Scombridae"
   },
   {
    "id": "gorilla_gorilla",
@@ -6100,7 +6266,8 @@
     "gorille",
     "gorilla"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Hominidae"
   },
   {
    "id": "giraffa_camelopardalis",
@@ -6143,7 +6310,8 @@
     "girafe",
     "giraffe"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Giraffidae"
   },
   {
    "id": "equus_quagga",
@@ -6187,7 +6355,8 @@
     "zebra",
     "zebre des plaines"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Equidae"
   },
   {
    "id": "pan_troglodytes",
@@ -6233,7 +6402,8 @@
     "chimpanzee",
     "chimp"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Hominidae"
   },
   {
    "id": "ursus_maritimus",
@@ -6278,7 +6448,8 @@
     "ours blanc",
     "polar bear"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Ursidae"
   },
   {
    "id": "canis_lupus",
@@ -6324,7 +6495,8 @@
     "grey wolf",
     "gray wolf"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Canidae"
   },
   {
    "id": "acinonyx_jubatus",
@@ -6367,7 +6539,8 @@
     "guepard",
     "cheetah"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Felidae"
   },
   {
    "id": "ceratotherium_simum",
@@ -6412,7 +6585,8 @@
     "rhino",
     "white rhino"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Rhinocerotidae"
   },
   {
    "id": "camelus_dromedarius",
@@ -6457,7 +6631,8 @@
     "dromedary",
     "dromedary camel"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Camelidae"
   },
   {
    "id": "osphranter_rufus",
@@ -6502,7 +6677,8 @@
     "kangaroo",
     "red kangaroo"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Macropodidae"
   },
   {
    "id": "octopus_vulgaris",
@@ -6549,7 +6725,8 @@
     "pieuvre commune",
     "poulpe commun"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Octopodidae"
   },
   {
    "id": "homarus_americanus",
@@ -6594,7 +6771,8 @@
     "lobster",
     "homard americain"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Nephropidae"
   },
   {
    "id": "zalophus_californianus",
@@ -6640,7 +6818,8 @@
     "otarie de californie",
     "lion de mer"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Otariidae"
   },
   {
    "id": "falco_peregrinus",
@@ -6688,7 +6867,8 @@
     "peregrine",
     "peregrine falcon"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Falconidae"
   },
   {
    "id": "pavo_cristatus",
@@ -6733,7 +6913,8 @@
     "peafowl",
     "paon bleu"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Phasianidae"
   },
   {
    "id": "salmo_salar",
@@ -6779,7 +6960,8 @@
     "salmon",
     "saumon atlantique"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Salmonidae"
   },
   {
    "id": "musca_domestica",
@@ -6825,7 +7007,8 @@
     "fly",
     "mouche domestique"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Muscidae"
   },
   {
    "id": "lampyris_noctiluca",
@@ -6871,7 +7054,8 @@
     "glowworm",
     "lampyre"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Lampyridae"
   },
   {
    "id": "opisthoteuthis",
@@ -6927,7 +7111,8 @@
    "exact": [
     "flapjack",
     "opisthoteuthis"
-   ]
+   ],
+   "famille": "Opisthoteuthidae"
   },
   {
    "id": "pongo_abelii",
@@ -6972,7 +7157,8 @@
     "orangutan",
     "orang outan de sumatra"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Hominidae"
   },
   {
    "id": "canis_simensis",
@@ -7018,7 +7204,8 @@
     "ethiopian wolf",
     "wolf"
    ],
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Canidae"
   },
   {
    "id": "rhinoceros_unicornis",
@@ -7063,7 +7250,8 @@
     "rhinoceros unicorne",
     "greater one horned rhino"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Rhinocerotidae"
   },
   {
    "id": "panthera_tigris",
@@ -7106,7 +7294,8 @@
     "tigre",
     "tiger"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Felidae"
   },
   {
    "id": "ursus_arctos",
@@ -7154,7 +7343,8 @@
     "ours brun",
     "brown bear"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Ursidae"
   },
   {
    "id": "panthera_leo",
@@ -7197,7 +7387,8 @@
    "alias": [
     "lion"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Felidae"
   },
   {
    "id": "struthio_camelus",
@@ -7240,7 +7431,8 @@
     "autruche",
     "ostrich"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Struthionidae"
   },
   {
    "id": "megaptera_novaeangliae",
@@ -7287,7 +7479,8 @@
     "baleine a bosse",
     "humpback"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Balaenopteridae"
   },
   {
    "id": "tursiops_truncatus",
@@ -7335,7 +7528,8 @@
     "bottlenose dolphin",
     "tursiops"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Delphinidae"
   },
   {
    "id": "procyon_lotor",
@@ -7379,7 +7573,8 @@
     "raccoon",
     "racoon"
    ],
-   "niveau": 1
+   "niveau": 1,
+   "famille": "Procyonidae"
   },
   {
    "id": "enteroctopus_dofleini",
@@ -7428,7 +7623,8 @@
     "poulpe geant",
     "giant octopus"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Octopodidae"
   }
  ]
 }

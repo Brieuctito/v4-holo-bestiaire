@@ -261,11 +261,11 @@
   "page": "https://en.wikipedia.org/wiki/Glaucus_atlanticus"
  },
  "myxine_glutinosa": {
-  "artist": "Charles Keith",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:Atlantic_Hagfish_(Myxine_glutinosa).jpg",
-  "page": "https://en.wikipedia.org/wiki/Myxine_glutinosa",
-  "pos": "85% 50%"
+  "artist": "Justin",
+  "license": "CC BY 2.0",
+  "desc": "Myxine faisant un nœud avec son corps, sa technique pour se débarrasser de son propre mucus.",
+  "page": "https://commons.wikimedia.org/wiki/File:Hagfish_knot.jpg",
+  "pos": "78% 50%"
  },
  "odontodactylus_scyllarus": {
   "artist": "Cédric Péneau",
@@ -391,10 +391,11 @@
   "page": "https://en.wikipedia.org/wiki/Jaguar"
  },
  "macropinna_microstoma": {
-  "artist": "auteur inconnu",
-  "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:Barreleye-fish_GoK.jpg",
-  "page": "https://en.wikipedia.org/wiki/Macropinna"
+  "artist": "J. Hlidberg (Jon?), K. and E. Hjørne",
+  "license": "CC BY 4.0",
+  "desc": "Illustration de Macropinna microstoma : la tête transparente laisse voir ses yeux tubulaires verts.",
+  "page": "https://commons.wikimedia.org/wiki/File:Macropinna_microstoma_illustration.png",
+  "pos": "0% 50%"
  },
  "danaus_plexippus": {
   "artist": "Photo by and (c)2007 Derek Ramsey (Ram-Man)",
@@ -993,7 +994,7 @@
  "carapus_bermudensis": {
   "artist": "Etrusko25",
   "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Carapus_acus.jpg",
+  "desc": "Aurin (Carapus acus) sortant d'une holothurie.",
   "page": "https://en.wikipedia.org/wiki/Carapus_acus"
  },
  "elysia_marginata": {

@@ -53,7 +53,8 @@
     "killer whale",
     "orca",
     "orque"
-   ]
+   ],
+   "famille": "Delphinidae"
   },
   {
    "id": "monodon_monoceros",
@@ -91,7 +92,8 @@
     "narval",
     "narwhal"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Monodontidae"
   },
   {
    "id": "dugong_dugon",
@@ -125,7 +127,8 @@
    "question_en": "How could such a slow animal inspire the mermaid myth?",
    "source": "https://en.wikipedia.org/wiki/Dugong",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Dugongidae"
   },
   {
    "id": "loxodonta_africana",
@@ -163,7 +166,8 @@
     "elephant",
     "african bush elephant",
     "elephant de savane"
-   ]
+   ],
+   "famille": "Elephantidae"
   },
   {
    "id": "smutsia_temminckii",
@@ -199,7 +203,8 @@
    "alias": [
     "pangolin"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Manidae"
   },
   {
    "id": "okapia_johnstoni",
@@ -222,15 +227,16 @@
    "statut_conservation": "EN",
    "photo_url": "",
    "photo_credit": "",
-   "fun_fact": "Unique cousin vivant de la girafe, l'okapi possède une langue préhensile bleu-noir d'environ 30 cm, assez longue pour nettoyer ses propres yeux et oreilles. Il est resté inconnu de la science occidentale jusqu'en 1901.",
-   "fun_fact_en": "The giraffe's only living cousin, the okapi has a blue-black prehensile tongue about 30 cm long, long enough to clean its own eyes and ears. It remained unknown to Western science until 1901.",
+   "fun_fact": "Unique cousin vivant de la girafe, l'okapi possède une langue préhensile bleu-noir pouvant atteindre 45 cm, assez longue pour nettoyer ses propres yeux et oreilles. Il est resté inconnu de la science occidentale jusqu'en 1901.",
+   "fun_fact_en": "The giraffe's only living cousin, the okapi has a blue-black prehensile tongue up to 45 cm long, long enough to clean its own eyes and ears. It remained unknown to Western science until 1901.",
    "verifie": true,
    "category": "mammifere",
    "question": "Comment un animal aussi grand a-t-il pu rester inconnu de la science jusqu'en 1901 ?",
    "question_en": "How could such a large animal stay unknown to science until 1901?",
    "source": "https://en.wikipedia.org/wiki/Okapi",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Giraffidae"
   },
   {
    "id": "apteryx_australis",
@@ -261,7 +267,8 @@
    "question_en": "What does the kiwi teach us about what it means to be a bird?",
    "source": "https://en.wikipedia.org/wiki/Southern_brown_kiwi",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Apterygidae"
   },
   {
    "id": "fregata_magnificens",
@@ -296,7 +303,8 @@
    "question_en": "How is sleeping mid-flight possible without crashing?",
    "source": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Fregatidae"
   },
   {
    "id": "harpia_harpyja",
@@ -327,7 +335,8 @@
    "question_en": "What would happen in the forest if the largest raptor disappeared?",
    "source": "https://en.wikipedia.org/wiki/Harpy_eagle",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Accipitridae"
   },
   {
    "id": "sphenodon_punctatus",
@@ -358,7 +367,8 @@
    "question_en": "What can a living fossil reveal about 240 million years of evolution?",
    "source": "https://en.wikipedia.org/wiki/Tuatara",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Sphenodontidae"
   },
   {
    "id": "gekko_gecko",
@@ -391,7 +401,8 @@
    "question_en": "If the gecko sticks without glue, could it inspire new adhesives?",
    "source": "https://en.wikipedia.org/wiki/Tokay_gecko",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Gekkonidae"
   },
   {
    "id": "crocodylus_porosus",
@@ -427,7 +438,8 @@
    "question_en": "How can a reptile cross hundreds of km at sea without really swimming?",
    "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Crocodylidae"
   },
   {
    "id": "eciton_burchellii",
@@ -458,7 +470,8 @@
    "question_en": "A colony built from its own bodies: can we call it a single superorganism?",
    "source": "https://en.wikipedia.org/wiki/Eciton_burchellii",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Formicidae"
   },
   {
    "id": "mantis_religiosa",
@@ -493,7 +506,8 @@
    "question_en": "Why is 3D vision so rare among insects?",
    "source": "https://en.wikipedia.org/wiki/European_mantis",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Mantidae"
   },
   {
    "id": "ambystoma_mexicanum",
@@ -527,7 +541,8 @@
    "alias": [
     "axolotl"
    ],
-   "niveau": 2
+   "niveau": 2,
+   "famille": "Ambystomatidae"
   },
   {
    "id": "hyalinobatrachium_valerioi",
@@ -558,7 +573,8 @@
    "question_en": "What's the point of being transparent when you live at night?",
    "source": "https://en.wikipedia.org/wiki/Hyalinobatrachium_valerioi",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Centrolenidae"
   },
   {
    "id": "chimaera_monstrosa",
@@ -589,7 +605,8 @@
    "question_en": "What does a 400-million-year-old lineage tell us about sharks' ancestors?",
    "source": "https://en.wikipedia.org/wiki/Rabbit_fish",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "famille": "Chimaeridae"
   },
   {
    "id": "melanocetus_johnsonii",
@@ -631,7 +648,8 @@
    ],
    "exact": [
     "melanocetus"
-   ]
+   ],
+   "famille": "Melanocetidae"
   }
  ]
 }

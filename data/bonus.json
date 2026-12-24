@@ -1,0 +1,542 @@
+{
+ "monodon_monoceros": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays vit la majorité des narvals ?",
+    "o": [
+     "Canada",
+     "Groenland",
+     "Norvège",
+     "Russie"
+    ],
+    "w": "La grande majorité vit dans les eaux arctiques canadiennes, en baie de Baffin et en baie d'Hudson."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to most narwhals?",
+    "o": [
+     "Canada",
+     "Greenland",
+     "Norway",
+     "Russia"
+    ],
+    "w": "The vast majority live in Canadian Arctic waters, in Baffin Bay and Hudson Bay."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que détecterait la défense du narval ?",
+    "o": [
+     "La salinité et la température de l'eau",
+     "Le champ magnétique terrestre",
+     "Les ultrasons des orques",
+     "La pression des profondeurs"
+    ],
+    "w": "Cette « corne » est une canine criblée de millions de terminaisons nerveuses : un organe sensoriel."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What might the narwhal's tusk detect?",
+    "o": [
+     "Water salinity and temperature",
+     "Earth's magnetic field",
+     "Orca ultrasound",
+     "Deep-sea pressure"
+    ],
+    "w": "This \"horn\" is a canine tooth packed with millions of nerve endings: a sense organ."
+   }
+  }
+ },
+ "vulpes_zerda": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelle région vit le fennec ?",
+    "o": [
+     "Sahara",
+     "Kalahari",
+     "Désert du Namib",
+     "Corne de l'Afrique"
+    ],
+    "w": "Le fennec est un renard du Sahara. Le Kalahari a d'autres petits renards aux grandes oreilles, d'où le piège."
+   },
+   "en": {
+    "t": "Region",
+    "q": "Where does the fennec fox live?",
+    "o": [
+     "Sahara",
+     "Kalahari",
+     "Namib Desert",
+     "Horn of Africa"
+    ],
+    "w": "The fennec is a Saharan fox. The Kalahari has other small big-eared foxes, hence the trap."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quel record détient le fennec ?",
+    "o": [
+     "Le plus petit canidé du monde",
+     "Le renard le plus rapide",
+     "Le canidé qui vit le plus longtemps",
+     "Le seul renard nocturne"
+    ],
+    "w": "C'est le plus petit canidé, avec les plus grandes oreilles par rapport à son corps."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which record does the fennec hold?",
+    "o": [
+     "The world's smallest canid",
+     "The fastest fox",
+     "The longest-lived canid",
+     "The only nocturnal fox"
+    ],
+    "w": "It is the smallest canid, with the largest ears relative to its body."
+   }
+  }
+ },
+ "myrmecophaga_tridactyla": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays trouve-t-on l'essentiel des tamanoirs ?",
+    "o": [
+     "Brésil",
+     "Colombie",
+     "Venezuela",
+     "Argentine"
+    ],
+    "w": "Le Brésil couvre la plus grande partie de son aire de répartition, du cerrado au Pantanal."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country holds most of the giant anteater's range?",
+    "o": [
+     "Brazil",
+     "Colombia",
+     "Venezuela",
+     "Argentina"
+    ],
+    "w": "Brazil covers most of its range, from the cerrado to the Pantanal."
+   }
+  },
+  "final": {
+   "a": 2,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien de fois par minute sa langue entre-t-elle et sort-elle ?",
+    "o": [
+     "15",
+     "50",
+     "150",
+     "500"
+    ],
+    "w": "Jusqu'à 150 fois par minute, avec une langue collante de 60 cm."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How many times a minute can its tongue flick in and out?",
+    "o": [
+     "15",
+     "50",
+     "150",
+     "500"
+    ],
+    "w": "Up to 150 times a minute, with a sticky 60 cm tongue."
+   }
+  }
+ },
+ "ambystoma_mexicanum": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Lieu",
+    "q": "Où l'axolotl vit-il encore à l'état sauvage ?",
+    "o": [
+     "Canaux de Xochimilco",
+     "Lac Titicaca",
+     "Lac de Pátzcuaro",
+     "Lac Chapala"
+    ],
+    "w": "Il ne survit que dans les canaux de Xochimilco, à Mexico. Le lac de Pátzcuaro abrite une autre espèce d'axolotl."
+   },
+   "en": {
+    "t": "Place",
+    "q": "Where does the axolotl still live in the wild?",
+    "o": [
+     "Xochimilco canals",
+     "Lake Titicaca",
+     "Lake Pátzcuaro",
+     "Lake Chapala"
+    ],
+    "w": "It survives only in the Xochimilco canals of Mexico City. Lake Pátzcuaro is home to a different axolotl species."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qu'est-ce que la néoténie de l'axolotl ?",
+    "o": [
+     "Il garde son apparence de larve toute sa vie",
+     "Il change de sexe avec l'âge",
+     "Il hiberne dans la vase",
+     "Il respire uniquement par la peau"
+    ],
+    "w": "Il reste larvaire à l'âge adulte et garde ses branchies externes."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What is the axolotl's neoteny?",
+    "o": [
+     "It keeps its larval form for life",
+     "It changes sex with age",
+     "It hibernates in the mud",
+     "It breathes only through its skin"
+    ],
+    "w": "It stays larval as an adult and keeps its external gills."
+   }
+  }
+ },
+ "plecoglossus_altivelis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays l'ayu est-il le plus abondant ?",
+    "o": [
+     "Japon",
+     "Chine",
+     "Corée du Sud",
+     "Taïwan"
+    ],
+    "w": "Au Japon, où il est pêché depuis des siècles, notamment avec des cormorans."
+   },
+   "en": {
+    "t": "Country",
+    "q": "In which country is the ayu most abundant?",
+    "o": [
+     "Japan",
+     "China",
+     "South Korea",
+     "Taiwan"
+    ],
+    "w": "In Japan, where it has been fished for centuries, notably with cormorants."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Pourquoi l'appelle-t-on « poisson d'une année » ?",
+    "o": [
+     "La plupart naissent, pondent et meurent en un an",
+     "On ne le pêche qu'un jour par an",
+     "Il remonte la rivière une fois par an",
+     "Il ne se nourrit qu'une saison par an"
+    ],
+    "w": "Son cycle de vie complet tient en une seule année."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Why is it called the \"one-year fish\"?",
+    "o": [
+     "Most are born, spawn and die within a year",
+     "It is fished only one day a year",
+     "It swims upriver once a year",
+     "It feeds only one season a year"
+    ],
+    "w": "Its whole life cycle fits in a single year."
+   }
+  }
+ },
+ "crocodylus_niloticus": {
+  "q1": {
+   "a": 2,
+   "fixed": false,
+   "fr": {
+    "t": "Question inversée",
+    "q": "Dans quel pays n'en trouve-t-on PAS à l'état sauvage ?",
+    "o": [
+     "Madagascar",
+     "Égypte",
+     "Maroc",
+     "Afrique du Sud"
+    ],
+    "w": "Malgré son nom, il vit bien au-delà du Nil : dans toute l'Afrique de l'Est et australe, et à Madagascar. Précision : depuis 2011, les crocodiles d'Afrique de l'Ouest et du centre forment une espèce à part, le crocodile d'Afrique de l'Ouest (Crocodylus suchus). Au Maroc, les derniers crocodiles du Drâa ont disparu au XXe siècle."
+   },
+   "en": {
+    "t": "Reverse question",
+    "q": "In which country is it NOT found in the wild?",
+    "o": [
+     "Madagascar",
+     "Egypt",
+     "Morocco",
+     "South Africa"
+    ],
+    "w": "Despite its name, it lives far beyond the Nile: across East and southern Africa, and in Madagascar. Note: since 2011, the crocodiles of West and Central Africa are recognised as a separate species, the West African crocodile (Crocodylus suchus). In Morocco, the last crocodiles of the Drâa river vanished in the 20th century."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Où a-t-on capturé de jeunes crocodiles du Nil, loin de l'Afrique ?",
+    "o": [
+     "En Floride",
+     "En Australie",
+     "En Inde",
+     "En Espagne"
+    ],
+    "w": "Entre 2000 et 2014, trois ont été capturés dans le sud de la Floride. Leur ADN venait d'Afrique du Sud."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Where were young Nile crocodiles caught, far from Africa?",
+    "o": [
+     "Florida",
+     "Australia",
+     "India",
+     "Spain"
+    ],
+    "w": "Between 2000 and 2014, three were caught in southern Florida. Their DNA traced back to South Africa."
+   }
+  }
+ },
+ "smutsia_temminckii": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelle région vit le pangolin de Temminck ?",
+    "o": [
+     "Afrique de l'Est et australe",
+     "Afrique de l'Ouest",
+     "Afrique du Nord",
+     "Forêts d'Afrique centrale"
+    ],
+    "w": "Il vit dans les savanes d'Afrique de l'Est et australe. D'autres pangolins occupent l'ouest et les forêts du centre."
+   },
+   "en": {
+    "t": "Region",
+    "q": "Where does Temminck's pangolin live?",
+    "o": [
+     "East and southern Africa",
+     "West Africa",
+     "North Africa",
+     "Central African forests"
+    ],
+    "w": "It lives in the savannas of East and southern Africa. Other pangolins live in the west and in the central forests."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment broie-t-il les fourmis sans dents ?",
+    "o": [
+     "Avec du gravier avalé dans son estomac",
+     "Avec ses écailles internes",
+     "Avec une salive qui les dissout",
+     "Avec son palais osseux"
+    ],
+    "w": "Son estomac musclé broie les insectes grâce aux petits cailloux qu'il avale."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How does it grind ants without teeth?",
+    "o": [
+     "With grit swallowed into its stomach",
+     "With internal scales",
+     "With saliva that dissolves them",
+     "With its bony palate"
+    ],
+    "w": "Its muscular stomach grinds insects with the small stones it swallows."
+   }
+  }
+ },
+ "saiga_tatarica": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays vit la quasi-totalité des saïgas ?",
+    "o": [
+     "Kazakhstan",
+     "Mongolie",
+     "Russie",
+     "Ouzbékistan"
+    ],
+    "w": "Plus de 98 % de la population mondiale vit au Kazakhstan."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to almost all saigas?",
+    "o": [
+     "Kazakhstan",
+     "Mongolia",
+     "Russia",
+     "Uzbekistan"
+    ],
+    "w": "Over 98% of the world population lives in Kazakhstan."
+   }
+  },
+  "final": {
+   "a": 2,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "En 2015, combien de saïgas une bactérie a-t-elle tués en quelques jours ?",
+    "o": [
+     "2 000",
+     "20 000",
+     "200 000",
+     "2 millions"
+    ],
+    "w": "Environ 200 000 saïgas sont morts en quelques jours. L'espèce s'en est pourtant remise."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "In 2015, how many saigas did a bacterium kill within days?",
+    "o": [
+     "2,000",
+     "20,000",
+     "200,000",
+     "2 million"
+    ],
+    "w": "About 200,000 saigas died within days. The species still recovered."
+   }
+  }
+ },
+ "acipenser_nudiventris": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Mer",
+    "q": "Dans quelle mer survit-il encore ?",
+    "o": [
+     "Caspienne",
+     "Mer Noire",
+     "Mer d'Aral",
+     "Baltique"
+    ],
+    "w": "Il ne subsiste que dans la Caspienne. Il est éteint dans la mer d'Aral et dans le Danube."
+   },
+   "en": {
+    "t": "Sea",
+    "q": "In which sea does it still survive?",
+    "o": [
+     "Caspian Sea",
+     "Black Sea",
+     "Aral Sea",
+     "Baltic Sea"
+    ],
+    "w": "It survives only in the Caspian. It is extinct in the Aral Sea and the Danube."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qu'est-ce qui a décimé sa population de la mer d'Aral ?",
+    "o": [
+     "Un ver parasite arrivé avec des esturgeons de la Caspienne",
+     "La pêche pour le caviar",
+     "Un virus venu des champs de coton",
+     "Une marée noire"
+    ],
+    "w": "Un ver parasite, Nitzschia sturionis, est arrivé avec des esturgeons introduits. L'assèchement de la mer a fait le reste."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What wiped out its Aral Sea population?",
+    "o": [
+     "A parasitic worm brought by Caspian sturgeons",
+     "Fishing for caviar",
+     "A virus from the cotton fields",
+     "An oil spill"
+    ],
+    "w": "A parasitic worm, Nitzschia sturionis, arrived with introduced sturgeons. The drying of the sea did the rest."
+   }
+  }
+ },
+ "anser_caerulescens": {
+  "q1": {
+   "a": 2,
+   "fixed": false,
+   "fr": {
+    "t": "Migration",
+    "q": "Quelle part de l'année passe-t-elle à migrer ?",
+    "o": [
+     "Un mois",
+     "Trois mois",
+     "Plus de la moitié de l'année",
+     "Toute l'année"
+    ],
+    "w": "Elle passe plus de la moitié de l'année à voyager entre la toundra arctique et ses zones d'hivernage."
+   },
+   "en": {
+    "t": "Migration",
+    "q": "How much of the year does it spend migrating?",
+    "o": [
+     "One month",
+     "Three months",
+     "More than half the year",
+     "All year"
+    ],
+    "w": "It spends more than half the year travelling between the Arctic tundra and its wintering grounds."
+   }
+  },
+  "final": {
+   "a": 2,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "En quelle année a-t-on admis que l'oie « bleue » et l'oie des neiges sont la même espèce ?",
+    "o": [
+     "1883",
+     "1933",
+     "1983",
+     "2013"
+    ],
+    "w": "Ce n'est qu'en 1983 : l'oie « bleue » n'est qu'une forme de couleur de l'oie des neiges."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "In which year were the \"blue goose\" and the snow goose accepted as one species?",
+    "o": [
+     "1883",
+     "1933",
+     "1983",
+     "2013"
+    ],
+    "w": "Only in 1983: the \"blue goose\" is just a colour form of the snow goose."
+   }
+  }
+ }
+}

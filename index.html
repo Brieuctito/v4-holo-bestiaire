@@ -118,7 +118,7 @@ input{font:inherit}
   box-shadow:inset -10px 0 18px rgba(91,70,48,.35)}
 .tome .verso::before{content:"";position:absolute;inset:8% 12%;border:1px solid rgba(91,70,48,.25);
   background:repeating-linear-gradient(180deg,transparent 0 13px,rgba(91,70,48,.12) 13px 14px)}
-.tome .sigil{position:absolute;left:0;top:50%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%) translateZ(2px);border-radius:50%;opacity:0;pointer-events:none;
+.tome .sigil{position:absolute;left:0;top:50%;width:70%;aspect-ratio:1;transform:translate(-50%,-50%) translateZ(14px);border-radius:50%;opacity:0;pointer-events:none;
   background:radial-gradient(circle,rgba(170,245,255,.95) 0 4%,rgba(127,233,255,.45) 12%,rgba(127,233,255,.12) 38%,transparent 62%)}
 .tome .sigil::before,.tome .sigil::after{content:"";position:absolute;border-radius:50%;border:1.5px dashed rgba(127,233,255,.7)}
 .tome .sigil::before{inset:18%;animation:spin 14s linear infinite}
@@ -238,6 +238,7 @@ input{font:inherit}
 .kicker i{width:9px;height:9px;border-radius:50%;background:var(--c)}
 #entry h3{font:800 clamp(28px,3vw,36px)/1.02 var(--serif);margin-top:10px;letter-spacing:-.01em}
 #entry .sci{font:italic 400 19px/1.2 var(--fell);color:var(--ink-2);margin-top:6px}
+#entry .fam{font:500 10.5px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);opacity:.85;margin-top:5px}#entry .fam b{font-weight:600;letter-spacing:.06em;text-transform:none;font-size:12px;color:var(--ink)}
 .plate{position:relative;margin:18px -28px 8px;aspect-ratio:4/5;max-height:62vh;width:calc(100% + 56px);overflow:hidden;background:#0b0f14;isolation:isolate}
 .plate .img{position:absolute;inset:0;background:#141a20 center/cover no-repeat;transform-origin:50% 40%}
 .plate .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,8,11,.55) 0%,transparent 22%,transparent 42%,rgba(6,8,11,.72) 70%,rgba(6,8,11,.94) 100%)}
@@ -418,6 +419,86 @@ body.hgbig #hgPanel{z-index:9}
   #hgWallet{display:none}
   #hgPanel .k{padding-right:44px}
 }
+/* CODEX HOLOGRAPHIQUE : remplace la Terre au-dessus du pupitre */
+#holoCodex{position:fixed;z-index:5;left:50%;top:76px;width:min(900px,64vw);height:var(--hch,62vh);transform:translateX(-50%);color:#bff3ff;mix-blend-mode:screen;transform-origin:50% 100%}
+#holoCodex .hc-in{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:10px;overflow:hidden;
+  background:radial-gradient(120% 90% at 50% 100%,rgba(40,170,210,.22),rgba(8,50,70,.14) 55%,rgba(4,20,30,.06));
+  border:1px solid rgba(127,233,255,.5);box-shadow:0 0 0 1px rgba(127,233,255,.12) inset,0 0 50px rgba(127,233,255,.25) inset,0 0 40px rgba(127,233,255,.18);
+  animation:hcFlicker 6s infinite}
+#holoCodex .hc-in::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:2;background:repeating-linear-gradient(0deg,rgba(127,233,255,.07) 0 1px,transparent 1px 3px)}
+#holoCodex .hc-scan{position:absolute;left:0;right:0;height:90px;top:-90px;pointer-events:none;z-index:3;background:linear-gradient(180deg,transparent,rgba(127,233,255,.16),transparent);animation:hcScan 4.5s linear infinite}
+@keyframes hcScan{to{top:100%}}
+@keyframes hcFlicker{0%,96%,100%{opacity:1}97%{opacity:.78}98%{opacity:.95}99%{opacity:.82}}
+#holoCodex .hc-h{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;padding:18px 22px 10px;border-bottom:1px solid rgba(127,233,255,.25)}
+#holoCodex small{font:500 10px/1 var(--mono);letter-spacing:.24em;color:#7fe9ff;opacity:.85}
+#holoCodex h2{margin:6px 0 0;font:600 26px/1 var(--mono);letter-spacing:.06em;color:#e8fcff;text-shadow:0 0 14px rgba(127,233,255,.8)}
+#holoCodex h2 i{font-style:normal;font-size:15px;opacity:.6;margin:0 6px 0 2px}#holoCodex h2 span[data-i]{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+#holoCodex .hc-tools{display:flex;gap:8px;align-items:center}
+#holoCodex input{width:210px;padding:9px 12px;border-radius:6px;border:1px solid rgba(127,233,255,.4);background:rgba(4,30,40,.5);color:#e8fcff;font:500 12px/1 var(--mono);outline:none}
+#holoCodex input:focus{border-color:#7fe9ff;box-shadow:0 0 12px rgba(127,233,255,.4)}
+#holoCodex .hc-x{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#bff3ff;border:1px solid rgba(127,233,255,.45);background:rgba(4,30,40,.4);cursor:pointer}
+#holoCodex .hc-x svg{width:16px;height:16px}
+#holoCodex .hc-tabs{display:flex;flex-wrap:wrap;gap:6px;padding:10px 22px}
+#holoCodex .hc-tabs button{flex:none;padding:7px 10px;border-radius:5px;border:1px solid rgba(127,233,255,.25);background:none;color:#9fe3f2;font:500 10px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+#holoCodex .hc-tabs button.on{background:rgba(127,233,255,.18);border-color:#7fe9ff;color:#fff;box-shadow:0 0 12px rgba(127,233,255,.35)}
+#holoCodex .hc-tabs .tg{margin-left:auto}
+#holoCodex .hc-grid{flex:1;min-height:0;overflow-y:auto;grid-auto-rows:max-content;padding:6px 22px 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px;align-content:start;scrollbar-width:thin;scrollbar-color:rgba(127,233,255,.4) transparent}
+#holoCodex .card{position:relative;display:flex;flex-direction:column;border-radius:6px;overflow:hidden;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:rgba(4,30,40,.35);cursor:pointer;text-align:left;padding:0;color:inherit;
+  transition:transform .2s var(--ease),box-shadow .2s;opacity:0;animation:hcIn .45s var(--ease) forwards;animation-delay:calc(var(--i)*18ms)}
+@keyframes hcIn{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
+#holoCodex .card:hover{transform:translateY(-3px);box-shadow:0 0 18px color-mix(in srgb,var(--c) 60%,transparent)}
+#holoCodex .card .im{aspect-ratio:1;background:#062430 center/cover;filter:grayscale(1) sepia(1) hue-rotate(150deg) saturate(2.4) brightness(.95) contrast(1.1)}
+#holoCodex .card:hover .im{filter:grayscale(.2) brightness(1.05)}
+#holoCodex .card .lk{aspect-ratio:1;display:grid;place-items:center;font:700 26px/1 var(--mono);color:color-mix(in srgb,var(--c) 70%,#7fe9ff);opacity:.55;
+  background:radial-gradient(circle,rgba(127,233,255,.12),transparent 70%)}
+#holoCodex .card .tx{flex:none;padding:7px 8px 8px}#holoCodex .card .im,#holoCodex .card .lk{flex:none;width:100%}
+#holoCodex .card b{display:block;font:600 11.5px/1.2 var(--mono);color:#e8fcff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#holoCodex .card em{display:flex;justify-content:space-between;font:500 9.5px/1.2 var(--mono);font-style:normal;color:#8fd6e6;margin-top:3px;letter-spacing:.06em}
+#holoCodex .card em u{text-decoration:none;color:var(--c)}
+#holoCodex .card.lock{cursor:pointer;border-style:dashed}
+#holoCodex .hc-empty{grid-column:1/-1;padding:40px 20px;text-align:center;font:500 13px/1.6 var(--mono);color:#9fe3f2}
+body.hcOpen #legend,body.hcOpen #readout{opacity:0!important;pointer-events:none!important}
+body.hcOpen #deskCodex .ring{animation:none;opacity:0}
+/* CODEX RANGÉ DANS LE PUPITRE : tiroir fermé par défaut, ouvert depuis la plaque en laiton */
+#deskCodex{position:fixed;z-index:5;transform:translate(-50%,-50%);display:grid;place-items:center;background:none;border:0;padding:0;cursor:pointer;transition:opacity .4s}
+#deskCodex .pl{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 16px 7px;border-radius:4px;
+  background:linear-gradient(180deg,#c99a4b,#8a5f22 55%,#6b4515);border:1px solid #e8c37a;box-shadow:0 0 0 2px rgba(40,24,6,.7),0 4px 14px rgba(0,0,0,.6),0 0 22px rgba(255,181,71,.25);
+  color:#2a1803;text-shadow:0 1px 0 rgba(255,230,170,.55);transition:transform .25s var(--ease),box-shadow .25s}
+#deskCodex .pl::before,#deskCodex .pl::after{content:"";position:absolute;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:radial-gradient(#f3d58f,#6b4515)}
+#deskCodex .pl::before{left:5px}#deskCodex .pl::after{right:5px}
+#deskCodex small{font:700 11px/1 var(--mono);letter-spacing:.32em;text-transform:uppercase;padding-left:.32em}
+#deskCodex b{font:600 10px/1 var(--mono);letter-spacing:.08em;opacity:.8}#deskCodex b i{font-style:normal}
+#deskCodex .ring{position:absolute;inset:-8px -10px;border-radius:8px;border:1px solid rgba(255,181,71,.6);animation:deskPulse 2.8s ease-out infinite;pointer-events:none}
+@keyframes deskPulse{0%{opacity:.8;transform:scale(.92)}70%,100%{opacity:0;transform:scale(1.18)}}
+#deskCodex:hover .pl,#deskCodex:focus-visible .pl{transform:translateY(-2px);box-shadow:0 0 0 2px rgba(40,24,6,.7),0 8px 20px rgba(0,0,0,.6),0 0 30px rgba(255,181,71,.55)}
+body.codexDrawer #deskCodex .ring{animation:none;opacity:0}
+body.codexDrawer #deskCodex .pl{transform:translateY(2px);filter:brightness(1.15)}
+body.focus #deskCodex,body.hg #deskCodex{opacity:0!important;pointer-events:none!important}
+#codexHead .close{position:absolute;top:12px;right:56px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--ink,#d8f6ff);background:rgba(127,233,255,.06);border:1px solid rgba(127,233,255,.25);cursor:pointer;z-index:3}
+#codexHead .close svg{width:16px;height:16px}
+@media (min-width:861px){
+  body:not(.codexDrawer) #codex:not(.max){opacity:0!important;translate:-70px 0;pointer-events:none!important}
+}
+@media (max-width:860px){#deskCodex,#codexHead .close{display:none}}
+/* BONUS HOLOGUESS : pays, UICN, question finale */
+#hgPanel .bonus{margin:6px 0 12px;padding:12px 12px 10px;border-radius:8px;border:1px solid rgba(255,181,71,.4);background:linear-gradient(160deg,rgba(255,181,71,.08),rgba(127,233,255,.04))}
+#hgPanel .bonus .bh{display:flex;justify-content:space-between;align-items:center;font:600 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#ffcf7a;margin-bottom:8px}
+#hgPanel .bonus .bh b{color:#fff3d6;letter-spacing:.06em}
+#hgPanel .bonus .dots{display:flex;gap:4px}#hgPanel .bonus .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18)}
+#hgPanel .bonus .dots i.ok{background:#5fe3a1}#hgPanel .bonus .dots i.ko{background:#ff7b6b}#hgPanel .bonus .dots i.cur{background:#ffcf7a;box-shadow:0 0 6px #ffcf7a}
+#hgPanel .bonus .bq{margin:0 0 9px;font:500 14px/1.35 var(--serif,Georgia);color:#eafcff}
+#hgPanel .bonus .bo{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#hgPanel .bonus .bo.fixed{grid-template-columns:1fr}
+#hgPanel .bonus .bo button{padding:8px 9px;border-radius:6px;border:1px solid rgba(127,233,255,.3);background:rgba(4,30,40,.45);color:#d6f6ff;font:500 11.5px/1.25 var(--mono);text-align:left;cursor:pointer;transition:background .2s,border-color .2s}
+#hgPanel .bonus .bo button:hover:not(:disabled){border-color:#7fe9ff;background:rgba(127,233,255,.12)}
+#hgPanel .bonus .bo button:disabled{cursor:default;opacity:.55}
+#hgPanel .bonus .bo button.ok{opacity:1;border-color:#5fe3a1;background:rgba(95,227,161,.18);color:#eafff3}
+#hgPanel .bonus .bo button.ko{opacity:1;border-color:#ff7b6b;background:rgba(255,123,107,.16)}
+#hgPanel .bonus .bw{margin:9px 0 0;font:400 12px/1.45 var(--mono);color:#a9dbe7}
+#hgPanel .bonus .bw b{color:#fff}
+#hgPanel .bonus .bn{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+#hgPanel .bonus .skip{background:none;border:0;color:#8fc9d6;font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#hgPanel .bonus .sum{font:500 12.5px/1.5 var(--mono);color:#eafcff}#hgPanel .bonus .sum b{color:#ffcf7a}
 /* panneau de volume */
 #sndPop{position:fixed;z-index:30;width:250px;padding:14px 16px 12px;border-radius:12px;background:linear-gradient(160deg,rgba(10,34,44,.96),rgba(4,14,20,.97));
   border:1px solid rgba(127,233,255,.35);box-shadow:0 18px 50px rgba(0,0,0,.6);color:#d6f6ff;font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase}
@@ -570,8 +651,20 @@ body.hg #entry{visibility:hidden!important}
   <button class="chip" id="helpBtn" data-ia="help_a">?</button>
 </div>
 
+<button class="hud" id="deskCodex" data-p="540,700,150" aria-label="Codex"><span class="ring"></span><span class="pl"><small>Codex</small><b><i id="deskN">0</i>/<i id="deskT">206</i></b></span></button>
+<section id="holoCodex" aria-label="Codex holographique" hidden>
+  <div class="hc-in">
+    <header class="hc-h">
+      <div><small>CODEX · <span data-i="hc_sub">Archives holographiques</span></small><h2><b id="hcN">0</b><i>/<span id="hcT">206</span></i> <span data-i="hc_found">découvertes</span></h2></div>
+      <div class="hc-tools"><input id="hcQ" type="search" autocomplete="off" data-iph="search" placeholder="Chercher…"><button class="hc-x" id="hcClose" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    </header>
+    <nav class="hc-tabs" id="hcTabs"></nav>
+    <div class="hc-grid" id="hcGrid"></div>
+  </div>
+  <i class="hc-scan"></i>
+</section>
 <aside class="hud page" id="codex" aria-label="Codex">
-  <header id="codexHead"><button class="maxb" id="maxCodex" data-ia="enlarge"><svg class="i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><svg class="i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7"/></svg></button>
+  <header id="codexHead"><button class="close" id="closeCodex" aria-label="Fermer le codex"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button class="maxb" id="maxCodex" data-ia="enlarge"><svg class="i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg><svg class="i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7"/></svg></button>
     <h2>Codex <em data-i="codex_sub">Les créatures que tu as consignées</em></h2>
     <div class="prog"><div class="txt"><span data-i="logged">Consignées</span><span><b id="progN">0</b> / <span id="progT">171</span></span></div><div class="bar"><i id="progBar"></i></div></div>
   </header>
@@ -629,6 +722,7 @@ body.hg #entry{visibility:hidden!important}
     <h3 id="hgName"></h3>
     <p class="lead" id="hgSci"></p>
     <p class="gain" id="hgGain"></p>
+    <div class="bonus" id="hgBonus" hidden></div>
     <div class="auto" id="hgAuto"><i id="hgAutoBar"></i><span id="hgAutoTxt"></span></div>
     <label class="autochk"><input type="checkbox" id="hgAutoChk"><span data-i="hg_auto">Ouvrir la fiche automatiquement</span></label>
     <div class="row"><button class="pbtn ink" id="hgOpen" type="button" data-i="hg_open">Voir la fiche</button><button class="pbtn" id="hgNext" type="button" data-i="hg_next">Projection suivante</button></div>
@@ -670,7 +764,7 @@ const I18N={
   open:"Ouvrir le bestiaire",hint:"ou appuie sur Entrée",brandsub:"Holo-bestiaire",surprise:"✦ Surprends-moi",spin_on:"Rotation : on",spin_off:"Rotation : off",
   codex_sub:"Les créatures que tu as consignées",logged:"Consignées",search:"Chercher une créature, un lieu…",all:"Tout",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"Comment explorer",ok:"Compris",
-  help:["<b>Éclats ◈</b> : une énigme rapporte 2, 4 ou 6 selon le niveau (◆ à ◆◆◆), un Hologuess 4, 6 ou 9. <b>Parfait</b> (réponse précise, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1, une réponse générale aussi.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
+  help:["<b>Éclats ◈</b> : une réponse exacte rapporte le double d'une réponse générale. Énigme : 4, 6 ou 8 selon le niveau (◆ à ◆◆◆), la moitié si la réponse est générale. Hologuess : 6, 8 ou 10. <b>Parfait</b> (réponse exacte, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
   unknown:"Créature inconnue",touch:"Touche pour deviner son nom",who:"Qui suis-je ? Lis la légende et écris mon nom.",guess_ph:"Écris son nom…",guess_go:"Valider",hint_b:"Indice",give:"Révéler",riddle_sub:"Créature à identifier",nope:"Ce n'est pas ça. Relis la légende.",warm:"Tu chauffes : un mot est juste.",hint1:"Indice : ",short:"Écris au moins 3 lettres.",hidden:"Une créature se cache ici. Touche le losange pour la consigner.",
   newentry:"Nouvelle<br>entrée<br>consignée",q:"Pour aller plus loin",warn:"Fiche en cours de vérification scientifique.",checked:"Fiche vérifiée en décembre 2026",src:"source",
   photo:"Planche",nophoto:"Aucune planche libre trouvée pour cette créature.",loadphoto:"La planche se dessine…",didyou:"Le savais-tu ?",
@@ -684,13 +778,13 @@ const I18N={
   hg_model:"Hologramme 3D : {a} · {l}",hg_model_full:"Hologramme 3D : « {t} » par {a} · {l}",hg_all:"Tu as identifié toutes les projections disponibles. D'autres arrivent.",
   shards:"éclats",shard_tip:"Éclats holographiques : gagne-les en devinant, dépense-les en indices et révélations.",
   broke:"Il te manque {n} éclat(s). Gagne-en en devinant une énigme ou un Hologuess.",
-  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",snd_on:"Activer le son",snd_off:"Couper le son",mus_on:"Activer la musique",mus_off:"Couper la musique",snd_t:"Son",vol_sfx:"Effets",vol_mus:"Musique",hg_auto:"Ouvrir la fiche automatiquement",hg_opening:"Ouverture de la fiche…",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
+  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",snd_on:"Activer le son",snd_off:"Couper le son",mus_on:"Activer la musique",mus_off:"Couper la musique",snd_t:"Son",b_lbl:"Bonus",b_next:"Suivant",b_end:"Terminer",b_skip:"Passer les bonus",b_iucn_t:"Statut UICN",b_iucn_q:"Quel est son statut sur la liste rouge de l'UICN ?",b_iucn_w:"Son statut UICN est : {s}.",b_sum:"Bonus : <b>{ok}/{n}</b> bonnes réponses",b_perfect:"Série parfaite : <b>+1 ◈</b>",b_ok:"Bonne réponse !",b_ko:"Raté.",family:"Famille",hc_sub:"Archives holographiques",hc_found:"découvertes",hc_all:"Tout",hc_mine:"Mes découvertes",hc_every:"Toutes les créatures",hc_none:"Aucune découverte pour l'instant. Résous une énigme sur la Terre ou lance Hologuess : chaque créature trouvée s'archive ici.",hc_lock:"Inconnue",vol_sfx:"Effets",vol_mus:"Musique",hg_auto:"Ouvrir la fiche automatiquement",hg_opening:"Ouverture de la fiche…",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
   tour:[["La Terre","Fais-la tourner en glissant, zoome à la molette ou en pinçant. Chaque losange est une créature inconnue."],
-        ["Le codex","Toutes les créatures que tu as consignées. Touche une ligne pour voler jusqu'à elle. Le bouton ⤢ l'ouvre en grand."],
+        ["Le codex","Tes découvertes sont archivées dans le pupitre. Touche la plaque Codex : la Terre laisse place aux archives holographiques, où chaque carte ouvre sa fiche."],
         ["Hologuess","Seule la silhouette 3D est projetée : devine l'animal. Plus la créature est obscure (◆◆◆), plus elle rapporte d'éclats ◈, que tu dépenses en indices."],
         ["Surprends-moi","Pas d'idée ? Une créature inconnue tirée au hasard, à identifier en lisant sa légende."]],
   empty_hint:"<b>Par où commencer ?</b> Touche un losange sur la Terre, lance <b>✦ Surprends-moi</b> ou un <b>Hologuess</b>.",
-  lvl:{1:"Connu",2:"Intermédiaire",3:"Obscur"},lvl_t:"Plus la créature est obscure, plus elle rapporte d'éclats",final_q:"« {g} », c'est ta réponse finale ?",final_hint:"Attention, réponse générale : −{n} ◈. La fiche sera quand même débloquée. Pour le gain complet, précise :",final_refine:"Préciser l'espèce",final_keep:"Valider ainsi",final_which:"Quelle espèce exactement ?",win_precise:"Réponse précise : +{n} ◈",win_general:"Réponse générale validée : +{n} ◈",hg_gain_precise:"Précis ! +{n} éclats",hg_zero:"Réponse générale : fiche débloquée, sans éclat",sc_base:"base",sc_perfect:"parfait",sc_err:"erreurs",sc_general:"générale",win_perfect:"Parfait ! +{n} ◈",hg_perfect:"Parfait ! +{n} éclats",hg_gain_general:"Réponse générale : +{n} éclats",nudge_diamond:"Touche un losange",nudge_guess:"Écris son nom ici",holo3d:"◈ 3D",
+  lvl:{1:"Connu",2:"Intermédiaire",3:"Obscur"},lvl_t:"Plus la créature est obscure, plus elle rapporte d'éclats",final_q:"« {g} », c'est ta réponse finale ?",final_hint:"Attention, réponse générale : seulement {n} ◈ au lieu de {m}. La fiche sera quand même débloquée. Pour le gain complet, précise :",final_refine:"Préciser l'espèce",final_keep:"Valider ainsi",final_which:"Quelle espèce exactement ?",win_precise:"Réponse précise : +{n} ◈",win_general:"Réponse générale validée : +{n} ◈",hg_gain_precise:"Précis ! +{n} éclats",hg_zero:"Réponse générale : fiche débloquée, sans éclat",sc_base:"base",sc_perfect:"parfait",sc_err:"erreurs",sc_general:"générale",sc_half:"moitié",win_perfect:"Parfait ! +{n} ◈",hg_perfect:"Parfait ! +{n} éclats",hg_gain_general:"Réponse générale : +{n} éclats",nudge_diamond:"Touche un losange",nudge_guess:"Écris son nom ici",holo3d:"◈ 3D",
   cats:{mammifere:"Mammifères",oiseau:"Oiseaux",marin:"Vie marine",reptile_amphibien:"Reptiles & amphibiens",insecte:"Insectes & invertébrés"},
   iucn:{LC:"Préoccupation mineure",NT:"Quasi menacé",VU:"Vulnérable",EN:"En danger",CR:"En danger critique",DD:"Données insuffisantes",NE:"Non évalué"},
   reg:{ocean_pacifique:"Océan Pacifique",amerique_sud:"Amérique du Sud",ocean_indien:"Océan Indien",ocean_atlantique:"Océan Atlantique",afrique:"Afrique",asie:"Asie",oceanie:"Océanie",europe:"Europe",amerique_nord:"Amérique du Nord",ocean_austral:"Océan Austral",arctique:"Arctique",ocean_arctique:"Océan Arctique",antarctique:"Antarctique"}},
@@ -698,7 +792,7 @@ const I18N={
   open:"Open the bestiary",hint:"or press Enter",brandsub:"Holo-bestiary",surprise:"✦ Surprise me",spin_on:"Spin: on",spin_off:"Spin: off",
   codex_sub:"The creatures you have logged",logged:"Logged",search:"Search a creature, a place…",all:"All",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"How to explore",ok:"Got it",
-  help:["<b>Shards ◈</b>: a riddle earns 2, 4 or 6 by level (◆ to ◆◆◆), a Hologuess 4, 6 or 9. <b>Perfect</b> (precise, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1, so does a general answer.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
+  help:["<b>Shards ◈</b>: an exact answer earns twice a general one. Riddle: 4, 6 or 8 by level (◆ to ◆◆◆), half for a general answer. Hologuess: 6, 8 or 10. <b>Perfect</b> (exact, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
   unknown:"Unknown creature",touch:"Tap to guess its name",who:"Who am I? Read the legend and type my name.",guess_ph:"Type its name…",guess_go:"Check",hint_b:"Hint",give:"Reveal",riddle_sub:"Creature to identify",nope:"Not quite. Read the legend again.",warm:"Getting warm: one word is right.",hint1:"Hint: ",short:"Type at least 3 letters.",hidden:"A creature hides here. Tap the diamond to log it.",
   newentry:"New<br>entry<br>logged",q:"Go further",warn:"Entry under scientific review.",checked:"Entry checked in December 2026",src:"source",
   photo:"Plate",nophoto:"No free plate found for this creature.",loadphoto:"The plate is being drawn…",didyou:"Did you know?",
@@ -712,13 +806,13 @@ const I18N={
   hg_model:"3D hologram: {a} · {l}",hg_model_full:"3D hologram: “{t}” by {a} · {l}",hg_all:"You've identified every available projection. More are coming.",
   shards:"shards",shard_tip:"Holographic shards: earn them by guessing, spend them on hints and reveals.",
   broke:"You need {n} more shard(s). Earn some by solving a riddle or a Hologuess.",
-  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",snd_on:"Turn sound on",snd_off:"Mute",mus_on:"Turn music on",mus_off:"Turn music off",snd_t:"Sound",vol_sfx:"Effects",vol_mus:"Music",hg_auto:"Open the entry automatically",hg_opening:"Opening the entry…",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
+  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",snd_on:"Turn sound on",snd_off:"Mute",mus_on:"Turn music on",mus_off:"Turn music off",snd_t:"Sound",b_lbl:"Bonus",b_next:"Next",b_end:"Finish",b_skip:"Skip bonus",b_iucn_t:"IUCN status",b_iucn_q:"What is its IUCN Red List status?",b_iucn_w:"Its IUCN status is: {s}.",b_sum:"Bonus: <b>{ok}/{n}</b> correct",b_perfect:"Perfect run: <b>+1 ◈</b>",b_ok:"Correct!",b_ko:"Missed.",family:"Family",hc_sub:"Holographic archives",hc_found:"discoveries",hc_all:"All",hc_mine:"My discoveries",hc_every:"All creatures",hc_none:"No discoveries yet. Solve a riddle on the Earth or play Hologuess: every creature you find is archived here.",hc_lock:"Unknown",vol_sfx:"Effects",vol_mus:"Music",hg_auto:"Open the entry automatically",hg_opening:"Opening the entry…",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
   tour:[["The Earth","Spin it by dragging, zoom with the wheel or a pinch. Each diamond is an unknown creature."],
-        ["The codex","Every creature you have logged. Tap a row to fly to it. The ⤢ button opens it full size."],
+        ["The codex","Your discoveries are archived in the lectern. Tap the Codex plate: the Earth gives way to the holographic archives, where each card opens its entry."],
         ["Hologuess","Only the 3D silhouette is projected: guess the animal. The more obscure the creature (◆◆◆), the more shards ◈ it earns, to spend on hints."],
         ["Surprise me","No idea? A random unknown creature to identify by reading its legend."]],
   empty_hint:"<b>Where to start?</b> Tap a diamond on the Earth, try <b>✦ Surprise me</b> or a <b>Hologuess</b>.",
-  lvl:{1:"Known",2:"Intermediate",3:"Obscure"},lvl_t:"The more obscure the creature, the more shards it earns",final_q:"“{g}”, is that your final answer?",final_hint:"Careful, general answer: −{n} ◈. The entry still unlocks. For the full reward, be precise:",final_refine:"Name the species",final_keep:"Keep it",final_which:"Which species exactly?",win_precise:"Precise answer: +{n} ◈",win_general:"General answer accepted: +{n} ◈",hg_gain_precise:"Spot on! +{n} shards",hg_zero:"General answer: entry unlocked, no shards",sc_base:"base",sc_perfect:"perfect",sc_err:"mistakes",sc_general:"general",win_perfect:"Perfect! +{n} ◈",hg_perfect:"Perfect! +{n} shards",hg_gain_general:"General answer: +{n} shards",nudge_diamond:"Tap a diamond",nudge_guess:"Type its name here",holo3d:"◈ 3D",
+  lvl:{1:"Known",2:"Intermediate",3:"Obscure"},lvl_t:"The more obscure the creature, the more shards it earns",final_q:"“{g}”, is that your final answer?",final_hint:"Careful, general answer: only {n} ◈ instead of {m}. The entry still unlocks. For the full reward, be precise:",final_refine:"Name the species",final_keep:"Keep it",final_which:"Which species exactly?",win_precise:"Precise answer: +{n} ◈",win_general:"General answer accepted: +{n} ◈",hg_gain_precise:"Spot on! +{n} shards",hg_zero:"General answer: entry unlocked, no shards",sc_base:"base",sc_perfect:"perfect",sc_err:"mistakes",sc_general:"general",sc_half:"half",win_perfect:"Perfect! +{n} ◈",hg_perfect:"Perfect! +{n} shards",hg_gain_general:"General answer: +{n} shards",nudge_diamond:"Tap a diamond",nudge_guess:"Type its name here",holo3d:"◈ 3D",
   cats:{mammifere:"Mammals",oiseau:"Birds",marin:"Sea life",reptile_amphibien:"Reptiles & amphibians",insecte:"Insects & invertebrates"},
   iucn:{LC:"Least concern",NT:"Near threatened",VU:"Vulnerable",EN:"Endangered",CR:"Critically endangered",DD:"Data deficient",NE:"Not evaluated"},
   reg:{ocean_pacifique:"Pacific Ocean",amerique_sud:"South America",ocean_indien:"Indian Ocean",ocean_atlantique:"Atlantic Ocean",afrique:"Africa",asie:"Asia",oceanie:"Oceania",europe:"Europe",amerique_nord:"North America",ocean_austral:"Southern Ocean",arctique:"Arctic",ocean_arctique:"Arctic Ocean",antarctique:"Antarctica"}}
@@ -739,14 +833,15 @@ const lvl=a=>a.niveau||3;
    + « Parfait » : réponse précise, sans indice, du premier coup
    − 1 par erreur (2 au plus)   − 1 si la réponse est générale   minimum 1 pour toute bonne réponse
    Les indices ne retirent rien au gain : ils coûtent déjà des éclats à l'achat et font perdre le bonus Parfait. */
-const SCORE={base:{riddle:{1:2,2:4,3:6},holo:{1:4,2:6,3:9}},perfect:{riddle:2,holo:3},general:1,maxErr:2};
+// réponse exacte = le double d'une réponse générale (ex. énigme ◆ : générale 2, exacte 4)
+const SCORE={base:{riddle:{1:4,2:6,3:8},holo:{1:6,2:8,3:10}},perfect:{riddle:2,holo:3},maxErr:2};
 function score(mode,a,{precise,hints,errors}){
-  const b=SCORE.base[mode][lvl(a)],err=Math.min(SCORE.maxErr,errors||0),perfect=precise&&!hints&&!err;
-  const n=Math.max(1,b-err-(precise?0:SCORE.general)+(perfect?SCORE.perfect[mode]:0));
-  return {n,perfect,b,err,general:!precise,bonus:perfect?SCORE.perfect[mode]:0};
+  const full=SCORE.base[mode][lvl(a)],b=precise?full:full/2,err=Math.min(SCORE.maxErr,errors||0),perfect=precise&&!hints&&!err;
+  const n=Math.max(1,b-err+(perfect?SCORE.perfect[mode]:0));
+  return {n,perfect,b,full,err,general:!precise,bonus:perfect?SCORE.perfect[mode]:0};
 }
 /* détail lisible du gain : « base 4 + parfait 2 » */
-function scoreLine(r){const p=[`${t('sc_base')} ${r.b}`];if(r.bonus)p.push(`+ ${t('sc_perfect')} ${r.bonus}`);if(r.err)p.push(`− ${t('sc_err')} ${r.err}`);if(r.general)p.push(`− ${t('sc_general')} ${SCORE.general}`);return p.join(' ');}
+function scoreLine(r){const p=[`${t('sc_base')} ${r.b}`];if(r.bonus)p.push(`+ ${t('sc_perfect')} ${r.bonus}`);if(r.err)p.push(`− ${t('sc_err')} ${r.err}`);if(r.general)p.push(`(${t('sc_general')} : ${t('sc_half')})`);return p.join(' ');}
 const lvlTag=a=>`<span class="lvl l${lvl(a)}" title="${t('lvl_t')}">${'◆'.repeat(lvl(a))}${'◇'.repeat(3-lvl(a))} ${t('lvl')[lvl(a)]}</span>`;
 const facts=a=>{const en=LANG==='en';const arr=(en&&a.fun_facts_en&&a.fun_facts_en.length)?a.fun_facts_en:(en&&a.fun_fact_en)?[a.fun_fact_en]:(a.fun_facts&&a.fun_facts.length)?a.fun_facts:[a.fun_fact];return arr.filter(Boolean);};
 const ques=a=>(LANG==='en'&&a.question_en)||a.question||'';
@@ -797,13 +892,14 @@ function sceneFit(){
   SK.k=Math.max(W/SCENE.w,H/SCENE.h);SK.ox=(W-SCENE.w*SK.k)/2;SK.oy=(H-SCENE.h*SK.k)*.7;
   const im=document.getElementById('roomImg');
   Object.assign(im.style,{width:SCENE.w*SK.k+'px',height:SCENE.h*SK.k+'px',left:SK.ox+'px',top:SK.oy+'px'});
+  {const d=document.getElementById('deskCodex');if(d){const [x,y]=d.dataset.p.split(',').map(Number),p=mapP(x,y);d.style.left=p[0]+'px';d.style.top=p[1]+'px';d.style.fontSize=Math.max(.75,Math.min(1.15,SK.k))+'em';}}
   document.querySelectorAll('#room .glow').forEach(g=>{const [x,y,d]=g.dataset.p.split(',').map(Number),p=mapP(x,y),s=d*SK.k;
     Object.assign(g.style,{left:p[0]+'px',top:p[1]+'px',width:s+'px',height:(g.classList.contains('cast')?s*.42:s)+'px'});});
 }
 const mapP=(x,y)=>[SK.ox+x*SK.k,SK.oy+y*SK.k];
 function layout(){
   const mobile=W<=860;
-  const codexOpen=opened&&!mobile, entryOpen=opened&&selected&&!mobile;
+  const codexOpen=opened&&!mobile&&document.body.classList.contains('codexDrawer'), entryOpen=opened&&selected&&!mobile;
   const L=codexOpen?372:0, Rr=entryOpen?452:0;
   leftPad+=(L-leftPad)*.12; rightPad+=(Rr-rightPad)*.12;
   // l'hologramme reste ancré au globe ancien de la salle, au-dessus du pupitre
@@ -1101,7 +1197,7 @@ function renderList(){
 }
 function updateProgress(animate){
   const n=found.size,T=ANIMALS.length;
-  document.getElementById('progT').textContent=T;
+  document.getElementById('progT').textContent=T;{const dn=document.getElementById('deskN');if(dn){dn.textContent=n;document.getElementById('deskT').textContent=T;}}
   document.getElementById('progBar').style.width=(n/T*100)+'%';
   const el=document.getElementById('progN');
   if(animate&&!REDUCED){const o={v:+el.textContent||0};gsap.to(o,{v:n,duration:.8,ease:'power2.out',onUpdate:()=>el.textContent=Math.round(o.v)});}
@@ -1116,6 +1212,7 @@ const entry=document.getElementById('entry'), body=document.getElementById('entr
 let entryShown=false, mystery=null, hintLvl=0, riddleErr=0;
 const gIn=document.getElementById('gIn'), gMsg=document.getElementById('gMsg');
 function select(a,{fly=false,reveal=false}={}){
+  if(window.HC&&HC.open){HC.hide(()=>select(a,{fly,reveal}));return;}
   if(!found.has(a.id)&&!reveal){mystery=a;selected=a;if(fly)flyTo(a.lon,a.lat);renderEntry(a,false,true);renderList();return;}
   mystery=null;
   const isNew=!found.has(a.id);
@@ -1139,7 +1236,6 @@ function nameList(a){const out=[];[a.nom_commun,a.nom_commun_en,a.nom_scientifiq
 function guessOk(a,g){const G=clean(g);if(G.length<3)return false;return nameList(a).some(n=>n===G||(n.length>=6&&lev(n,G)<=Math.floor(n.length/6)));}
 /* Réponse précise (l'espèce exacte) ou générale (le groupe : « rhinocéros », « thon »…).
    La générale débloque quand même la fiche, mais la précise rapporte un bonus. */
-const GENERAL_COST=1; // rappel affiché : une réponse générale rapporte 1 éclat de moins
 function preciseNames(a){const out=[];[a.nom_commun,a.nom_commun_en,a.nom_scientifique].filter(Boolean).forEach(n=>{out.push(n,n.replace(/\(.*?\)/g,''));(n.match(/\((.*?)\)/g)||[]).forEach(p=>out.push(p.slice(1,-1)));});
   (a.alias||[]).forEach(x=>{if(clean(x).split(' ').length>=2)out.push(x);});
   (a.exact||[]).forEach(x=>out.push(x)); // noms d'un seul mot comptés comme exacts (ex. Melanocetus)
@@ -1182,6 +1278,7 @@ function renderEntry(a,isNew,mys){
     <div class="kicker" style="--c:${col}"><i></i>N°${String(a.num).padStart(3,'0')} · ${t('cats')[a.category]}${lvlTag(a)}</div>
     <h3>${mys?'? ? ? ?':esc(nm(a))}</h3>
     <div class="sci">${mys?t('riddle_sub'):esc(a.nom_scientifique)}</div>
+    ${!mys&&a.famille?`<div class="fam">${t('family')} · <b>${esc(a.famille)}</b></div>`:''}
     <div class="plate" id="plate">
       <div class="img" id="plateImg"></div><div class="shade"></div><div class="scanbar" id="scanbar"></div>
       <div class="ph" id="platePh">${t('loadphoto')}</div>
@@ -1229,7 +1326,7 @@ function flipPage(){
   if(opened)Sfx.page();
   if(!opened||REDUCED)return;const lf=tome.querySelector('.leaf.live');if(!lf)return;
   gsap.killTweensOf(lf);
-  gsap.fromTo(lf,{rotateY:0},{rotateY:-176,duration:.75,ease:'power2.inOut',onComplete:()=>{setSpread(1-spread);gsap.set(lf,{rotateY:0});}});
+  gsap.fromTo(lf,{rotateY:0},{rotateY:-179.6,duration:.75,ease:'power2.inOut',onComplete:()=>{setSpread(1-spread);gsap.set(lf,{rotateY:0});}});
   gsap.fromTo(tome.querySelector('.sigil'),{scale:1.5},{scale:1,duration:.8,ease:'power2.out'});
 }
 
@@ -1386,9 +1483,9 @@ function openBook(){
   tl.to('#intro',{opacity:0,duration:fast?.1:.5,onComplete:()=>document.getElementById('intro').style.display='none'})
     .to(tome,{rotateX:0,rotateY:0,rotateZ:0,y:0,duration:fast?.1:.7},0)
     // la couverture s'ouvre, les pages s'effeuillent
-    .to(cover,{rotateY:-178,duration:fast?.1:1.3,ease:'power2.inOut'},fast?0:.5)
+    .to(cover,{rotateY:-179.8,duration:fast?.1:1.3,ease:'power2.inOut'},fast?0:.5)
     .to(tome,{x:()=>tome.offsetWidth/2,duration:fast?.1:1.3,ease:'power2.inOut'},fast?0:.5)
-    .to(leaves,{rotateY:-176,duration:fast?.1:.9,stagger:.12,ease:'power2.inOut'},fast?0:.85)
+    .to(leaves,{rotateY:-179.6,duration:fast?.1:.9,stagger:.12,ease:'power2.inOut'},fast?0:.85)
     // 1. le grimoire retourne sur son pupitre : il s'y couche, ouvert
     .to(tome,{rotateX:66,x:()=>landing().x,y:()=>landing().y,scale:()=>landing().s,duration:fast?.1:1.25,ease:'power2.inOut'},fast?0:1.9)
     .fromTo(tome.querySelectorAll('.block,.verso'),{filter:'brightness(1)'},{filter:'brightness(.85)',duration:fast?.1:1,ease:'power1.inOut'},fast?0:2.2)
@@ -1413,6 +1510,7 @@ function openBook(){
     .fromTo('#topbar',{opacity:0,y:-16},{opacity:1,y:0,duration:.6},fast?0:4.8)
     .fromTo('#codex',mobile?{opacity:0}:{opacity:0,x:120,y:160,scale:.6,rotateY:30,transformPerspective:1400,transformOrigin:'100% 100%'},mobile?{opacity:1,duration:.8}:{opacity:1,x:0,y:0,scale:1,rotateY:0,duration:1,ease:'power3.out'},fast?0:5)
     .fromTo('#legend',{opacity:0,y:16},{opacity:1,y:0,duration:.6},fast?0:5.2)
+    .fromTo('#deskCodex',{opacity:0},{opacity:1,duration:.8},fast?0:5.4)
     .fromTo('#readout',{opacity:0},{opacity:1,duration:.6},fast?0:5.3)
     .add(()=>{if(!store.get('toured',false)){setTimeout(()=>Tour.start(),500);}else Nudge.later();store.set('helped',true);});
   if(!fast){gsap.to('#beam',{opacity:.7,duration:2.2,yoyo:true,repeat:-1,ease:'sine.inOut',delay:4.4});
@@ -1484,6 +1582,13 @@ const Sfx=window.Sfx=(()=>{
       f.type='bandpass';f.frequency.value=3200*p;f.Q.value=2;g.gain.setValueAtTime(.05,t0);g.gain.exponentialRampToValueAtTime(.0001,t0+.012);s.connect(f);f.connect(g);out(g,.1);s.start(t0);},
     toggleTone(onState){if(onState){tone(660,{dur:.09,vol:.035,wet:.2});tone(990,{t:.06,dur:.14,vol:.035,wet:.25});}
       else{tone(880,{dur:.09,vol:.03,wet:.2});tone(587,{t:.06,dur:.16,vol:.03,wet:.25});}},
+    // tiroir en bois qui glisse, puis petit choc en butée
+    drawer(open){if(!ok())return;const s=noise(.45),f=ctx.createBiquadFilter(),g=ctx.createGain(),t0=ctx.currentTime;f.type='lowpass';f.Q.value=2;
+      f.frequency.setValueAtTime(open?380:900,t0);f.frequency.linearRampToValueAtTime(open?900:380,t0+.38);
+      g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.11,t0+.05);g.gain.linearRampToValueAtTime(.07,t0+.3);g.gain.exponentialRampToValueAtTime(.0001,t0+.42);
+      s.connect(f);f.connect(g);out(g,.25);s.start(t0);
+      const o=ctx.createOscillator(),og=ctx.createGain(),tk=t0+.4;o.type='sine';o.frequency.setValueAtTime(140,tk);o.frequency.exponentialRampToValueAtTime(70,tk+.12);
+      og.gain.setValueAtTime(.16,tk);og.gain.exponentialRampToValueAtTime(.0001,tk+.18);o.connect(og);out(og,.3);o.start(tk);o.stop(tk+.2);},
     whoosh(up){if(!ok())return;const s=noise(.35),f=ctx.createBiquadFilter(),g=ctx.createGain(),t0=ctx.currentTime;f.type='bandpass';f.Q.value=1.4;
       f.frequency.setValueAtTime(up?350:2200,t0);f.frequency.exponentialRampToValueAtTime(up?2200:300,t0+.3);
       g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.06,t0+.06);g.gain.exponentialRampToValueAtTime(.0001,t0+.33);s.connect(f);f.connect(g);out(g,.35);s.start(t0);},
@@ -1685,7 +1790,7 @@ const HG=window.HG=(()=>{
   }
   async function round(id){
     Sfx.scan();
-    cancelAuto();solved=false;hint=0;tries=0;panel.classList.remove('solved');document.getElementById('hgFinal').hidden=true;msgEl.textContent='';inp.value='';
+    cancelAuto();solved=false;hint=0;tries=0;panel.classList.remove('solved');bBox.hidden=true;bBox.innerHTML='';document.getElementById('hgFinal').hidden=true;msgEl.textContent='';inp.value='';
     const ids=pool();cur=byId[id||ids.filter(x=>!cur||x!==cur.id)[Math.floor(Math.random()*Math.max(1,ids.filter(x=>!cur||x!==cur.id).length))]||ids[0]];
     clueEl.textContent=t('hg_loading');setButtons();credit(false);
     let g;try{g=await loadModel(cur.id);}catch(e){clueEl.textContent=t('hg_nogl');return;}
@@ -1732,8 +1837,40 @@ const HG=window.HG=(()=>{
     if(!REDUCED)gsap.fromTo(cvs,{filter:'brightness(2.4)'},{filter:'brightness(1)',duration:.9,clearProps:'filter'});
     const left=Object.keys(MODELS).filter(id=>byId[id]&&!found.has(id)).length;
     if(!left)setTimeout(()=>toast(t('hg_all')),1400);
-    autoOpen();
+    startBonus(a,gain>0);
   }
+  /* ===== BONUS : après le nom, questions à choix (pays/région, UICN, finale) ; nom révélé = finale seule ===== */
+  let BONUS=null;const bBox=document.getElementById('hgBonus');
+  fetch('data/bonus.json').then(r=>r.json()).then(d=>{BONUS=d;}).catch(()=>{BONUS={};});
+  const EVAL=['LC','NT','VU','EN','CR'];
+  function shuffle(n){const o=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]];}return o;}
+  function startBonus(a,earned){
+    const b=(BONUS||{})[a.id],steps=[];
+    if(b){const L=x=>x[LANG]||x.fr;
+      if(earned&&b.q1)steps.push({...L(b.q1),a:b.q1.a,fixed:b.q1.fixed,val:1});
+      if(earned&&EVAL.includes(a.statut_conservation)){const I=t('iucn');steps.push({t:t('b_iucn_t'),q:t('b_iucn_q'),o:EVAL.map(k=>I[k]),a:EVAL.indexOf(a.statut_conservation),fixed:true,val:1,w:t('b_iucn_w').replace('{s}',I[a.statut_conservation])});}
+      if(b.final)steps.push({...L(b.final),a:b.final.a,fixed:b.final.fixed,val:2});}
+    if(!steps.length){bBox.hidden=true;autoOpen();return;}
+    let i=0,ok=0;const res=[];bBox.hidden=false;
+    const dots=()=>`<span class="dots">${steps.map((s,k)=>`<i class="${res[k]===true?'ok':res[k]===false?'ko':k===i?'cur':''}"></i>`).join('')}</span>`;
+    function show(){const s=steps[i],ord=s.fixed?[...s.o.keys()]:shuffle(s.o.length);
+      bBox.innerHTML=`<div class="bh"><span>${t('b_lbl')} ${i+1}/${steps.length} · ${esc(s.t)}</span>${dots()}<b>+${s.val} ◈</b></div><p class="bq">${esc(s.q)}</p>
+        <div class="bo ${s.fixed?'fixed':''}">${ord.map(k=>`<button type="button" data-k="${k}">${esc(s.o[k])}</button>`).join('')}</div><p class="bw" hidden></p>
+        <div class="bn"><button type="button" class="skip">${t('b_skip')}</button><button type="button" class="pbtn ink nx" hidden>${i<steps.length-1?t('b_next'):t('b_end')}</button></div>`;
+      if(!REDUCED)gsap.fromTo(bBox,{opacity:0,y:6},{opacity:1,y:0,duration:.3});
+      bBox.querySelectorAll('.bo button').forEach(btn=>btn.onclick=()=>{const k=+btn.dataset.k,good=k===s.a;res[i]=good;
+        bBox.querySelectorAll('.bo button').forEach(x=>{x.disabled=true;if(+x.dataset.k===s.a)x.classList.add('ok');});if(!good)btn.classList.add('ko');
+        const w=bBox.querySelector('.bw');w.hidden=false;w.innerHTML=`<b>${good?t('b_ok'):t('b_ko')}</b> ${esc(s.w||'')}`;
+        if(good){ok++;Sfx.toggleTone(true);Shards.add(s.val);}else Sfx.wrong();
+        bBox.querySelector('.bh .dots').outerHTML=dots();bBox.querySelector('.nx').hidden=false;bBox.querySelector('.nx').focus({preventScroll:true});});
+      bBox.querySelector('.nx').onclick=()=>{i++;if(i<steps.length)show();else end();};
+      bBox.querySelector('.skip').onclick=()=>end(true);}
+    function end(skipped){const perfect=!skipped&&steps.length>=2&&ok===steps.length;
+      if(perfect){Shards.add(1);Sfx.win('perfect');}
+      bBox.innerHTML=`<div class="bh"><span>${t('b_lbl')}</span>${dots()}</div><p class="sum">${t('b_sum').replace('{ok}',ok).replace('{n}',steps.length)}${perfect?'<br>'+t('b_perfect'):''}</p>`;
+      autoOpen();}
+    show();}
+
   /* une fois la réponse trouvée ou révélée : la fiche s'ouvre seule après un court compte à rebours (désactivable) */
   let autoTl=null;const autoChk=document.getElementById('hgAutoChk'),autoBox=document.getElementById('hgAuto');
   autoChk.checked=store.get('hgAutoOpen',true);
@@ -1806,7 +1943,7 @@ const Tour=(()=>{
   let i=0;
   const targets=()=>[
     ()=>{const r=Math.max(80,view.R*1.02);return {x:view.cx-r,y:view.cy-r,w:r*2,h:r*2,round:true};},
-    ()=>rectOf(W<=860?'#codexHead':'#codex'),
+    ()=>rectOf(W<=860?'#codexHead':'#deskCodex'),
     ()=>rectOf('#hgBtn'),
     ()=>rectOf('#surprise')];
   function rectOf(sel){const b=document.querySelector(sel).getBoundingClientRect();return {x:b.left,y:b.top,w:b.width,h:b.height};}
@@ -1855,6 +1992,50 @@ document.getElementById('closeEntry').onclick=closeEntry;
 const sndBtn=document.getElementById('sndBtn');
 function syncSnd(){sndBtn.classList.toggle('off',!Sfx.on);}
 new MutationObserver(()=>document.body.classList.toggle('codexOpen',document.getElementById('codex').classList.contains('open'))).observe(document.getElementById('codex'),{attributes:true,attributeFilter:['class']});
+/* ===== CODEX HOLOGRAPHIQUE : la Terre se replie dans la lentille, les archives se projettent à sa place ===== */
+const HC=window.HC=(()=>{
+  const el=document.getElementById('holoCodex'),grid=document.getElementById('hcGrid'),tabs=document.getElementById('hcTabs'),q=document.getElementById('hcQ');
+  let open=false,cat='all',mine=true,qs='';
+  function size(){const floor=mapP(0,SCENE.deskTop)[1];el.style.setProperty('--hch',Math.max(320,floor-76-14)+'px');}
+  function renderTabs(){const C=t('cats');const cnt=c=>ANIMALS.filter(a=>(c==='all'||a.category===c)&&found.has(a.id)).length;
+    tabs.innerHTML=[['all',t('hc_all')],...CATS.map(c=>[c,C[c]])].map(([k,l])=>`<button data-k="${k}" class="${cat===k?'on':''}">${esc(l)} ${cnt(k)}</button>`).join('')+
+      `<button class="tg ${mine?'on':''}" data-tg="1">${t(mine?'hc_mine':'hc_every')}</button>`;}
+  function render(){renderTabs();document.getElementById('hcN').textContent=found.size;document.getElementById('hcT').textContent=ANIMALS.length;
+    const qq=norm(qs);
+    const rows=ANIMALS.filter(a=>(cat==='all'||a.category===cat)&&(!mine||found.has(a.id))&&(!qq||(found.has(a.id)&&norm(nm(a)+' '+a.nom_scientifique).includes(qq))));
+    if(!rows.length){grid.innerHTML=`<div class="hc-empty">${esc(t('hc_none'))}</div>`;return;}
+    grid.innerHTML=rows.map((a,i)=>{const f=found.has(a.id),c=CAT_COLOR[a.category],n='N°'+String(a.num).padStart(3,'0'),lv='◆'.repeat(lvl(a));
+      return f?`<button class="card" data-id="${a.id}" style="--c:${c};--i:${Math.min(i,40)}"><span class="im" data-bg="photos/${a.id}.jpg"></span><span class="tx"><b>${esc(nm(a))}</b><em><span>${n}</span><u>${lv}</u></em></span></button>`
+              :`<button class="card lock" data-id="${a.id}" style="--c:${c};--i:${Math.min(i,40)}"><span class="lk">?</span><span class="tx"><b>${esc(t('hc_lock'))}</b><em><span>${esc(regs(a)[0]||n)}</span><u>${lv}</u></em></span></button>`;}).join('');
+    // vignettes chargées à l'apparition seulement
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=e.target;s.style.backgroundImage=`url("${s.dataset.bg}")`;io.unobserve(s);}}),{root:grid,rootMargin:'200px'});
+    grid.querySelectorAll('.im').forEach(s=>io.observe(s));}
+  tabs.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tg)mine=!mine;else cat=b.dataset.k;Sfx.tick();render();};
+  q.oninput=()=>{qs=q.value;render();};
+  grid.onclick=e=>{const b=e.target.closest('.card');if(!b)return;const a=byId[b.dataset.id];hide(()=>select(a,{fly:true}));};
+  function show(){if(open||!opened)return;open=true;size();render();el.hidden=false;document.body.classList.add('hcOpen');cv.style.pointerEvents='none';
+    Sfx.scan();const lens=mapP(SCENE.lens[0],SCENE.lens[1]);
+    const tl=gsap.timeline();
+    tl.to('#holo',{opacity:0,scale:.35,transformOrigin:`${lens[0]}px ${lens[1]}px`,duration:REDUCED?.01:.6,ease:'power2.in'})
+      .fromTo(el,{opacity:0,scaleY:.02,scaleX:.3,filter:'brightness(3)'},{opacity:1,scaleY:1,scaleX:1,filter:'brightness(1)',duration:REDUCED?.01:.7,ease:'power3.out'},REDUCED?0:.35);
+    if(W>860)setTimeout(()=>q.focus({preventScroll:true}),700);}
+  function hide(after){if(!open){after&&after();return;}open=false;Sfx.whoosh(false);
+    gsap.timeline({onComplete:()=>{el.hidden=true;document.body.classList.remove('hcOpen');cv.style.pointerEvents='';after&&after();}})
+      .to(el,{opacity:0,scaleY:.02,scaleX:.3,filter:'brightness(3)',duration:REDUCED?.01:.45,ease:'power3.in'})
+      .to('#holo',{opacity:1,scale:1,duration:REDUCED?.01:.6,ease:'power2.out'},REDUCED?0:.25);}
+  document.getElementById('hcClose').onclick=()=>hide();
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&open){e.stopImmediatePropagation();hide();}},true);
+  addEventListener('resize',()=>{if(open)size();});
+  return {show,hide,get open(){return open;},toggle(){open?hide():show();}};
+})();
+/* tiroir du Codex : fermé par défaut, ouvert depuis la plaque du pupitre */
+function setDrawer(v){const was=document.body.classList.contains('codexDrawer');if(was===v)return;document.body.classList.toggle('codexDrawer',v);Sfx.drawer(v);
+  document.getElementById('deskCodex').setAttribute('aria-expanded',v);
+  if(v&&!REDUCED)gsap.fromTo('#codex',{x:-50,rotateY:14,transformPerspective:1200,transformOrigin:'0% 50%'},{x:0,y:0,scale:1,rotateY:0,duration:.55,ease:'power3.out'});
+  if(v&&W>860)setTimeout(()=>{const q=document.getElementById('q');if(q)q.focus({preventScroll:true});},350);}
+document.getElementById('deskCodex').onclick=()=>{Sfx.drawer(!HC.open);HC.toggle();};
+document.getElementById('closeCodex').onclick=()=>setDrawer(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('codexDrawer')&&!entryShown&&!document.querySelector('.max')&&document.activeElement.id!=='q'){setDrawer(false);}});
 const sndPop=document.getElementById('sndPop'),vS=document.getElementById('volSfx'),vM=document.getElementById('volMus');
 function syncMus(){const s=Math.round(Sfx.volSfx*100),m=Math.round(Sfx.volMus*100);vS.value=s;vM.value=m;
   vS.style.setProperty('--p',s+'%');vM.style.setProperty('--p',m+'%');
@@ -1870,8 +2051,9 @@ document.addEventListener('pointerdown',e=>{if(!sndPop.hidden&&!sndPop.contains(
 addEventListener('resize',()=>{if(!sndPop.hidden)placeSndPop();});
 syncSnd();syncMus();
 /* sound design des boutons : un son logique selon l'action (délégation au clic) */
-const UI_SKIP=new Set(['gHint','gGive','hgHint','hgGive','openBtn','sndBtn','sndMute']);
-document.addEventListener('click',e=>{const b=e.target.closest('button,.row,[role=button]');if(!b||b.disabled||UI_SKIP.has(b.id)||(b.type==='submit'&&b.form)||b.closest('#tome'))return;
+const UI_SKIP=new Set(['gHint','gGive','hgHint','hgGive','openBtn','sndBtn','sndMute','deskCodex','closeCodex']);
+/* (les boutons de bonus jouent leur propre son) */
+document.addEventListener('click',e=>{const b=e.target.closest('button,.row,[role=button]');if(!b||b.disabled||b.closest('.bonus')||UI_SKIP.has(b.id)||(b.type==='submit'&&b.form)||b.closest('#tome'))return;
   setTimeout(()=>{const id=b.id;
     if(id==='closeEntry'||id==='hgClose'||id==='helpClose'||b.classList.contains('close'))Sfx.whoosh(false);
     else if(id==='maxEntry')Sfx.whoosh(!entryCompact);
@@ -1893,8 +2075,8 @@ if(document.getElementById('exStory'))document.getElementById('exStory').onclick
 
 /* demande de confirmation quand la réponse est générale */
 function askFinal(box,a,g,mode,onKeep,onRefine){
-  const b=GENERAL_COST;
-  box.querySelector('p').innerHTML=t('final_q').replace('{g}',`<b>${esc(g.trim())}</b>`)+`<small>${t('final_hint').replace('{n}',b)} ${esc(precisePattern(a))}</small>`;
+  const full=SCORE.base[mode][lvl(a)];
+  box.querySelector('p').innerHTML=t('final_q').replace('{g}',`<b>${esc(g.trim())}</b>`)+`<small>${t('final_hint').replace('{n}',full/2).replace('{m}',full)} ${esc(precisePattern(a))}</small>`;
   const [rf,kp]=box.querySelectorAll('button');rf.textContent=t('final_refine');kp.textContent=t('final_keep');
   rf.onclick=()=>{box.hidden=true;onRefine();};kp.onclick=()=>{box.hidden=true;onKeep();};
   box.hidden=false;if(!REDUCED)gsap.fromTo(box,{opacity:0,y:6},{opacity:1,y:0,duration:.35});
