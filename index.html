@@ -527,8 +527,6 @@ body.hg #entry{visibility:hidden!important}
     <button class="pbtn" id="prevE">←</button>
     <button class="pbtn" id="nextE">→</button>
     <span class="sp"></span>
-    <button class="pbtn" id="exPost" data-i="ex_post">Post 4:5</button>
-    <button class="pbtn ink" id="exStory" data-i="ex_story">Story 9:16</button>
   </footer>
 </article>
 
@@ -593,7 +591,7 @@ const I18N={
   open:"Ouvrir le bestiaire",hint:"ou appuie sur Entrée",brandsub:"Holo-bestiaire",surprise:"✦ Surprends-moi",spin_on:"Rotation : on",spin_off:"Rotation : off",
   codex_sub:"Les créatures que tu as consignées",logged:"Consignées",search:"Chercher une créature, un lieu…",all:"Tout",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"Comment explorer",ok:"Compris",
-  help:["<b>Éclats ◈</b> : une énigme rapporte 2, 4 ou 6 selon le niveau (◆ à ◆◆◆), un Hologuess 4, 6 ou 9. <b>Parfait</b> (réponse précise, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1, une réponse générale aussi.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Exporte n'importe quelle fiche en visuel <b>Post</b> ou <b>Story</b>.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
+  help:["<b>Éclats ◈</b> : une énigme rapporte 2, 4 ou 6 selon le niveau (◆ à ◆◆◆), un Hologuess 4, 6 ou 9. <b>Parfait</b> (réponse précise, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1, une réponse générale aussi.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
   unknown:"Créature inconnue",touch:"Touche pour deviner son nom",who:"Qui suis-je ? Lis la légende et écris mon nom.",guess_ph:"Écris son nom…",guess_go:"Valider",hint_b:"Indice",give:"Révéler",riddle_sub:"Créature à identifier",nope:"Ce n'est pas ça. Relis la légende.",warm:"Tu chauffes : un mot est juste.",hint1:"Indice : ",short:"Écris au moins 3 lettres.",hidden:"Une créature se cache ici. Touche le losange pour la consigner.",
   newentry:"Nouvelle<br>entrée<br>consignée",q:"Pour aller plus loin",warn:"Fiche en cours de vérification scientifique.",checked:"Fiche vérifiée en décembre 2026",src:"source",
   photo:"Planche",nophoto:"Aucune planche libre trouvée pour cette créature.",loadphoto:"La planche se dessine…",didyou:"Le savais-tu ?",
@@ -621,7 +619,7 @@ const I18N={
   open:"Open the bestiary",hint:"or press Enter",brandsub:"Holo-bestiary",surprise:"✦ Surprise me",spin_on:"Spin: on",spin_off:"Spin: off",
   codex_sub:"The creatures you have logged",logged:"Logged",search:"Search a creature, a place…",all:"All",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"How to explore",ok:"Got it",
-  help:["<b>Shards ◈</b>: a riddle earns 2, 4 or 6 by level (◆ to ◆◆◆), a Hologuess 4, 6 or 9. <b>Perfect</b> (precise, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1, so does a general answer.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Export any entry as a <b>Post</b> or <b>Story</b> visual.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
+  help:["<b>Shards ◈</b>: a riddle earns 2, 4 or 6 by level (◆ to ◆◆◆), a Hologuess 4, 6 or 9. <b>Perfect</b> (precise, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1, so does a general answer.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
   unknown:"Unknown creature",touch:"Tap to guess its name",who:"Who am I? Read the legend and type my name.",guess_ph:"Type its name…",guess_go:"Check",hint_b:"Hint",give:"Reveal",riddle_sub:"Creature to identify",nope:"Not quite. Read the legend again.",warm:"Getting warm: one word is right.",hint1:"Hint: ",short:"Type at least 3 letters.",hidden:"A creature hides here. Tap the diamond to log it.",
   newentry:"New<br>entry<br>logged",q:"Go further",warn:"Entry under scientific review.",checked:"Entry checked in December 2026",src:"source",
   photo:"Plate",nophoto:"No free plate found for this creature.",loadphoto:"The plate is being drawn…",didyou:"Did you know?",
@@ -1616,8 +1614,8 @@ tome.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDe
 document.getElementById('closeEntry').onclick=closeEntry;
 document.getElementById('prevE').onclick=()=>step(-1);
 document.getElementById('nextE').onclick=()=>step(1);
-document.getElementById('exPost').onclick=()=>exportCard('post');
-document.getElementById('exStory').onclick=()=>exportCard('story');
+if(document.getElementById('exPost'))document.getElementById('exPost').onclick=()=>exportCard('post');
+if(document.getElementById('exStory'))document.getElementById('exStory').onclick=()=>exportCard('story');
 
 /* demande de confirmation quand la réponse est générale */
 function askFinal(box,a,g,mode,onKeep,onRefine){
