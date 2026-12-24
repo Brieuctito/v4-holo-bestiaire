@@ -1156,9 +1156,12 @@ function guessKind(a,g){const G=clean(g);if(G.length<3)return null;
 /* indice offert quand la réponse est générale : le premier mot visible, la suite en tirets */
 function precisePattern(a){const n=nm(a).replace(/\(.*?\)/g,'').trim().split(/\s+/);return n.map((w,i)=>i===0?w:[...w].map(c=>/\p{L}/u.test(c)?'_':c).join(' ')).join('   ');}
 function guessWarm(a,g){const gw=clean(g).split(' ');return nameList(a).some(n=>n.split(' ').some(w=>w.length>=4&&!STOP.has(w)&&gw.includes(w)));}
+const MASK_SKIP=new Set(['poisson','fish','oiseau','bird']); // mots génériques laissés visibles
 function maskName(a){const ws=new Set();
   // on masque le nom, le genre ET tous les alias (ex. « fourmilier » pour le tamanoir), accents ou non
-  [a.nom_commun,a.nom_commun_en,(a.nom_scientifique||'').split(' ')[0],...(a.alias||[]),...(a.exact||[])].filter(Boolean).forEach(n=>n.replace(/[()'’,]/g,' ').split(/[\s-]+/).forEach(w=>{if(w.length>=4&&!STOP.has(norm(w)))ws.add(norm(w));}));
+  // noms principaux : dès 3 lettres (ex. « Ayu ») ; autres noms : dès 4 lettres
+  const add=(list,min)=>list.filter(Boolean).forEach(n=>n.replace(/[()'’,]/g,' ').split(/[\s-]+/).forEach(w=>{if(w.length>=min&&!STOP.has(norm(w))&&!MASK_SKIP.has(norm(w)))ws.add(norm(w));}));
+  add([a.nom_commun,a.nom_commun_en],3);add([(a.nom_scientifique||'').split(' ')[0],...(a.alias||[]),...(a.exact||[])],4);
   if(!ws.size)return x=>x;
   const AC={a:'[aàâäá]',e:'[eéèêë]',i:'[iîïí]',o:'[oôöó]',u:'[uùûüú]',c:'[cç]',n:'[nñ]'};
   const pat=w=>[...w.replace(/[.*+?^${}()|[\]\\]/g,'')].map(c=>AC[c]||c).join('');
