@@ -3,7 +3,8 @@
   "artist": "Sandra Raredon/Smithsonian Institution",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:Anoplogaster_cornuta_SI.jpg",
-  "page": "https://en.wikipedia.org/wiki/Anoplogaster_cornuta"
+  "page": "https://en.wikipedia.org/wiki/Anoplogaster_cornuta",
+  "pos": "15% 50%"
  },
  "bathypterois_grallator": {
   "artist": "auteur non indiqué",
@@ -177,7 +178,8 @@
   "artist": "Charles J. Sharp",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
-  "page": "https://en.wikipedia.org/wiki/Platypus"
+  "page": "https://en.wikipedia.org/wiki/Platypus",
+  "pos": "30% 50%"
  },
  "chimaera_monstrosa": {
   "artist": "Viktor V. Grøtan",
@@ -219,7 +221,8 @@
   "artist": "Gerard Chartier",
   "license": "CC BY 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Gekko_gecko_192144834.jpg",
-  "page": "https://en.wikipedia.org/wiki/Tokay_gecko"
+  "page": "https://en.wikipedia.org/wiki/Tokay_gecko",
+  "pos": "70% 50%"
  },
  "sphenodon_punctatus": {
   "artist": "Sid Mosdell from New Zealand",
@@ -261,7 +264,8 @@
   "artist": "Charles Keith",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:Atlantic_Hagfish_(Myxine_glutinosa).jpg",
-  "page": "https://en.wikipedia.org/wiki/Myxine_glutinosa"
+  "page": "https://en.wikipedia.org/wiki/Myxine_glutinosa",
+  "pos": "85% 50%"
  },
  "odontodactylus_scyllarus": {
   "artist": "Cédric Péneau",
@@ -291,7 +295,8 @@
   "artist": "Chrumps",
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Toxotes_jaculatrix.jpg",
-  "page": "https://en.wikipedia.org/wiki/Banded_archerfish"
+  "page": "https://en.wikipedia.org/wiki/Banded_archerfish",
+  "pos": "25% 50%"
  },
  "limosa_lapponica": {
   "artist": "Andreas Trepte",
@@ -357,13 +362,15 @@
   "artist": "NOAA Okeanos Explorer Program",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg",
-  "page": "https://en.wikipedia.org/wiki/Greenland_shark"
+  "page": "https://en.wikipedia.org/wiki/Greenland_shark",
+  "pos": "0% 50%"
  },
  "hippopotamus_amphibius": {
   "artist": "Muhammad Mahdi Karim",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg",
-  "page": "https://en.wikipedia.org/wiki/Hippopotamus"
+  "page": "https://en.wikipedia.org/wiki/Hippopotamus",
+  "pos": "25% 50%"
  },
  "opisthocomus_hoazin": {
   "artist": "Charles J. Sharp",
@@ -603,7 +610,8 @@
   "artist": "Jonathan Wilkins",
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Lobo_Guar%C3%A1_andando.jpg",
-  "page": "https://en.wikipedia.org/wiki/Maned_wolf"
+  "page": "https://en.wikipedia.org/wiki/Maned_wolf",
+  "pos": "75% 50%"
  },
  "suricata_suricatta": {
   "artist": "Charles J. Sharp",
@@ -663,7 +671,8 @@
   "artist": "JJ Harrison (https://www.jjharrison.com.au/)",
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg",
-  "page": "https://en.wikipedia.org/wiki/Snowy_albatross"
+  "page": "https://en.wikipedia.org/wiki/Snowy_albatross",
+  "pos": "75% 50%"
  },
  "bubo_scandiacus": {
   "artist": "Chuck Homler d/b/a Focus On Wildlife",
@@ -705,7 +714,8 @@
   "artist": "Abe Khao Lak",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
-  "page": "https://en.wikipedia.org/wiki/Whale_shark"
+  "page": "https://en.wikipedia.org/wiki/Whale_shark",
+  "pos": "25% 50%"
  },
  "gulo_gulo": {
   "artist": "William F. Wood",
@@ -885,7 +895,8 @@
   "artist": "Arthur Hodson Searle",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:Chaenocephalus_aceratus.jpg",
-  "page": "https://en.wikipedia.org/wiki/Blackfin_icefish"
+  "page": "https://en.wikipedia.org/wiki/Blackfin_icefish",
+  "pos": "10% 50%"
  },
  "apus_apus": {
   "artist": "Alexis Lours",
@@ -906,10 +917,11 @@
   "page": "https://en.wikipedia.org/wiki/Etruscan_shrew"
  },
  "trichobatrachus_robustus": {
-  "artist": "Gustavocarra",
+  "artist": "Emőke Dénes",
   "license": "CC BY-SA 4.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Trichobatrachus_robustus.JPG",
-  "page": "https://en.wikipedia.org/wiki/Hairy_frog"
+  "desc": "Grenouille poilue mâle naturalisée (Natural History Museum, Londres), avec ses « poils » de peau sur les flancs.",
+  "page": "https://commons.wikimedia.org/wiki/File:Ke_-_Trichobatrachus_robustus_-_3.jpg",
+  "pos": "28% 50%"
  },
  "ectophylla_alba": {
   "artist": "Leyo",
@@ -927,7 +939,8 @@
   "artist": "Ziko van Dijk",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:2016-klappm%C3%BCtzemuseumkoenig.jpg",
-  "page": "https://en.wikipedia.org/wiki/Hooded_seal"
+  "page": "https://en.wikipedia.org/wiki/Hooded_seal",
+  "pos": "90% 50%"
  },
  "macroscelides_proboscideus": {
   "artist": "Rawpixel Ltd",
@@ -1029,7 +1042,8 @@
   "artist": "Auteur inconnu",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg",
-  "page": "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna"
+  "page": "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna",
+  "pos": "20% 50%"
  },
  "crocodylus_niloticus": {
   "artist": "Dewet",
@@ -1101,7 +1115,8 @@
   "artist": "Giles Laurent",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg",
-  "page": "https://en.wikipedia.org/wiki/White_rhinoceros"
+  "page": "https://en.wikipedia.org/wiki/White_rhinoceros",
+  "pos": "85% 50%"
  },
  "camelus_dromedarius": {
   "artist": "Florian Prischl",
@@ -1185,7 +1200,8 @@
   "artist": "Mayank1704",
   "license": "CC BY-SA 4.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg",
-  "page": "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+  "page": "https://en.wikipedia.org/wiki/Indian_rhinoceros",
+  "pos": "78% 50%"
  },
  "panthera_tigris": {
   "artist": "Charles J. Sharp",
@@ -1221,7 +1237,8 @@
   "artist": "NASA",
   "license": "Public domain",
   "desc": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
-  "page": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin"
+  "page": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin",
+  "pos": "75% 50%"
  },
  "procyon_lotor": {
   "artist": "Rhododendrites",

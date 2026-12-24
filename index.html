@@ -407,6 +407,30 @@ body.hgbig #hgPanel{z-index:9}
 .chip.snd{display:inline-grid;place-items:center;padding:8px 10px}
 .chip.snd svg{width:16px;height:16px}
 .chip.snd .x{display:none}.chip.snd.off .x{display:inline}#musBtn.off path:not(.x),#musBtn.off circle{opacity:.55}.chip.snd.off .w1,.chip.snd.off .w2{display:none}.chip.snd.off{opacity:.6}
+#hgPanel .auto{position:relative;height:22px;margin:4px 0 8px;border-radius:6px;overflow:hidden;border:1px solid rgba(127,233,255,.25);display:none}
+#hgPanel .auto.on{display:block}
+#hgPanel .auto i{position:absolute;inset:0;width:0;background:linear-gradient(90deg,rgba(127,233,255,.15),rgba(127,233,255,.45))}
+#hgPanel .auto span{position:relative;display:block;padding:5px 9px;font:500 10px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#bfefff}
+#hgPanel .autochk{display:flex!important;justify-content:flex-start!important;text-align:left;width:100%;align-items:center;gap:8px;margin:2px 0 10px;font:400 12px/1.3 var(--mono);color:#9fd8e6;cursor:pointer}
+#hgPanel .autochk input{flex:none!important;width:16px!important;height:16px;margin:0;padding:0;accent-color:#7fe9ff;cursor:pointer}
+@media (max-width:860px){
+  body.codexOpen #legend{opacity:0!important;pointer-events:none!important;transition:opacity .25s}
+  #hgWallet{display:none}
+  #hgPanel .k{padding-right:44px}
+}
+/* panneau de volume */
+#sndPop{position:fixed;z-index:30;width:250px;padding:14px 16px 12px;border-radius:12px;background:linear-gradient(160deg,rgba(10,34,44,.96),rgba(4,14,20,.97));
+  border:1px solid rgba(127,233,255,.35);box-shadow:0 18px 50px rgba(0,0,0,.6);color:#d6f6ff;font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+#sndPop .sp-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+#sndPop .sp-h b{font-weight:700;color:#7fe9ff;letter-spacing:.16em}
+#sndPop .pbtn{padding:7px 9px;font-size:10px;border-color:rgba(127,233,255,.35);color:#bfefff}
+#sndPop .sp-r{display:grid;grid-template-columns:70px 1fr 34px;align-items:center;gap:8px;padding:7px 0}
+#sndPop .sp-r b{text-align:right;color:#ffcf7a;font-weight:700}
+#sndPop input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:4px;background:linear-gradient(90deg,#7fe9ff var(--p,80%),rgba(127,233,255,.18) var(--p,80%));outline:none}
+#sndPop input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#e9fbff;box-shadow:0 0 10px rgba(127,233,255,.9);cursor:pointer}
+#sndPop input[type=range]::-moz-range-thumb{width:16px;height:16px;border:0;border-radius:50%;background:#e9fbff;box-shadow:0 0 10px rgba(127,233,255,.9)}
+#sndPop.muted .sp-r{opacity:.4}
+@media (max-width:860px){#sndPop{left:12px!important;right:12px!important;width:auto}#sndPop .sp-r{padding:10px 0}#sndPop input[type=range]::-webkit-slider-thumb{width:22px;height:22px}}
 /* PORTE-MONNAIE D'ÉCLATS : toujours visible en haut */
 .chip.wallet{display:inline-flex;align-items:center;gap:7px;color:#ffe2a8;border-color:rgba(255,181,71,.55);background:rgba(40,24,6,.55);box-shadow:0 0 16px rgba(255,181,71,.16) inset}
 .chip.wallet .gem{font-size:14px;color:#ffb547;text-shadow:0 0 10px rgba(255,181,71,.8);animation:gemPulse 3.2s ease-in-out infinite}
@@ -540,7 +564,7 @@ body.hg #entry{visibility:hidden!important}
   <button class="chip gold" id="surprise" data-i="surprise">✦ Surprends-moi</button>
   <button class="chip holo" id="hgBtn" title=""><span data-i="hg_btn">Hologuess</span></button>
   <button class="chip hide-m" id="spinBtn" data-i="spin_on">Rotation : on</button>
-  <button class="chip snd" id="musBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="x" d="M3 3l18 18"/></svg></button>
+  <button class="chip snd" id="musBtn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="x" d="M3 3l18 18"/></svg></button>
   <button class="chip snd" id="sndBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w1" d="M16.5 8.5a5 5 0 0 1 0 7"/><path class="w2" d="M19 6a8.5 8.5 0 0 1 0 12"/><path class="x" d="M16 9l6 6M22 9l-6 6"/></svg></button>
   <button class="chip" id="langBtn">EN</button>
   <button class="chip" id="helpBtn" data-ia="help_a">?</button>
@@ -578,6 +602,12 @@ body.hg #entry{visibility:hidden!important}
 </article>
 
 <div class="hud" id="legend"></div>
+<div id="sndPop" hidden>
+  <div class="sp-h"><b data-i="snd_t">Son</b><button type="button" class="pbtn" id="sndMute"></button></div>
+  <label class="sp-r"><span data-i="vol_sfx">Effets</span><input type="range" id="volSfx" min="0" max="100" step="5"><b id="volSfxN"></b></label>
+  <label class="sp-r"><span data-i="vol_mus">Musique</span><input type="range" id="volMus" min="0" max="100" step="5"><b id="volMusN"></b></label>
+</div>
+
 <div class="hud" id="readout"></div>
 <canvas id="hg3d" aria-hidden="true"></canvas>
 <section id="hgPanel" aria-live="polite">
@@ -599,6 +629,8 @@ body.hg #entry{visibility:hidden!important}
     <h3 id="hgName"></h3>
     <p class="lead" id="hgSci"></p>
     <p class="gain" id="hgGain"></p>
+    <div class="auto" id="hgAuto"><i id="hgAutoBar"></i><span id="hgAutoTxt"></span></div>
+    <label class="autochk"><input type="checkbox" id="hgAutoChk"><span data-i="hg_auto">Ouvrir la fiche automatiquement</span></label>
     <div class="row"><button class="pbtn ink" id="hgOpen" type="button" data-i="hg_open">Voir la fiche</button><button class="pbtn" id="hgNext" type="button" data-i="hg_next">Projection suivante</button></div>
   </div>
   <p class="credit3d" id="hgCredit"></p>
@@ -652,7 +684,7 @@ const I18N={
   hg_model:"Hologramme 3D : {a} · {l}",hg_model_full:"Hologramme 3D : « {t} » par {a} · {l}",hg_all:"Tu as identifié toutes les projections disponibles. D'autres arrivent.",
   shards:"éclats",shard_tip:"Éclats holographiques : gagne-les en devinant, dépense-les en indices et révélations.",
   broke:"Il te manque {n} éclat(s). Gagne-en en devinant une énigme ou un Hologuess.",
-  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",snd_on:"Activer le son",snd_off:"Couper le son",mus_on:"Activer la musique",mus_off:"Couper la musique",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
+  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",snd_on:"Activer le son",snd_off:"Couper le son",mus_on:"Activer la musique",mus_off:"Couper la musique",snd_t:"Son",vol_sfx:"Effets",vol_mus:"Musique",hg_auto:"Ouvrir la fiche automatiquement",hg_opening:"Ouverture de la fiche…",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
   tour:[["La Terre","Fais-la tourner en glissant, zoome à la molette ou en pinçant. Chaque losange est une créature inconnue."],
         ["Le codex","Toutes les créatures que tu as consignées. Touche une ligne pour voler jusqu'à elle. Le bouton ⤢ l'ouvre en grand."],
         ["Hologuess","Seule la silhouette 3D est projetée : devine l'animal. Plus la créature est obscure (◆◆◆), plus elle rapporte d'éclats ◈, que tu dépenses en indices."],
@@ -680,7 +712,7 @@ const I18N={
   hg_model:"3D hologram: {a} · {l}",hg_model_full:"3D hologram: “{t}” by {a} · {l}",hg_all:"You've identified every available projection. More are coming.",
   shards:"shards",shard_tip:"Holographic shards: earn them by guessing, spend them on hints and reveals.",
   broke:"You need {n} more shard(s). Earn some by solving a riddle or a Hologuess.",
-  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",snd_on:"Turn sound on",snd_off:"Mute",mus_on:"Turn music on",mus_off:"Turn music off",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
+  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",snd_on:"Turn sound on",snd_off:"Mute",mus_on:"Turn music on",mus_off:"Turn music off",snd_t:"Sound",vol_sfx:"Effects",vol_mus:"Music",hg_auto:"Open the entry automatically",hg_opening:"Opening the entry…",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
   tour:[["The Earth","Spin it by dragging, zoom with the wheel or a pinch. Each diamond is an unknown creature."],
         ["The codex","Every creature you have logged. Tap a row to fly to it. The ⤢ button opens it full size."],
         ["Hologuess","Only the 3D silhouette is projected: guess the animal. The more obscure the creature (◆◆◆), the more shards ◈ it earns, to spend on hints."],
@@ -1223,7 +1255,7 @@ function loadPlate(a,mys){
   if(!res){ph.textContent=t('nophoto');gsap.set(words,{opacity:1});return;}
   gsap.set([...words,...corners,'#plate .lbl','#plate .ov small'],{opacity:0});
   const pre=new Image();
-  pre.onload=()=>{if(selected!==a)return;im.style.backgroundImage=`url("${res.url}")`;ph.remove();mys?veil():play();};
+  pre.onload=()=>{if(selected!==a)return;im.style.backgroundImage=`url("${res.url}")`;im.style.backgroundPosition=(PHOTOS[a.id]&&PHOTOS[a.id].pos)||'50% 50%';ph.remove();mys?veil():play();};
   pre.onerror=()=>{ph.textContent=t('nophoto');gsap.set(words,{opacity:1});};
   pre.src=res.url;
   cr.innerHTML=`${t('photo')} : ${esc(res.credit)}${res.src?` · <a href="${esc(res.src)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:''}`;
@@ -1400,7 +1432,7 @@ const Sfx=window.Sfx=(()=>{
     // limiteur doux pour que les effets plus forts ne saturent jamais
     const lim=ctx.createDynamicsCompressor();lim.threshold.value=-8;lim.knee.value=6;lim.ratio.value=4;lim.attack.value=.003;lim.release.value=.2;
     master.connect(lim);lim.connect(ctx.destination);
-    sfxBus=ctx.createGain();sfxBus.gain.value=1.5;sfxBus.connect(master); // bus des bruitages : plus présent que la musique
+    sfxBus=ctx.createGain();sfxBus.gain.value=1.9*vS;sfxBus.connect(master); // bus des bruitages : plus présent que la musique
     // réverbération : une impulsion de bruit qui s'éteint en 2,4 s
     const len=Math.floor(ctx.sampleRate*2.4),ir=ctx.createBuffer(2,len,ctx.sampleRate);
     for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2);}
@@ -1410,8 +1442,8 @@ const Sfx=window.Sfx=(()=>{
     return ctx;}
   const ok=()=>ctx&&on;
   /* musique d'ambiance : deux morceaux qui s'enchaînent en fondu, sous le drone */
-  const MUSIC=['assets/sfx/musique1.mp3','assets/sfx/musique2.mp3'];let mus=store.get('music',true),mGain=null,tracks=[],ti=0,musOn=false,droneG=null;
-  const MVOL=.38;
+  const MUSIC=['assets/sfx/musique1.mp3','assets/sfx/musique2.mp3'];let vS=store.get('volSfx',.8),vM=store.get('volMus',.8),mus=vM>0,mGain=null,tracks=[],ti=0,musOn=false,droneG=null;
+  
   function musicInit(){if(mGain||!ctx)return;mGain=ctx.createGain();mGain.gain.value=0;mGain.connect(master);
     tracks=MUSIC.map(src=>{const a=new Audio(src);a.preload='auto';const g=ctx.createGain();g.gain.value=0;
       try{ctx.createMediaElementSource(a).connect(g);g.connect(mGain);}catch(e){}
@@ -1421,7 +1453,7 @@ const Sfx=window.Sfx=(()=>{
     tr.g.gain.setValueAtTime(0,t);tr.g.gain.linearRampToValueAtTime(1,t+fade);tr.a.play().catch(()=>{});}
   function nextTrack(){const old=tracks[ti];old.g.gain.setTargetAtTime(0,ctx.currentTime,1.3);setTimeout(()=>{if(tracks[ti]!==old)old.a.pause();},7000);
     ti=(ti+1)%tracks.length;startTrack(ti,4);}
-  function musicLevel(){if(!mGain)return;const t=ctx.currentTime;mGain.gain.setTargetAtTime(mus?MVOL:0,t,.8);
+  function musicLevel(){if(!mGain)return;const t=ctx.currentTime;mGain.gain.setTargetAtTime(mus?.48*vM:0,t,.3);
     if(droneG)droneG.gain.setTargetAtTime(mus?.35:1,t,1.5);}
   function musicStart(){if(!ctx||!mus||musOn)return;musicInit();musOn=true;startTrack(ti,6);musicLevel();}
   function musicStop(){musOn=false;musicLevel();setTimeout(()=>{if(!musOn)tracks.forEach(x=>x.a.pause());},2500);}
@@ -1437,8 +1469,10 @@ const Sfx=window.Sfx=(()=>{
   function noise(dur){const b=ctx.createBuffer(1,Math.max(1,Math.floor(ctx.sampleRate*dur)),ctx.sampleRate),d=b.getChannelData(0);
     for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;const s=ctx.createBufferSource();s.buffer=b;return s;}
   const api={
-    get on(){return on;},get music(){return mus;},
-    toggleMusic(){mus=!mus;store.set('music',mus);api.unlock();if(mus){if(amb)musicStart();}else musicStop();return mus;},
+    get on(){return on;},get volSfx(){return vS;},get volMus(){return vM;},
+    // réglage des volumes (0 à 1) : bruitages et musique séparés
+    setVol(kind,v){api.unlock();if(kind==='sfx'){vS=v;store.set('volSfx',v);if(sfxBus)sfxBus.gain.setTargetAtTime(1.9*v,ctx.currentTime,.05);}
+      else{vM=v;store.set('volMus',v);const was=mus;mus=v>0;if(mus&&!musOn&&amb&&on)musicStart();else if(!mus&&was)musicStop();else musicLevel();}},
     /* sons d'interface : discrets, en verre et bois */
     tick(p=1){if(!ok())return;tone(1250*p,{dur:.06,vol:.035,wet:.15});const s=noise(.012),f=ctx.createBiquadFilter(),g=ctx.createGain(),t0=ctx.currentTime;
       f.type='bandpass';f.frequency.value=3200*p;f.Q.value=2;g.gain.setValueAtTime(.05,t0);g.gain.exponentialRampToValueAtTime(.0001,t0+.012);s.connect(f);f.connect(g);out(g,.1);s.start(t0);},
@@ -1645,7 +1679,7 @@ const HG=window.HG=(()=>{
   }
   async function round(id){
     Sfx.scan();
-    solved=false;hint=0;tries=0;panel.classList.remove('solved');document.getElementById('hgFinal').hidden=true;msgEl.textContent='';inp.value='';
+    cancelAuto();solved=false;hint=0;tries=0;panel.classList.remove('solved');document.getElementById('hgFinal').hidden=true;msgEl.textContent='';inp.value='';
     const ids=pool();cur=byId[id||ids.filter(x=>!cur||x!==cur.id)[Math.floor(Math.random()*Math.max(1,ids.filter(x=>!cur||x!==cur.id).length))]||ids[0]];
     clueEl.textContent=t('hg_loading');setButtons();credit(false);
     let g;try{g=await loadModel(cur.id);}catch(e){clueEl.textContent=t('hg_nogl');return;}
@@ -1674,6 +1708,7 @@ const HG=window.HG=(()=>{
     round();
   }
   function stop(){
+    cancelAuto();
     if(!active)return;active=false;document.body.classList.remove('hg','hgbig');cvs.classList.remove('on');
     gsap.to(cvs,{opacity:0,duration:.35});gsap.to('#holo',{opacity:1,duration:.6});
     gsap.to(panel,{opacity:0,scaleY:.02,duration:.3,ease:'power2.in',onComplete:()=>panel.style.visibility='hidden'});
@@ -1691,7 +1726,17 @@ const HG=window.HG=(()=>{
     if(!REDUCED)gsap.fromTo(cvs,{filter:'brightness(2.4)'},{filter:'brightness(1)',duration:.9,clearProps:'filter'});
     const left=Object.keys(MODELS).filter(id=>byId[id]&&!found.has(id)).length;
     if(!left)setTimeout(()=>toast(t('hg_all')),1400);
+    autoOpen();
   }
+  /* une fois la réponse trouvée ou révélée : la fiche s'ouvre seule après un court compte à rebours (désactivable) */
+  let autoTl=null;const autoChk=document.getElementById('hgAutoChk'),autoBox=document.getElementById('hgAuto');
+  autoChk.checked=store.get('hgAutoOpen',true);
+  function cancelAuto(){if(autoTl){autoTl.kill();autoTl=null;}autoBox.classList.remove('on');}
+  function autoOpen(){cancelAuto();if(!autoChk.checked)return;const a=cur;autoBox.classList.add('on');
+    document.getElementById('hgAutoTxt').textContent=t('hg_opening');
+    autoTl=gsap.fromTo('#hgAutoBar',{width:'0%'},{width:'100%',duration:REDUCED?1.2:2.6,ease:'none',onComplete:()=>{autoTl=null;autoBox.classList.remove('on');
+      if(active&&solved&&cur===a){stop();setTimeout(()=>select(a,{fly:true,reveal:true}),350);}}});}
+  autoChk.onchange=()=>{store.set('hgAutoOpen',autoChk.checked);if(!autoChk.checked)cancelAuto();else if(solved)autoOpen();};
   function guess(e){
     e.preventDefault();if(!cur||solved)return;const g=inp.value;
     if(clean(g).length<3){msgEl.textContent=t('short');return;}
@@ -1802,19 +1847,29 @@ tome.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDe
 /* ---------- Commandes ---------- */
 document.getElementById('closeEntry').onclick=closeEntry;
 const sndBtn=document.getElementById('sndBtn');
-function syncSnd(){sndBtn.classList.toggle('off',!Sfx.on);sndBtn.setAttribute('aria-label',t(Sfx.on?'snd_off':'snd_on'));sndBtn.title=t(Sfx.on?'snd_off':'snd_on');}
-sndBtn.onclick=()=>{Sfx.toggle();syncSnd();};
-const musBtn=document.getElementById('musBtn');
-function syncMus(){musBtn.classList.toggle('off',!Sfx.music);const k=Sfx.music?'mus_off':'mus_on';musBtn.setAttribute('aria-label',t(k));musBtn.title=t(k);}
-musBtn.onclick=()=>{Sfx.toggleMusic();syncMus();};syncSnd();syncMus();
+function syncSnd(){sndBtn.classList.toggle('off',!Sfx.on);}
+new MutationObserver(()=>document.body.classList.toggle('codexOpen',document.getElementById('codex').classList.contains('open'))).observe(document.getElementById('codex'),{attributes:true,attributeFilter:['class']});
+const sndPop=document.getElementById('sndPop'),vS=document.getElementById('volSfx'),vM=document.getElementById('volMus');
+function syncMus(){const s=Math.round(Sfx.volSfx*100),m=Math.round(Sfx.volMus*100);vS.value=s;vM.value=m;
+  vS.style.setProperty('--p',s+'%');vM.style.setProperty('--p',m+'%');
+  document.getElementById('volSfxN').textContent=s;document.getElementById('volMusN').textContent=m;
+  document.getElementById('sndMute').textContent=t(Sfx.on?'snd_off':'snd_on');sndPop.classList.toggle('muted',!Sfx.on);
+  sndBtn.setAttribute('aria-label',t('snd_t'));sndBtn.title=t('snd_t');}
+function placeSndPop(){const r=sndBtn.getBoundingClientRect();sndPop.style.top=(r.bottom+10)+'px';sndPop.style.left=Math.max(12,Math.min(innerWidth-262,r.right-250))+'px';}
+sndBtn.onclick=e=>{e.stopPropagation();Sfx.unlock();if(sndPop.hidden){syncMus();placeSndPop();sndPop.hidden=false;if(!REDUCED)gsap.fromTo(sndPop,{opacity:0,y:-6},{opacity:1,y:0,duration:.25});}else sndPop.hidden=true;};
+document.getElementById('sndMute').onclick=()=>{Sfx.toggle();syncSnd();syncMus();};
+vS.oninput=()=>{Sfx.setVol('sfx',vS.value/100);syncMus();};vS.onchange=()=>Sfx.tick();
+vM.oninput=()=>{Sfx.setVol('mus',vM.value/100);syncMus();};
+document.addEventListener('pointerdown',e=>{if(!sndPop.hidden&&!sndPop.contains(e.target)&&e.target.closest('#sndBtn')!==sndBtn)sndPop.hidden=true;});
+addEventListener('resize',()=>{if(!sndPop.hidden)placeSndPop();});
+syncSnd();syncMus();
 /* sound design des boutons : un son logique selon l'action (délégation au clic) */
-const UI_SKIP=new Set(['gHint','gGive','hgHint','hgGive','openBtn','sndBtn']);
+const UI_SKIP=new Set(['gHint','gGive','hgHint','hgGive','openBtn','sndBtn','sndMute']);
 document.addEventListener('click',e=>{const b=e.target.closest('button,.row,[role=button]');if(!b||b.disabled||UI_SKIP.has(b.id)||(b.type==='submit'&&b.form)||b.closest('#tome'))return;
   setTimeout(()=>{const id=b.id;
     if(id==='closeEntry'||id==='hgClose'||id==='helpClose'||b.classList.contains('close'))Sfx.whoosh(false);
     else if(id==='maxEntry')Sfx.whoosh(!entryCompact);
     else if(id==='maxCodex'||id==='hgMax')Sfx.whoosh(b.closest('.max')||document.body.classList.contains('hgbig')?true:false);
-    else if(id==='musBtn')Sfx.toggleTone(Sfx.music);
     else if(id==='spinBtn')Sfx.toggleTone(spin);
     else if(b.dataset.c&&!b.closest('#codex'))Sfx.toggleTone(!document.querySelector('#legend [data-c="'+b.dataset.c+'"].off'));
     else if(id==='surprise')Sfx.shimmer();
