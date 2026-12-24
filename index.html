@@ -1392,22 +1392,26 @@ function openBook(){
    Tout passe par une réverbération de « bibliothèque » commune.
    ========================================================================= */
 const Sfx=window.Sfx=(()=>{
-  let ctx=null,master,fx,on=store.get('sound',true),amb=false;const buf={};
+  let ctx=null,master,fx,sfxBus,on=store.get('sound',true),amb=false;const buf={};
   const FILES={page:'assets/sfx/page.mp3',pages:'assets/sfx/pages.mp3',pose:'assets/sfx/pose.mp3',holo:'assets/sfx/holo.mp3'};
   function init(){
     if(ctx)return ctx;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;
-    ctx=new AC();master=ctx.createGain();master.gain.value=on?.9:0;master.connect(ctx.destination);
+    ctx=new AC();master=ctx.createGain();master.gain.value=on?.9:0;
+    // limiteur doux pour que les effets plus forts ne saturent jamais
+    const lim=ctx.createDynamicsCompressor();lim.threshold.value=-8;lim.knee.value=6;lim.ratio.value=4;lim.attack.value=.003;lim.release.value=.2;
+    master.connect(lim);lim.connect(ctx.destination);
+    sfxBus=ctx.createGain();sfxBus.gain.value=1.5;sfxBus.connect(master); // bus des bruitages : plus présent que la musique
     // réverbération : une impulsion de bruit qui s'éteint en 2,4 s
     const len=Math.floor(ctx.sampleRate*2.4),ir=ctx.createBuffer(2,len,ctx.sampleRate);
     for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<len;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/len,3.2);}
-    const conv=ctx.createConvolver();conv.buffer=ir;fx=ctx.createGain();fx.gain.value=.22;fx.connect(conv);conv.connect(master);
+    const conv=ctx.createConvolver();conv.buffer=ir;fx=ctx.createGain();fx.gain.value=.22;fx.connect(conv);conv.connect(sfxBus);
     for(const k in FILES)fetch(FILES[k]).then(r=>r.arrayBuffer()).then(b=>ctx.decodeAudioData(b)).then(d=>{buf[k]=d;}).catch(()=>{});
     document.addEventListener('visibilitychange',()=>{if(!ctx)return;const c=tracks[ti];if(document.hidden){ctx.suspend();if(c&&musOn)c.a.pause();}else if(on){ctx.resume();if(c&&musOn)c.a.play().catch(()=>{});}});
     return ctx;}
   const ok=()=>ctx&&on;
   /* musique d'ambiance : deux morceaux qui s'enchaînent en fondu, sous le drone */
   const MUSIC=['assets/sfx/musique1.mp3','assets/sfx/musique2.mp3'];let mus=store.get('music',true),mGain=null,tracks=[],ti=0,musOn=false,droneG=null;
-  const MVOL=.55;
+  const MVOL=.38;
   function musicInit(){if(mGain||!ctx)return;mGain=ctx.createGain();mGain.gain.value=0;mGain.connect(master);
     tracks=MUSIC.map(src=>{const a=new Audio(src);a.preload='auto';const g=ctx.createGain();g.gain.value=0;
       try{ctx.createMediaElementSource(a).connect(g);g.connect(mGain);}catch(e){}
@@ -1421,7 +1425,7 @@ const Sfx=window.Sfx=(()=>{
     if(droneG)droneG.gain.setTargetAtTime(mus?.35:1,t,1.5);}
   function musicStart(){if(!ctx||!mus||musOn)return;musicInit();musOn=true;startTrack(ti,6);musicLevel();}
   function musicStop(){musOn=false;musicLevel();setTimeout(()=>{if(!musOn)tracks.forEach(x=>x.a.pause());},2500);}
-  function out(g,wet=.35){g.connect(master);const s=ctx.createGain();s.gain.value=wet;g.connect(s);s.connect(fx);}
+  function out(g,wet=.35,dest){g.connect(dest||sfxBus);const s=ctx.createGain();s.gain.value=wet;g.connect(s);s.connect(fx);}
   function play(k,{vol=1,rate=1,delay=0}={}){if(!ok()||!buf[k])return;const s=ctx.createBufferSource();s.buffer=buf[k];s.playbackRate.value=rate;
     const g=ctx.createGain();g.gain.value=vol;s.connect(g);out(g,.3);s.start(ctx.currentTime+delay);}
   function tone(f,{t=0,dur=1.2,vol=.18,type='sine',wet=.5,attack=.004}={}){if(!ok())return;
@@ -1481,7 +1485,7 @@ const Sfx=window.Sfx=(()=>{
     // ambiance : drone grave de la salle, bourdonnement du projecteur, crépitement de bougie
     ambience(){if(!ctx||amb)return;amb=true;const t0=ctx.currentTime;
       const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=260;const g=ctx.createGain();
-      g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.05,t0+4);droneG=ctx.createGain();lp.connect(g);g.connect(droneG);out(droneG,.5);musicStart();
+      g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.05,t0+4);droneG=ctx.createGain();lp.connect(g);g.connect(droneG);out(droneG,.5,master);musicStart();
       [55,82.4,110.3].forEach((f,i)=>{const o=ctx.createOscillator(),og=ctx.createGain();o.type='triangle';o.frequency.value=f;o.detune.value=(i-1)*6;
         og.gain.value=i===2?.3:.6;o.connect(og);og.connect(lp);o.start();});
       const lfo=ctx.createOscillator(),lg=ctx.createGain();lfo.frequency.value=.07;lg.gain.value=.018;lfo.connect(lg);lg.connect(g.gain);lfo.start();
