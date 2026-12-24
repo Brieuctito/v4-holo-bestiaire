@@ -1393,7 +1393,7 @@ function openBook(){
    ========================================================================= */
 const Sfx=window.Sfx=(()=>{
   let ctx=null,master,fx,on=store.get('sound',true),amb=false;const buf={};
-  const FILES={page:'assets/sfx/page.mp3',pages:'assets/sfx/pages.mp3',pose:'assets/sfx/pose.mp3'};
+  const FILES={page:'assets/sfx/page.mp3',pages:'assets/sfx/pages.mp3',pose:'assets/sfx/pose.mp3',holo:'assets/sfx/holo.mp3'};
   function init(){
     if(ctx)return ctx;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;
     ctx=new AC();master=ctx.createGain();master.gain.value=on?.9:0;master.connect(ctx.destination);
@@ -1473,7 +1473,8 @@ const Sfx=window.Sfx=(()=>{
     coins(n){let t=.8;for(let i=0;i<Math.min(n,10);i++){tone(2400+i*90,{t,dur:.22,vol:.05,wet:.4});t+=Math.max(.035,.09-i*.007);}},
     spend(){tone(1800,{dur:.2,vol:.05});tone(1350,{t:.07,dur:.3,vol:.04});},
     // balayage de l'hologramme (Hologuess)
-    scan(){if(!ok())return;const s=noise(1.3),f=ctx.createBiquadFilter(),g=ctx.createGain(),t0=ctx.currentTime;f.type='bandpass';f.Q.value=8;
+    // apparition de l'hologramme (Hologuess) : bruitage enregistré, sinon balayage synthétisé
+    scan(){if(!ok())return;if(buf.holo){play('holo',{vol:.85});return;}const s=noise(1.3),f=ctx.createBiquadFilter(),g=ctx.createGain(),t0=ctx.currentTime;f.type='bandpass';f.Q.value=8;
       f.frequency.setValueAtTime(400,t0);f.frequency.exponentialRampToValueAtTime(5000,t0+1.2);
       g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.12,t0+.15);g.gain.exponentialRampToValueAtTime(.0001,t0+1.3);
       s.connect(f);f.connect(g);out(g,.4);s.start(t0);},

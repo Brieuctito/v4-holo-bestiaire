@@ -47,4 +47,7 @@ Musiques d'ambiance (Pixabay, licence de contenu Pixabay), normalisées et réen
 - `assets/sfx/musique1.mp3` : « The Mountain – Animal Documentary » par The_Mountain, Pixabay (n° 132366).
 - `assets/sfx/musique2.mp3` : « Mystery Mystic Mystical Music » par Monume, Pixabay (n° 636281).
 
+Bruitage de l'hologramme (Pixabay, licence de contenu Pixabay) :
+- `assets/sfx/holo.mp3` : « Futuristic Holographic Interface Menu Opening » par vadim_makes_sound, Pixabay (n° 566063).
+
 Tous les autres sons (cloches, éclats, projecteur, balayage, ambiance, bougie) sont synthétisés dans le navigateur par le code de l'Atlas.
