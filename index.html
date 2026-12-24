@@ -1,7 +1,7 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js"}}</script>
+<!doctype html><html lang="fr" translate="no" class="notranslate"><head><meta charset=utf8><meta name="google" content="notranslate"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js"}}</script>
 </head><body>
 <!doctype html>
-<html lang="fr">
+<html lang="fr" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -590,6 +590,56 @@ body.hg #entry{visibility:hidden!important}
 @media (prefers-reduced-motion:reduce){
   #scan::after,.btn-open::after,.tome .seal::after{animation:none}
 }
+
+/* ===== légende : panneau holographique à gauche (bureau) ===== */
+#legend .lg-h,#legend .seaChip{display:none}
+@media (min-width:861px){
+  #legend{left:max(22px,calc(50vw - 676px));right:auto;top:50%;bottom:auto;margin:-150px 0 0;width:272px;max-width:none;flex-direction:column;flex-wrap:nowrap;gap:3px;
+    padding:16px 14px 14px;color:#c6f5ff;border:1px solid rgba(127,233,255,.3);border-radius:4px;mix-blend-mode:screen;
+    background:linear-gradient(180deg,rgba(18,70,90,.5),rgba(6,30,42,.32) 60%,rgba(6,30,42,.12)),
+      repeating-linear-gradient(0deg,rgba(127,233,255,.07) 0 1px,transparent 1px 3px);
+    box-shadow:inset 0 0 26px rgba(127,233,255,.14),0 0 34px rgba(127,233,255,.12);animation:lgFlick 7s steps(1) infinite}
+  #legend::before{content:"";position:absolute;inset:-5px;pointer-events:none;
+    background:linear-gradient(#7fe9ff,#7fe9ff) 0 0/12px 1px,linear-gradient(#7fe9ff,#7fe9ff) 0 0/1px 12px,
+      linear-gradient(#7fe9ff,#7fe9ff) 100% 0/12px 1px,linear-gradient(#7fe9ff,#7fe9ff) 100% 0/1px 12px,
+      linear-gradient(#7fe9ff,#7fe9ff) 0 100%/12px 1px,linear-gradient(#7fe9ff,#7fe9ff) 0 100%/1px 12px,
+      linear-gradient(#7fe9ff,#7fe9ff) 100% 100%/12px 1px,linear-gradient(#7fe9ff,#7fe9ff) 100% 100%/1px 12px;background-repeat:no-repeat;opacity:.85}
+  #legend::after{content:"";position:absolute;left:0;right:0;height:38px;top:0;pointer-events:none;
+    background:linear-gradient(180deg,transparent,rgba(127,233,255,.16),transparent);animation:lgScan 4.5s linear infinite}
+  #legend .lg-h{display:block;padding:0 2px 10px;margin-bottom:5px;border-bottom:1px solid rgba(127,233,255,.22)}
+  #legend .lg-h small{display:block;font:700 10px/1 var(--mono);letter-spacing:.34em;text-transform:uppercase;color:#7fe9ff;text-shadow:0 0 8px rgba(127,233,255,.8)}
+  #legend .lg-h b{display:block;margin-top:6px;font:400 9.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(198,245,255,.55)}
+  #legend .chip{position:relative;width:100%;display:grid;grid-template-columns:12px 1fr auto;align-items:center;gap:9px;padding:9px 8px 11px 9px;border-radius:2px;
+    background:linear-gradient(90deg,rgba(127,233,255,.08),transparent 80%);border:0;border-left:2px solid var(--c);box-shadow:none;
+    color:#dff9ff;font:600 10px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-align:left;text-shadow:0 0 6px rgba(127,233,255,.5);transition:background .2s,opacity .2s,transform .2s}
+  #legend .chip:hover{background:linear-gradient(90deg,rgba(127,233,255,.2),transparent 90%);transform:translateX(3px)}
+  #legend .chip em{font:500 9.5px/1 var(--mono);letter-spacing:.06em;font-style:normal;color:rgba(198,245,255,.6)}
+  #legend .chip::after{content:"";position:absolute;left:30px;right:8px;bottom:4px;height:2px;background:linear-gradient(90deg,var(--c) var(--p),rgba(127,233,255,.12) var(--p));opacity:.7}
+  #legend .chip i{width:8px;height:8px;transform:rotate(45deg);border-radius:1px}
+  #legend .chip.off{opacity:.34;background:none}
+  #legend .chip.off i{background:none;border:1px solid var(--c)}
+  body.seaOpen #legend{opacity:.3!important;pointer-events:none!important;transition:opacity .4s}
+}
+@keyframes lgFlick{0%,100%{opacity:1}43%{opacity:.86}44%{opacity:1}71%{opacity:.93}72%{opacity:1}}
+@keyframes lgScan{0%{transform:translateY(-40px)}100%{transform:translateY(320px)}}
+@media (max-width:860px){#legend .seaChip{display:flex;border-color:rgba(127,233,255,.6);color:#bff3ff}#legend .seaChip.on{background:rgba(127,233,255,.28);color:#fff}}
+@media (prefers-reduced-motion:reduce){#legend,#legend::after{animation:none!important}}
+/* ===== projecteur Terre / Marin, à droite sur le pupitre ===== */
+#deskSea{position:fixed;z-index:5;transform:translate(-50%,-50%);display:flex;padding:3px;gap:3px;border-radius:5px;
+  background:linear-gradient(180deg,#c99a4b,#8a5f22 55%,#6b4515);border:1px solid #e8c37a;box-shadow:0 0 0 2px rgba(40,24,6,.7),0 4px 14px rgba(0,0,0,.6),0 0 22px rgba(255,181,71,.25);transition:opacity .4s}
+#deskSea button{display:flex;flex-direction:column;align-items:center;gap:3px;min-width:44px;padding:5px 6px 6px;border:0;border-radius:3px;cursor:pointer;
+  background:linear-gradient(180deg,rgba(40,24,6,.15),rgba(40,24,6,.35));color:#2a1803;text-shadow:0 1px 0 rgba(255,230,170,.5);font:700 8px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;transition:all .25s}
+#deskSea button span{font-size:13px;letter-spacing:0;line-height:1}
+#deskSea button:hover{background:rgba(255,230,170,.25)}
+#deskSea button.on{background:radial-gradient(circle at 50% 30%,rgba(190,245,255,.95),rgba(60,170,200,.85) 70%);color:#04202a;text-shadow:0 0 6px rgba(255,255,255,.8);box-shadow:inset 0 0 0 1px #bff3ff,0 0 16px rgba(127,233,255,.8)}
+body.focus #deskSea,body.hg #deskSea{opacity:0!important;pointer-events:none!important}
+@media (max-width:860px){#deskSea{display:none}}
+#sea3d{position:fixed;inset:0;width:100vw;height:100vh;z-index:4;mix-blend-mode:screen;pointer-events:none;opacity:0;cursor:grab;touch-action:none}
+body.seaOpen #sea3d{pointer-events:auto;opacity:1}
+#seaTip{position:fixed;z-index:9;pointer-events:none;padding:7px 10px;border-radius:5px;background:rgba(3,18,26,.92);border:1px solid rgba(127,233,255,.45);font:600 11px/1.2 var(--mono);letter-spacing:.08em;color:#eafcff;opacity:0;transform:translate(14px,-50%);transition:opacity .15s}
+#seaTip small{display:block;font-weight:400;color:#8fc9d6;margin-top:3px;letter-spacing:.04em}
+body.seaOpen #readout,body.seaOpen #nudge{opacity:0!important;pointer-events:none!important}
+@media (min-width:861px){#legend .chip.seaChip{display:none}}
 </style>
 </head>
 <body>
@@ -651,6 +701,8 @@ body.hg #entry{visibility:hidden!important}
   <button class="chip" id="helpBtn" data-ia="help_a">?</button>
 </div>
 
+<div class="hud" id="deskSea" data-p="822,700" role="group" aria-label="Projection"><button type="button" data-m="globe" class="on"><span>◍</span><b data-i="sea_globe">Globe</b></button><button type="button" data-m="sea"><span>≋</span><b data-i="sea_sea">Marin</b></button><button type="button" data-m="sky"><span>☁</span><b data-i="sea_sky">Ciel</b></button><button type="button" data-m="land"><span>▲</span><b data-i="sea_land">Terre</b></button><button type="button" data-m="bugs"><span>✳</span><b data-i="sea_bugs">Insectes</b></button></div>
+<canvas id="sea3d" aria-hidden="true"></canvas><div id="seaTip"></div>
 <button class="hud" id="deskCodex" data-p="540,700,150" aria-label="Codex"><span class="ring"></span><span class="pl"><small>Codex</small><b><i id="deskN">0</i>/<i id="deskT">206</i></b></span></button>
 <section id="holoCodex" aria-label="Codex holographique" hidden>
   <div class="hc-in">
@@ -764,7 +816,7 @@ const I18N={
   open:"Ouvrir le bestiaire",hint:"ou appuie sur Entrée",brandsub:"Holo-bestiaire",surprise:"✦ Surprends-moi",spin_on:"Rotation : on",spin_off:"Rotation : off",
   codex_sub:"Les créatures que tu as consignées",logged:"Consignées",search:"Chercher une créature, un lieu…",all:"Tout",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"Comment explorer",ok:"Compris",
-  help:["<b>Éclats ◈</b> : une réponse exacte rapporte le double d'une réponse générale. Énigme : 4, 6 ou 8 selon le niveau (◆ à ◆◆◆), la moitié si la réponse est générale. Hologuess : 6, 8 ou 10. <b>Parfait</b> (réponse exacte, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
+  help:["<b>Éclats ◈</b> : une réponse exacte rapporte le double d'une réponse générale. Énigme : 4, 6 ou 8 selon le niveau (◆ à ◆◆◆), la moitié si la réponse est générale. Hologuess : 6, 8 ou 10. <b>Parfait</b> (réponse exacte, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Le <b>projecteur</b> à droite du pupitre change la projection : <b>Marin</b>, <b>Ciel</b>, <b>Terre</b> ou <b>Insectes</b>. Touche une créature holographique pour ouvrir sa fiche.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
   unknown:"Créature inconnue",touch:"Touche pour deviner son nom",who:"Qui suis-je ? Lis la légende et écris mon nom.",guess_ph:"Écris son nom…",guess_go:"Valider",hint_b:"Indice",give:"Révéler",riddle_sub:"Créature à identifier",nope:"Ce n'est pas ça. Relis la légende.",warm:"Tu chauffes : un mot est juste.",hint1:"Indice : ",short:"Écris au moins 3 lettres.",hidden:"Une créature se cache ici. Touche le losange pour la consigner.",
   newentry:"Nouvelle<br>entrée<br>consignée",q:"Pour aller plus loin",warn:"Fiche en cours de vérification scientifique.",checked:"Fiche vérifiée en décembre 2026",src:"source",
   photo:"Planche",nophoto:"Aucune planche libre trouvée pour cette créature.",loadphoto:"La planche se dessine…",didyou:"Le savais-tu ?",
@@ -778,7 +830,7 @@ const I18N={
   hg_model:"Hologramme 3D : {a} · {l}",hg_model_full:"Hologramme 3D : « {t} » par {a} · {l}",hg_all:"Tu as identifié toutes les projections disponibles. D'autres arrivent.",
   shards:"éclats",shard_tip:"Éclats holographiques : gagne-les en devinant, dépense-les en indices et révélations.",
   broke:"Il te manque {n} éclat(s). Gagne-en en devinant une énigme ou un Hologuess.",
-  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",snd_on:"Activer le son",snd_off:"Couper le son",mus_on:"Activer la musique",mus_off:"Couper la musique",snd_t:"Son",b_lbl:"Bonus",b_next:"Suivant",b_end:"Terminer",b_skip:"Passer les bonus",b_iucn_t:"Statut UICN",b_iucn_q:"Quel est son statut sur la liste rouge de l'UICN ?",b_iucn_w:"Son statut UICN est : {s}.",b_sum:"Bonus : <b>{ok}/{n}</b> bonnes réponses",b_perfect:"Série parfaite : <b>+1 ◈</b>",b_ok:"Bonne réponse !",b_ko:"Raté.",family:"Famille",hc_sub:"Archives holographiques",hc_found:"découvertes",hc_all:"Tout",hc_mine:"Mes découvertes",hc_every:"Toutes les créatures",hc_none:"Aucune découverte pour l'instant. Résous une énigme sur la Terre ou lance Hologuess : chaque créature trouvée s'archive ici.",hc_lock:"Inconnue",vol_sfx:"Effets",vol_mus:"Musique",hg_auto:"Ouvrir la fiche automatiquement",hg_opening:"Ouverture de la fiche…",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",
+  win_toast:"Bien trouvé : +{n} ◈",hint_cost:"Indice",give_cost:"Révéler",enlarge:"Agrandir",wallet_l:"éclats",snd_on:"Activer le son",snd_off:"Couper le son",mus_on:"Activer la musique",mus_off:"Couper la musique",snd_t:"Son",b_lbl:"Bonus",b_next:"Suivant",b_end:"Terminer",b_skip:"Passer les bonus",b_iucn_t:"Statut UICN",b_iucn_q:"Quel est son statut sur la liste rouge de l'UICN ?",b_iucn_w:"Son statut UICN est : {s}.",b_sum:"Bonus : <b>{ok}/{n}</b> bonnes réponses",b_perfect:"Série parfaite : <b>+1 ◈</b>",b_ok:"Bonne réponse !",b_ko:"Raté.",family:"Famille",hc_sub:"Archives holographiques",hc_found:"découvertes",hc_all:"Tout",hc_mine:"Mes découvertes",hc_every:"Toutes les créatures",hc_none:"Aucune découverte pour l'instant. Résous une énigme sur la Terre ou lance Hologuess : chaque créature trouvée s'archive ici.",hc_lock:"Inconnue",vol_sfx:"Effets",vol_mus:"Musique",hg_auto:"Ouvrir la fiche automatiquement",hg_opening:"Ouverture de la fiche…",wallet_a:"Tes éclats",bal_l:"Solde",wallet_help:"<b>◈ Éclats</b> : tu en gagnes en trouvant une créature (énigme ou Hologuess), davantage si ta réponse est précise et sans indice. Ils servent à payer les indices et les révélations.",shrink:"Réduire sur le côté",enlarge_holo:"Agrandir l'hologramme",tour_skip:"Passer",tour_next:"Suivant",tour_done:"C'est parti",tour_again:"Revoir la visite",tour_step:"Étape {i} sur {n}",lg_t:"Filtres",lg_s:"Catégories projetées",sea_globe:"Globe",sea_sea:"Marin",sea_sky:"Ciel",sea_land:"Terre",sea_bugs:"Insectes",sea_tip:"toucher pour ouvrir la fiche",sea_lock:"Créature inconnue",sea_lock_tip:"toucher pour l'identifier",sea_lbl:"Projection",
   tour:[["La Terre","Fais-la tourner en glissant, zoome à la molette ou en pinçant. Chaque losange est une créature inconnue."],
         ["Le codex","Tes découvertes sont archivées dans le pupitre. Touche la plaque Codex : la Terre laisse place aux archives holographiques, où chaque carte ouvre sa fiche."],
         ["Hologuess","Seule la silhouette 3D est projetée : devine l'animal. Plus la créature est obscure (◆◆◆), plus elle rapporte d'éclats ◈, que tu dépenses en indices."],
@@ -792,7 +844,7 @@ const I18N={
   open:"Open the bestiary",hint:"or press Enter",brandsub:"Holo-bestiary",surprise:"✦ Surprise me",spin_on:"Spin: on",spin_off:"Spin: off",
   codex_sub:"The creatures you have logged",logged:"Logged",search:"Search a creature, a place…",all:"All",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"How to explore",ok:"Got it",
-  help:["<b>Shards ◈</b>: an exact answer earns twice a general one. Riddle: 4, 6 or 8 by level (◆ to ◆◆◆), half for a general answer. Hologuess: 6, 8 or 10. <b>Perfect</b> (exact, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
+  help:["<b>Shards ◈</b>: an exact answer earns twice a general one. Riddle: 4, 6 or 8 by level (◆ to ◆◆◆), half for a general answer. Hologuess: 6, 8 or 10. <b>Perfect</b> (exact, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","The <b>projector</b> on the right of the desk switches the projection: <b>Ocean</b>, <b>Sky</b>, <b>Land</b> or <b>Insects</b>. Tap a holographic creature to open its entry.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
   unknown:"Unknown creature",touch:"Tap to guess its name",who:"Who am I? Read the legend and type my name.",guess_ph:"Type its name…",guess_go:"Check",hint_b:"Hint",give:"Reveal",riddle_sub:"Creature to identify",nope:"Not quite. Read the legend again.",warm:"Getting warm: one word is right.",hint1:"Hint: ",short:"Type at least 3 letters.",hidden:"A creature hides here. Tap the diamond to log it.",
   newentry:"New<br>entry<br>logged",q:"Go further",warn:"Entry under scientific review.",checked:"Entry checked in December 2026",src:"source",
   photo:"Plate",nophoto:"No free plate found for this creature.",loadphoto:"The plate is being drawn…",didyou:"Did you know?",
@@ -806,7 +858,7 @@ const I18N={
   hg_model:"3D hologram: {a} · {l}",hg_model_full:"3D hologram: “{t}” by {a} · {l}",hg_all:"You've identified every available projection. More are coming.",
   shards:"shards",shard_tip:"Holographic shards: earn them by guessing, spend them on hints and reveals.",
   broke:"You need {n} more shard(s). Earn some by solving a riddle or a Hologuess.",
-  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",snd_on:"Turn sound on",snd_off:"Mute",mus_on:"Turn music on",mus_off:"Turn music off",snd_t:"Sound",b_lbl:"Bonus",b_next:"Next",b_end:"Finish",b_skip:"Skip bonus",b_iucn_t:"IUCN status",b_iucn_q:"What is its IUCN Red List status?",b_iucn_w:"Its IUCN status is: {s}.",b_sum:"Bonus: <b>{ok}/{n}</b> correct",b_perfect:"Perfect run: <b>+1 ◈</b>",b_ok:"Correct!",b_ko:"Missed.",family:"Family",hc_sub:"Holographic archives",hc_found:"discoveries",hc_all:"All",hc_mine:"My discoveries",hc_every:"All creatures",hc_none:"No discoveries yet. Solve a riddle on the Earth or play Hologuess: every creature you find is archived here.",hc_lock:"Unknown",vol_sfx:"Effects",vol_mus:"Music",hg_auto:"Open the entry automatically",hg_opening:"Opening the entry…",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",
+  win_toast:"Well found: +{n} ◈",hint_cost:"Hint",give_cost:"Reveal",enlarge:"Enlarge",wallet_l:"shards",snd_on:"Turn sound on",snd_off:"Mute",mus_on:"Turn music on",mus_off:"Turn music off",snd_t:"Sound",b_lbl:"Bonus",b_next:"Next",b_end:"Finish",b_skip:"Skip bonus",b_iucn_t:"IUCN status",b_iucn_q:"What is its IUCN Red List status?",b_iucn_w:"Its IUCN status is: {s}.",b_sum:"Bonus: <b>{ok}/{n}</b> correct",b_perfect:"Perfect run: <b>+1 ◈</b>",b_ok:"Correct!",b_ko:"Missed.",family:"Family",hc_sub:"Holographic archives",hc_found:"discoveries",hc_all:"All",hc_mine:"My discoveries",hc_every:"All creatures",hc_none:"No discoveries yet. Solve a riddle on the Earth or play Hologuess: every creature you find is archived here.",hc_lock:"Unknown",vol_sfx:"Effects",vol_mus:"Music",hg_auto:"Open the entry automatically",hg_opening:"Opening the entry…",wallet_a:"Your shards",bal_l:"Balance",wallet_help:"<b>◈ Shards</b>: you earn them by finding a creature (riddle or Hologuess), more when your answer is precise and hint-free. Spend them on hints and reveals.",shrink:"Shrink to the side",enlarge_holo:"Enlarge the hologram",tour_skip:"Skip",tour_next:"Next",tour_done:"Let's go",tour_again:"Replay the tour",tour_step:"Step {i} of {n}",lg_t:"Filters",lg_s:"Projected categories",sea_globe:"Globe",sea_sea:"Ocean",sea_sky:"Sky",sea_land:"Land",sea_bugs:"Insects",sea_tip:"tap to open the entry",sea_lock:"Unknown creature",sea_lock_tip:"tap to identify it",sea_lbl:"Projection",
   tour:[["The Earth","Spin it by dragging, zoom with the wheel or a pinch. Each diamond is an unknown creature."],
         ["The codex","Your discoveries are archived in the lectern. Tap the Codex plate: the Earth gives way to the holographic archives, where each card opens its entry."],
         ["Hologuess","Only the 3D silhouette is projected: guess the animal. The more obscure the creature (◆◆◆), the more shards ◈ it earns, to spend on hints."],
@@ -893,6 +945,7 @@ function sceneFit(){
   const im=document.getElementById('roomImg');
   Object.assign(im.style,{width:SCENE.w*SK.k+'px',height:SCENE.h*SK.k+'px',left:SK.ox+'px',top:SK.oy+'px'});
   {const d=document.getElementById('deskCodex');if(d){const [x,y]=d.dataset.p.split(',').map(Number),p=mapP(x,y);d.style.left=p[0]+'px';d.style.top=p[1]+'px';d.style.fontSize=Math.max(.75,Math.min(1.15,SK.k))+'em';}}
+  {const d=document.getElementById('deskSea');if(d){const [x,y]=d.dataset.p.split(',').map(Number),p=mapP(x,y);d.style.left=p[0]+'px';d.style.top=p[1]+'px';d.style.fontSize=Math.max(.75,Math.min(1.15,SK.k))+'em';}}
   document.querySelectorAll('#room .glow').forEach(g=>{const [x,y,d]=g.dataset.p.split(',').map(Number),p=mapP(x,y),s=d*SK.k;
     Object.assign(g.style,{left:p[0]+'px',top:p[1]+'px',width:s+'px',height:(g.classList.contains('cast')?s*.42:s)+'px'});});
 }
@@ -1427,13 +1480,18 @@ function wrap(g,txt,x,y,maxW,lh){const words=txt.split(' ');let line='';for(cons
    ========================================================================= */
 function renderLegend(){
   const el=document.getElementById('legend');
-  el.innerHTML=CATS.map(c=>`<button class="chip ${activeCats.has(c)?'':'off'}" data-c="${c}" style="--c:${CAT_COLOR[c]}"><i></i>${t('cats')[c]}</button>`).join('');
-  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const c=b.dataset.c;
+  const cnt=c=>{const all=ANIMALS.filter(a=>a.category===c);return [all.filter(a=>found.has(a.id)).length,all.length];};
+  el.innerHTML=`<div class="lg-h"><small>◇ ${esc(t('lg_t'))}</small><b>${esc(t('lg_s'))}</b></div>`+
+    CATS.map(c=>{const [g,n]=cnt(c);return `<button class="chip ${activeCats.has(c)?'':'off'}" data-c="${c}" style="--c:${CAT_COLOR[c]};--p:${n?Math.round(g/n*100):0}%"><i></i><span>${t('cats')[c]}</span><em>${g}/${n}</em></button>`;}).join('')+
+    [['sea','≋'],['sky','☁'],['land','▲'],['bugs','✳']].map(([m,i])=>`<button class="chip seaChip ${window.SEA&&SEA.mode===m?'on':''}" type="button" data-m="${m}">${i} ${esc(t('sea_'+m))}</button>`).join('');
+  el.querySelectorAll('.chip[data-c]').forEach(b=>b.onclick=()=>{const c=b.dataset.c;
     if(activeCats.size===CATS.length){activeCats=new Set([c]);}else if(activeCats.has(c)){activeCats.delete(c);if(!activeCats.size)activeCats=new Set(CATS);}else activeCats.add(c);
     renderLegend();});
+  el.querySelectorAll('.seaChip').forEach(b=>b.onclick=()=>{if(!window.SEA)return;SEA.mode===b.dataset.m?SEA.hide():SEA.set(b.dataset.m);});
+  if(window.SEA)SEA.sync();
 }
 function applyLang(){
-  document.documentElement.lang=LANG;
+  document.documentElement.lang=LANG;document.documentElement.setAttribute('translate','no');
   document.querySelectorAll('[data-i]').forEach(e=>{const v=t(e.dataset.i);if(typeof v==='string')e.innerHTML=v;});
   document.querySelectorAll('[data-iph]').forEach(e=>e.placeholder=t(e.dataset.iph));
   document.querySelectorAll('[data-ia]').forEach(e=>e.setAttribute('aria-label',t(e.dataset.ia)));
@@ -1511,6 +1569,7 @@ function openBook(){
     .fromTo('#codex',mobile?{opacity:0}:{opacity:0,x:120,y:160,scale:.6,rotateY:30,transformPerspective:1400,transformOrigin:'100% 100%'},mobile?{opacity:1,duration:.8}:{opacity:1,x:0,y:0,scale:1,rotateY:0,duration:1,ease:'power3.out'},fast?0:5)
     .fromTo('#legend',{opacity:0,y:16},{opacity:1,y:0,duration:.6},fast?0:5.2)
     .fromTo('#deskCodex',{opacity:0},{opacity:1,duration:.8},fast?0:5.4)
+    .fromTo('#deskSea',{opacity:0},{opacity:1,duration:.8},fast?0:5.5)
     .fromTo('#readout',{opacity:0},{opacity:1,duration:.6},fast?0:5.3)
     .add(()=>{if(!store.get('toured',false)){setTimeout(()=>Tour.start(),500);}else Nudge.later();store.set('helped',true);});
   if(!fast){gsap.to('#beam',{opacity:.7,duration:2.2,yoyo:true,repeat:-1,ease:'sine.inOut',delay:4.4});
@@ -1848,7 +1907,7 @@ const HG=window.HG=(()=>{
     const b=(BONUS||{})[a.id],steps=[];
     if(b){const L=x=>x[LANG]||x.fr;
       if(earned&&b.q1)steps.push({...L(b.q1),a:b.q1.a,fixed:b.q1.fixed,val:1});
-      if(earned&&EVAL.includes(a.statut_conservation)){const I=t('iucn');steps.push({t:t('b_iucn_t'),q:t('b_iucn_q'),o:EVAL.map(k=>I[k]),a:EVAL.indexOf(a.statut_conservation),fixed:true,val:1,w:t('b_iucn_w').replace('{s}',I[a.statut_conservation])});}
+      if(earned&&EVAL.includes(a.statut_conservation)&&!b.noIucn){const I=t('iucn');steps.push({t:t('b_iucn_t'),q:t('b_iucn_q'),o:EVAL.map(k=>I[k]),a:EVAL.indexOf(a.statut_conservation),fixed:true,val:1,w:t('b_iucn_w').replace('{s}',I[a.statut_conservation])});}
       if(b.final)steps.push({...L(b.final),a:b.final.a,fixed:b.final.fixed,val:2});}
     if(!steps.length){bBox.hidden=true;autoOpen();return;}
     let i=0,ok=0;const res=[];bBox.hidden=false;
@@ -2028,6 +2087,257 @@ const HC=window.HC=(()=>{
   addEventListener('resize',()=>{if(open)size();});
   return {show,hide,get open(){return open;},toggle(){open?hide():show();}};
 })();
+/* =========================================================================
+   Modes holographiques : la Terre se replie dans le projecteur et laisse
+   place à un volume vivant (marin, ciel, terre, insectes) où évoluent les
+   créatures de l'Atlas. Three.js n'est chargé qu'à la première ouverture.
+   ========================================================================= */
+const SEA=window.SEA=(()=>{
+  const cvs=document.getElementById('sea3d'),tip=document.getElementById('seaTip');
+  const GROUND=-1.7;
+  /* f : sens de la tête du modèle vu de dessus [x,z], mesuré sur chaque modèle.
+     r/y/sp : orbite, hauteur, vitesse. walk : posé au sol. */
+  const MODES={
+    sea:{icon:'≋',key:'sea_sea',ambient:'fish',crea:[
+      {id:'megaptera_novaeangliae',size:2.6,f:[-.82,.58],r:2.3,y:.35,sp:.10},
+      {id:'orcinus_orca',size:1.6,f:[-.81,.58],r:1.6,y:-.55,sp:-.16},
+      {id:'tursiops_truncatus',size:1.05,f:[-.62,.78],r:2.6,y:-1.0,sp:.24},
+      {id:'mola_mola',size:1.1,f:[0,-1],r:1.0,y:.9,sp:-.07},
+      {id:'sphyrna_mokarran',size:1.3,f:[.58,.81],r:2.0,y:1.15,sp:.15},
+      {id:'monodon_monoceros',size:1.5,f:[0,1],r:2.8,y:-.1,sp:-.11,anim:'swim'},
+      {id:'thunnus_thynnus',size:.8,f:[0,1],r:1.3,y:-1.25,sp:.3,anim:'Swim'},
+      {id:'amphiprion_ocellaris',size:.38,f:[0,1],r:.7,y:.1,sp:.45}]},
+    sky:{icon:'☁',key:'sea_sky',ambient:'birds',crea:[
+      {id:'anser_caerulescens',size:.9,f:[1,0],r:2.2,y:.9,sp:.22,bank:1},
+      {id:'anser_caerulescens',size:.75,f:[1,0],r:2.45,y:1.05,sp:.22,bank:1,lag:.32},
+      {id:'anser_caerulescens',size:.75,f:[1,0],r:1.95,y:.75,sp:.22,bank:1,lag:.32},
+      {id:'ramphastos_toco',size:.9,f:[0,1],r:1.2,y:-.4,sp:-.3,bank:1}]},
+    land:{icon:'▲',key:'sea_land',ambient:'herd',ground:true,crea:[
+      {id:'loxodonta_africana',size:1.5,f:[.95,.3],r:2.3,sp:.05,walk:1},
+      {id:'giraffa_camelopardalis',size:1.8,f:[.8,.6],r:1.4,sp:-.06,walk:1},
+      {id:'ceratotherium_simum',size:1.15,f:[0,1],r:2.45,sp:-.045,walk:1},
+      {id:'panthera_leo',size:.8,f:[.8,-.6],r:.75,sp:.12,walk:1},
+      {id:'panthera_tigris',size:.85,f:[.95,-.3],r:1.9,sp:.09,walk:1},
+      {id:'ursus_arctos',size:.9,f:[.6,.8],r:2.5,sp:.06,walk:1},
+      {id:'saiga_tatarica',size:.6,f:[0,1],r:1.1,sp:.16,walk:1},
+      {id:'struthio_camelus',size:1.0,f:[-1,0],r:2.0,sp:-.12,walk:1},
+      {id:'vulpes_zerda',size:.32,f:[0,1],r:.4,sp:-.25,walk:1},
+      {id:'myrmecophaga_tridactyla',size:.75,f:[0,1],r:1.6,sp:.07,walk:1},
+      {id:'canis_simensis',size:.55,f:[0,1],r:2.45,sp:.14,walk:1}]},
+    bugs:{icon:'✳',key:'sea_bugs',ambient:'insects',ground:true,crea:[
+      {id:'birgus_latro',size:1.1,f:[1,0],r:1.3,sp:.06,walk:1,side:1}]}
+  };
+  const ORDER=['sea','sky','land','bugs'];
+  let mode=null,next=null,ready=false,booting=null,running=false,s=0,target=0,hover=null;
+  let THREE,R,scene,cam,world,clock,loader,mats=[],mixers=[];
+  let yaw=0,yawV=0,drag=null,moved=0;
+  const VERT=`#include <common>
+#include <skinning_pars_vertex>
+varying vec3 vN;varying vec3 vV;varying float vY;
+void main(){
+#include <beginnormal_vertex>
+#include <skinbase_vertex>
+#include <skinnormal_vertex>
+#include <begin_vertex>
+#include <skinning_vertex>
+vec4 wp=modelMatrix*vec4(transformed,1.);vY=wp.y;vec4 mv=viewMatrix*wp;vN=normalize(normalMatrix*objectNormal);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}`;
+  const FRAG=`uniform float uTime,uAlpha,uHot;uniform vec3 uCol;varying vec3 vN;varying vec3 vV;varying float vY;
+void main(){vec3 n=length(vN)>1e-5?normalize(vN):vec3(0.,0.,1.);float fr=pow(clamp(1.-abs(dot(n,normalize(vV))),0.,1.),2.2);
+  float scan=smoothstep(.55,1.,sin(vY*60.-uTime*5.))*.3;float flick=.9+.1*sin(uTime*37.)*sin(uTime*13.);
+  vec3 c=mix(uCol,vec3(1.,.82,.54),uHot)*(fr*1.3+.08+scan);gl_FragColor=vec4(c*uAlpha*flick,1.);}`;
+  function holoMat(wire,list){const m=new THREE.ShaderMaterial({vertexShader:VERT,fragmentShader:FRAG,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide,wireframe:wire,
+    uniforms:{uTime:{value:0},uAlpha:{value:0},uHot:{value:0},uCol:{value:new THREE.Color('#7fe9ff')}}});list.push(m);return m;}
+  const add=()=>({blending:THREE.AdditiveBlending,transparent:true,depthWrite:false});
+
+  /* ---------- volume commun : anneaux, colonnes, anneau de balayage ---------- */
+  function buildVolume(M){const vol=new THREE.Group();
+    const lm=new THREE.LineBasicMaterial({color:0x7fe9ff,...add(),opacity:.35});
+    const ring=(r,y,op)=>{const pts=[];for(let i=0;i<=128;i++){const a=i/128*Math.PI*2;pts.push(new THREE.Vector3(Math.cos(a)*r,y,Math.sin(a)*r));}
+      const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),lm.clone());l.userData.op=op;vol.add(l);return l;};
+    ring(3.2,GROUND,.45);ring(3.25,GROUND-.02,.2);ring(2.2,GROUND,.25);ring(3.2,1.7,.18);
+    for(let i=0;i<12;i++){const a=i/12*Math.PI*2;const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(Math.cos(a)*3.2,GROUND,Math.sin(a)*3.2),new THREE.Vector3(Math.cos(a)*3.2,1.7,Math.sin(a)*3.2)]),lm.clone());l.userData.op=.07;vol.add(l);}
+    M.scan=ring(3.2,GROUND,.5);
+    if(M.ground){ // sol holographique : grille polaire et lignes de niveau
+      for(let k=1;k<=6;k++){const l=ring(k*.52,GROUND+.005,.1+.02*k);}
+      for(let i=0;i<24;i++){const a=i/24*Math.PI*2;const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,GROUND,0),new THREE.Vector3(Math.cos(a)*3.2,GROUND,Math.sin(a)*3.2)]),lm.clone());l.userData.op=.08;vol.add(l);}}
+    // particules : plancton, nuages, poussière ou lucioles selon le mode
+    const PN=M.ambient==='birds'?900:M.ambient==='insects'?260:700,pg=new THREE.BufferGeometry(),pa=new Float32Array(PN*3),ph=new Float32Array(PN);
+    for(let i=0;i<PN;i++){let a=Math.random()*6.283,r=Math.sqrt(Math.random())*3.1,y=(Math.random()-.5)*3.3;
+      if(M.ambient==='birds'){const c=i%9,ca=c*.7+1;a=ca+(Math.random()-.5)*.5;r=1.2+(c%3)*.7+(Math.random()-.5)*.6;y=.2+(c%4)*.35+(Math.random()-.5)*.25;}
+      if(M.ambient==='herd')y=GROUND+Math.random()*.6;
+      if(M.ambient==='insects')y=GROUND+.1+Math.random()*1.6;
+      pa[i*3]=Math.cos(a)*r;pa[i*3+1]=y;pa[i*3+2]=Math.sin(a)*r;ph[i]=Math.random()*6.28;}
+    pg.setAttribute('position',new THREE.BufferAttribute(pa,3));pg.setAttribute('aPh',new THREE.BufferAttribute(ph,1));
+    const psz=M.ambient==='birds'?.22:M.ambient==='insects'?.2:.03,pop=M.ambient==='birds'?.09:.6;
+    M.pmat=new THREE.ShaderMaterial({...add(),uniforms:{uT:{value:0},uA:{value:0},uS:{value:psz*120},uO:{value:pop},uBlink:{value:M.ambient==='insects'?1:0}},
+      vertexShader:`attribute float aPh;uniform float uT,uS,uBlink;varying float vB;void main(){vec3 p=position;if(uBlink>.5){p.x+=sin(uT*.4+aPh)*.25;p.y+=sin(uT*.6+aPh*1.7)*.2;p.z+=cos(uT*.35+aPh)*.25;}
+        vB=uBlink>.5?pow(max(0.,sin(uT*1.3+aPh*3.)),8.):1.;vec4 mv=modelViewMatrix*vec4(p,1.);gl_PointSize=uS/-mv.z;gl_Position=projectionMatrix*mv;}`,
+      fragmentShader:`uniform float uA,uO;uniform float uBlink;varying float vB;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,0.,d);
+        vec3 c=uBlink>.5?vec3(1.,.9,.55):vec3(.62,.94,1.);gl_FragColor=vec4(c*a*uO*uA*(uBlink>.5?vB*1.6+.05:1.),1.);}`});
+    vol.add(new THREE.Points(pg,M.pmat));
+    return vol;}
+
+  /* ---------- nuées : poissons, oiseaux, papillons (même moteur de bancs) ---------- */
+  function flockGeometry(kind){const g=new THREE.BufferGeometry();let P,I;
+    if(kind==='fish'){P=[0,0,.5, 0,.09,0, 0,-.09,0, .05,0,0, -.05,0,0, 0,0,-.35, 0,.12,-.5, 0,-.12,-.5];I=[0,1,3, 0,3,2, 0,2,4, 0,4,1, 1,5,3, 3,5,2, 2,5,4, 4,5,1, 5,6,7, 5,7,6];}
+    else if(kind==='birds'){P=[0,0,.35, 0,0,-.3, .6,0,-.05, -.6,0,-.05, 0,.03,.1, .12,0,-.45, -.12,0,-.45];I=[0,2,1, 0,1,3, 0,4,1, 1,5,6];}
+    else{P=[0,0,.12, 0,0,-.15, .42,0,.25, .3,0,-.3, -.42,0,.25, -.3,0,-.3];I=[0,2,1, 1,2,3, 0,1,4, 1,5,4];}
+    g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setIndex(I);return g;}
+  function buildFlock(M){const kind=M.ambient==='fish'?'fish':M.ambient==='birds'?'birds':'butterfly';
+    const N=kind==='fish'?300:kind==='birds'?160:70;const F={N,kind,pos:new Float32Array(N*3),vel:new Float32Array(N*3),grp:new Uint8Array(N)};
+    const ph=new Float32Array(N);
+    for(let i=0;i<N;i++){F.grp[i]=i%3;ph[i]=Math.random()*6.28;const a=Math.random()*6.28,r=Math.random()*2.5;F.pos[i*3]=Math.cos(a)*r;F.pos[i*3+1]=kind==='fish'?(Math.random()-.5)*2.4:kind==='birds'?Math.random()*1.6:GROUND+.4+Math.random()*1.2;F.pos[i*3+2]=Math.sin(a)*r;F.vel[i*3]=Math.random()-.5;F.vel[i*3+2]=Math.random()-.5;}
+    const g=flockGeometry(kind);g.setAttribute('aPh',new THREE.InstancedBufferAttribute(ph,1));
+    const sc=kind==='fish'?.3:kind==='birds'?.22:.2,flap=kind==='fish'?0:kind==='birds'?9:16;
+    F.mat=new THREE.ShaderMaterial({...add(),side:THREE.DoubleSide,uniforms:{uT:{value:0},uA:{value:0}},
+      vertexShader:`attribute float aPh;uniform float uT;varying float vZ;void main(){vec3 p=position*${sc.toFixed(2)};
+        ${flap?`float w=abs(position.x);p.y+=sin(uT*${flap}.+aPh)*w*${kind==='birds'?'.55':'.9'}*${sc.toFixed(2)};p.x*=1.-.25*abs(sin(uT*${flap}.+aPh));`:`p.x+=sin(uT*10.+aPh)*.035*smoothstep(0.,-.2,p.z);`}
+        vZ=position.z;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(p,1.);}`,
+      fragmentShader:`uniform float uA;varying float vZ;void main(){gl_FragColor=vec4(vec3(${kind==='butterfly'?'1.,.78,.95':'.5,.92,1.'})*(.35+.35*smoothstep(-.5,.5,vZ))*uA,1.);}`});
+    F.mesh=new THREE.InstancedMesh(g,F.mat,N);F.mesh.frustumCulled=false;
+    F.bounds=kind==='fish'?[-1.5,1.5]:kind==='birds'?[-.3,1.55]:[GROUND+.3,.9];
+    F.speed=kind==='fish'?[.45,1.1]:kind==='birds'?[.8,1.5]:[.25,.7];
+    return F;}
+
+  /* ---------- troupeau au sol (silhouettes de grands herbivores qui migrent) ---------- */
+  function buildHerd(M){const N=46;const H={N,ph:new Float32Array(N),off:new Float32Array(N*2)};
+        // silhouette de gnou : corps et tête en ellipsoïdes, pattes fines, fusionnés à la main (aLeg : 0 corps, 1 et 2 paires de pattes)
+    const geo=new THREE.BufferGeometry(),P3=[],L=[],idx=[];let base=0;
+    const part=(g,leg)=>{const p=g.attributes.position.array;for(let i=0;i<p.length;i+=3){P3.push(p[i],p[i+1],p[i+2]);L.push(leg);}g.index.array.forEach(i=>idx.push(i+base));base+=p.length/3;};
+    const ell=(cx,cy,cz,sx,sy,sz,rx)=>{const g=new THREE.SphereGeometry(1,10,7);g.scale(sx,sy,sz);if(rx)g.rotateX(rx);g.translate(cx,cy,cz);return g;};
+    part(ell(0,.3,0,.07,.075,.17),0);part(ell(0,.33,.12,.055,.07,.06),0);part(ell(0,.36,.2,.03,.035,.07,.6),0);part(ell(0,.29,-.17,.012,.05,.012),0);
+    const leg=(x,z,k)=>{const g=new THREE.CylinderGeometry(.011,.008,.24,5);g.translate(x,.12,z);part(g,k);};
+    leg(.035,.11,1);leg(-.035,.11,2);leg(.035,-.11,2);leg(-.035,-.11,1);
+    geo.setAttribute('position',new THREE.Float32BufferAttribute(P3,3));geo.setAttribute('aLeg',new THREE.Float32BufferAttribute(L,1));geo.setIndex(idx);
+    for(let i=0;i<N;i++){H.ph[i]=Math.random()*6.28;H.off[i*2]=(Math.random()-.5)*.9;H.off[i*2+1]=Math.random()*1.4;}
+    geo.setAttribute('aPh',new THREE.InstancedBufferAttribute(H.ph,1));
+    H.mat=new THREE.ShaderMaterial({...add(),uniforms:{uT:{value:0},uA:{value:0}},
+      vertexShader:`attribute float aLeg;attribute float aPh;uniform float uT;void main(){vec3 p=position;float sw=sin(uT*7.+aPh);
+        if(aLeg>.5){float k=(aLeg<1.5?1.:-1.)*sw*.06*(.24-p.y)/.24*4.;p.z+=k;}p.y+=abs(sw)*.01;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(p,1.);}`,
+      fragmentShader:`uniform float uA;void main(){gl_FragColor=vec4(vec3(.5,.92,1.)*.22*uA,1.);}`});
+    H.mesh=new THREE.InstancedMesh(geo,H.mat,N);H.mesh.frustumCulled=false;return H;}
+
+  /* ---------- herbes holographiques (mode insectes) ---------- */
+  function buildGrass(){const pts=[];for(let i=0;i<520;i++){const a=Math.random()*6.283,r=Math.sqrt(Math.random())*3.05,x=Math.cos(a)*r,z=Math.sin(a)*r,h=.15+Math.random()*.55,b=(Math.random()-.5)*.15;
+      pts.push(x,GROUND,z, x+b*.5,GROUND+h*.55,z, x+b*.5,GROUND+h*.55,z, x+b,GROUND+h,z);}
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));
+    const m=new THREE.LineBasicMaterial({color:0x7fe9ff,...add(),opacity:0});return new THREE.LineSegments(g,m);}
+
+  function buildMode(key){const M=MODES[key];if(M.group)return M;
+    M.group=new THREE.Group();M.group.visible=false;world.add(M.group);M.mats=[];M.pick=[];
+    M.vol=buildVolume(M);M.group.add(M.vol);
+    if(M.ambient==='herd'){M.herd=buildHerd(M);M.group.add(M.herd.mesh);}
+    else if(M.ambient==='insects'){M.flock=buildFlock(M);M.group.add(M.flock.mesh);M.grass=buildGrass();M.group.add(M.grass);}
+    else{M.flock=buildFlock(M);M.group.add(M.flock.mesh);}
+    M.crea.forEach((c,i)=>{c.a=byId[c.id];c.phase=i*.83+(c.lag||0);c.root=new THREE.Group();c.root.visible=false;M.group.add(c.root);
+      loader.load('models/'+c.id+'.glb',gl=>{const obj=gl.scene;obj.updateMatrixWorld(true);
+        const box=new THREE.Box3().setFromObject(obj),sz=box.getSize(new THREE.Vector3()),ce=box.getCenter(new THREE.Vector3());
+        obj.position.sub(ce);const k=c.size/Math.max(sz.x,sz.y,sz.z);const piv=new THREE.Group();piv.add(obj);piv.scale.setScalar(k);
+        if(c.walk)piv.position.y=sz.y*k/2; // les pieds touchent le sol
+        c.root.add(piv);c.mats=[];const extra=[];
+        obj.traverse(o=>{if(!o.isMesh)return;o.frustumCulled=false;if(!o.geometry.attributes.normal)o.geometry.computeVertexNormals();
+          const m=holoMat(false,M.mats);o.material=m;c.mats.push(m);o.userData.crea=c;M.pick.push(o);
+          const wm=holoMat(true,M.mats);c.mats.push(wm);const w=o.isSkinnedMesh?new THREE.SkinnedMesh(o.geometry,wm):new THREE.Mesh(o.geometry,wm);if(o.isSkinnedMesh)w.bind(o.skeleton,o.bindMatrix);w.frustumCulled=false;extra.push([o,w]);});
+        extra.forEach(([o,w])=>{o.parent.add(w);w.position.copy(o.position);w.quaternion.copy(o.quaternion);w.scale.copy(o.scale);});
+        if(gl.animations.length&&c.anim){const mx=new THREE.AnimationMixer(obj);mx.clipAction(gl.animations.find(a=>a.name===c.anim)||gl.animations[0]).play();c.mixer=mx;}
+        c.fAng=Math.atan2(c.f[0],c.f[1]);c.ready=true;},undefined,()=>{});});
+    return M;}
+
+  async function boot(){
+    THREE=await import('three');const {GLTFLoader}=await import('./vendor/three/addons/loaders/GLTFLoader.js');loader=new GLTFLoader();
+    R=new THREE.WebGLRenderer({canvas:cvs,alpha:true,antialias:true});R.setClearColor(0,0);R.setPixelRatio(Math.min(devicePixelRatio,2));
+    scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(32,1,.1,100);world=new THREE.Group();scene.add(world);clock=new THREE.Clock();
+    bindPointer();size();addEventListener('resize',()=>{if(ready)size();});ready=true;}
+  // caméra calée pour que le volume occupe l'espace entre le haut de l'écran et le plateau du pupitre, sur l'axe du globe
+  function size(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();
+    const floor=mapP(0,SCENE.deskTop)[1],g=mapP(SCENE.globe[0],SCENE.globe[1]),top=w<=860?62:72,want=(floor-top)/h;
+    const fov=cam.fov*Math.PI/180,fit=Math.max(3.9/want,(6.8/(w/h)));const dist=fit/(2*Math.tan(fov/2)),cy=floor-(3.9/fit)*h/2;
+    cam.position.set(0,1.1,dist);cam.lookAt(0,0,0);cam.updateMatrixWorld();
+    const v=new THREE.Vector3((g[0]/w)*2-1,-((cy/h)*2-1),.5).unproject(cam).sub(cam.position).normalize();
+    const p=cam.position.clone().add(v.multiplyScalar(dist));world.position.set(p.x,p.y,0);}
+  function bindPointer(){const ray=new THREE.Raycaster(),ptr=new THREE.Vector2();
+    cvs.addEventListener('pointerdown',e=>{drag={x:e.clientX};moved=0;cvs.setPointerCapture(e.pointerId);});
+    cvs.addEventListener('pointermove',e=>{if(drag){const dx=e.clientX-drag.x;yaw+=dx*.006;yawV=dx*.0006;drag.x=e.clientX;moved+=Math.abs(dx);}
+      ptr.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);hover=null;
+      if(s>.9&&mode){ray.setFromCamera(ptr,cam);const hit=ray.intersectObjects(MODES[mode].pick,false)[0];hover=hit?hit.object.userData.crea:null;}
+      if(hover&&hover.a){const f=found.has(hover.a.id);
+        tip.innerHTML=f?`${esc(nm(hover.a))}<small>${esc(hover.a.nom_scientifique)} · ${esc(t('sea_tip'))}</small>`:`${esc(t('sea_lock'))}<small>${esc(t('sea_lock_tip'))}</small>`;
+        tip.style.left=e.clientX+'px';tip.style.top=e.clientY+'px';tip.style.opacity=1;cvs.style.cursor='pointer';}
+      else{tip.style.opacity=0;cvs.style.cursor='';}});
+    cvs.addEventListener('pointerup',()=>{const h=hover;if(drag&&moved<6&&h&&h.a){tip.style.opacity=0;hide(()=>select(h.a,{fly:true}));}drag=null;});
+    cvs.addEventListener('pointerleave',()=>{tip.style.opacity=0;});}
+
+  const tmp={};
+  function stepFlock(F,dt,s,M){const {N,pos,vel,grp,mesh}=F,{M4,Q,Fw,D,O,P,C}=tmp,[b0,b1]=F.bounds,[v0,v1]=F.speed;
+    for(let i=0;i<N;i++){const x=pos[i*3],y=pos[i*3+1],z=pos[i*3+2];let ax=0,ay=0,az=0,cx=0,cy=0,cz=0,vx=0,vy=0,vz=0,n=0;
+      for(let j=i%3;j<N;j+=3){if(j===i)continue;const dx=pos[j*3]-x,dy=pos[j*3+1]-y,dz=pos[j*3+2]-z,d2=dx*dx+dy*dy+dz*dz;if(d2>.5)continue;
+        if(d2<.025){ax-=dx/(d2+.004)*.02;ay-=dy/(d2+.004)*.02;az-=dz/(d2+.004)*.02;}cx+=dx;cy+=dy;cz+=dz;vx+=vel[j*3];vy+=vel[j*3+1];vz+=vel[j*3+2];n++;}
+      const coh=F.kind==='butterfly'?.15:.8;
+      if(n){ax+=cx/n*coh+(vx/n-vel[i*3])*1.2;ay+=cy/n*coh+(vy/n-vel[i*3+1])*1.2;az+=cz/n*coh+(vz/n-vel[i*3+2])*1.2;}
+      const G=C[grp[i]];const pull=F.kind==='butterfly'?.6:.25;ax+=(G.x-x)*pull;ay+=(G.y-y)*pull;az+=(G.z-z)*pull;
+      if(F.kind==='butterfly'){ax+=Math.sin(tmp.t*3+i)*1.2;ay+=Math.cos(tmp.t*4.3+i*1.7)*.6;az+=Math.cos(tmp.t*2.7+i)*1.2;}
+      const rr=Math.hypot(x,z);if(rr>2.9){ax-=x/rr*(rr-2.9)*4;az-=z/rr*(rr-2.9)*4;}if(y>b1)ay-=(y-b1)*4;if(y<b0)ay+=(b0-y)*4;
+      for(const c of M.crea){if(!c.ready)continue;const p=c.root.position,dx=x-p.x,dy=y-(p.y+(c.walk?c.size*.3:0)),dz=z-p.z,d2=dx*dx+dy*dy+dz*dz,R2=c.size*c.size*.35;if(d2<R2){const d=Math.sqrt(d2)+.01,f=(R2-d2)/R2*6;ax+=dx/d*f;ay+=dy/d*f;az+=dz/d*f;}}
+      let nx=vel[i*3]+ax*dt,ny=vel[i*3+1]+ay*dt,nz=vel[i*3+2]+az*dt;const sp=Math.hypot(nx,ny,nz)||1,cl=Math.min(v1,Math.max(v0,sp));
+      nx=nx/sp*cl;ny=ny/sp*cl*.5;nz=nz/sp*cl;vel[i*3]=nx;vel[i*3+1]=ny;vel[i*3+2]=nz;pos[i*3]+=nx*dt;pos[i*3+1]+=ny*dt;pos[i*3+2]+=nz*dt;
+      D.set(nx,ny,nz).normalize();Q.setFromUnitVectors(Fw,D);P.set(pos[i*3],pos[i*3+1]*s+GROUND*(1-s),pos[i*3+2]);M4.compose(P,Q,O);mesh.setMatrixAt(i,M4);}
+    mesh.instanceMatrix.needsUpdate=true;}
+  function stepHerd(H,t,s){const {M4,Q,P,O,E}=tmp;
+    for(let i=0;i<H.N;i++){const a=t*.07+H.off[i*2+1]*.9+i*.003,r=2.95+H.off[i*2]*.2;P.set(Math.cos(a)*r,GROUND,Math.sin(a)*r);
+      E.set(0,-a,0);Q.setFromEuler(E);const sc=(.8+.35*((i*37)%10)/10)*Math.max(.001,s);O.set(sc,sc,sc);M4.compose(P,Q,O);H.mesh.setMatrixAt(i,M4);}
+    H.mesh.instanceMatrix.needsUpdate=true;}
+
+  function loop(){if(!running)return;requestAnimationFrame(loop);
+    const dt=Math.min(clock.getDelta(),.05),t=clock.elapsedTime;tmp.t=t;if(next||!target)s=Math.max(0,s-dt*1.8-s*dt*1.2);else s+=(target-s)*Math.min(1,dt*2.4);
+    if(next&&s<.02){if(mode)MODES[mode].group.visible=false;mode=next;next=null;buildMode(mode).group.visible=true;target=1;}
+    if(!target&&!next&&s<.01){running=false;if(mode)MODES[mode].group.visible=false;mode=null;R.clear();return;}
+    if(!tmp.M4){tmp.M4=new THREE.Matrix4();tmp.Q=new THREE.Quaternion();tmp.Fw=new THREE.Vector3(0,0,1);tmp.D=new THREE.Vector3();tmp.O=new THREE.Vector3(1,1,1);tmp.P=new THREE.Vector3();tmp.E=new THREE.Euler();tmp.C=[0,1,2].map(()=>new THREE.Vector3());}
+    if(!drag){yaw+=yawV;yawV*=.95;yaw+=dt*.05;}world.rotation.y=yaw;
+    if(!mode){R.clear();return;}
+    const M=MODES[mode];tmp.O.set(1,1,1);
+    M.vol.scale.set(1,Math.max(.001,s),1);M.vol.position.y=GROUND*(1-s)-GROUND*(1-s)*0;
+    M.vol.children.forEach(l=>{if(l.userData.op!=null)l.material.opacity=l.userData.op*Math.max(.25,s)*Math.min(1,s*3);});
+    M.scan.position.y=(((t*.35)%1)*3.4)*s;M.scan.material.opacity=.45*s;
+    M.pmat.uniforms.uT.value=t;M.pmat.uniforms.uA.value=s;
+    M.mats.forEach(m=>{m.uniforms.uTime.value=t;m.uniforms.uAlpha.value=(m.wireframe?.18:.95)*Math.pow(s,1.5);});
+    M.crea.forEach(c=>{if(!c.ready)return;c.mixer&&c.mixer.update(dt);c.root.visible=s>.05;
+      const a=c.phase+t*c.sp,x=Math.cos(a)*c.r,z=Math.sin(a)*c.r;
+      const y=c.walk?GROUND:c.y+Math.sin(t*.6+c.phase)*.12;
+      c.root.position.set(x,c.walk?GROUND:y*s+GROUND*(1-s),z);
+      const dir=Math.sign(c.sp),vx=-Math.sin(a)*dir,vz=Math.cos(a)*dir;
+      c.root.rotation.set(0,Math.atan2(vx,vz)-c.fAng+(c.side?Math.PI/2:0),0);
+      if(c.bank){c.root.rotation.order='YXZ';c.root.rotation.z=-.35*dir;c.root.position.y+=Math.sin(t*2+c.phase)*.04;}
+      if(c.walk)c.root.position.y+=Math.abs(Math.sin(t*4*Math.abs(c.sp)*10+c.phase))*.015;
+      c.root.scale.setScalar(c.walk?Math.max(.001,s):.2+.8*s);
+      const hot=hover===c?1:0;c.mats.forEach(m=>m.uniforms.uHot.value+=(hot-m.uniforms.uHot.value)*.15);});
+    if(M.flock){const C=tmp.C;for(let k=0;k<3;k++){const a=t*.2+k*2.1;
+        if(M.ambient==='fish')C[k].set(Math.cos(a)*1.6,Math.sin(t*.3+k)*.9,Math.sin(a*1.3)*1.6);
+        else if(M.ambient==='birds')C[k].set(Math.cos(a*1.4)*1.9,.55+Math.sin(t*.25+k)*.45,Math.sin(a*1.4)*1.9);
+        else C[k].set(Math.cos(a*.6+k)*1.7,GROUND+.8+Math.sin(t*.5+k)*.3,Math.sin(a*.6+k)*1.7);}
+      M.flock.mat.uniforms.uT.value=t;M.flock.mat.uniforms.uA.value=s;M.flock.mesh.visible=s>.02;stepFlock(M.flock,dt,s,M);}
+    if(M.herd){M.herd.mat.uniforms.uT.value=t;M.herd.mat.uniforms.uA.value=s;stepHerd(M.herd,t,s);}
+    if(M.grass){M.grass.material.opacity=.22*s;M.grass.scale.set(1,1,1);}
+    R.render(scene,cam);}
+  function start(){if(running)return;running=true;clock.getDelta();loop();}
+  function sync(){document.querySelectorAll('#deskSea button').forEach(b=>b.classList.toggle('on',(b.dataset.m||'globe')===(cur()||'globe')));
+    document.querySelectorAll('#legend .seaChip').forEach(b=>b.classList.toggle('on',b.dataset.m===cur()));}
+  const cur=()=>next||(target?mode:null);
+  async function set(key){if(!key||key==='globe'){hide();return;}
+    if(!opened)return;if(HC.open)HC.hide();if(entryShown)closeEntry();
+    const was=!!cur();if(cur()===key)return;
+    document.body.classList.add('seaOpen');cv.style.pointerEvents='none';Sfx.scan();
+    if(!was){const lens=mapP(SCENE.lens[0],SCENE.lens[1]);gsap.killTweensOf('#holo');gsap.to('#holo',{opacity:0,scale:.35,transformOrigin:`${lens[0]}px ${lens[1]}px`,duration:REDUCED?.01:.7,ease:'power2.in'});}
+    next=key;sync();
+    try{if(!ready)await(booting||(booting=boot()));}catch(err){console.warn(err);next=null;document.body.classList.remove('seaOpen');cv.style.pointerEvents='';gsap.to('#holo',{opacity:1,scale:1,duration:.4});sync();toast(t('hg_nogl'));return;}
+    if(next!==key)return;target=0;if(REDUCED)s=0;start();}
+  function hide(after){if(!cur()&&!document.body.classList.contains('seaOpen')){after&&after();return;}
+    next=null;target=0;if(REDUCED)s=0;sync();Sfx.whoosh(false);tip.style.opacity=0;hover=null;document.body.classList.remove('seaOpen');
+    gsap.killTweensOf('#holo');gsap.to('#holo',{opacity:1,scale:1,duration:REDUCED?.01:.7,delay:REDUCED?0:.45,ease:'power2.out',onComplete:()=>{cv.style.pointerEvents='';after&&after();}});}
+  document.querySelectorAll('#deskSea button').forEach(b=>b.onclick=()=>set(b.dataset.m));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&cur()){e.stopImmediatePropagation();hide();}},true);
+  new MutationObserver(()=>{if(cur()&&(document.body.classList.contains('hg')||document.body.classList.contains('hcOpen')))hide();}).observe(document.body,{attributes:true,attributeFilter:['class']});
+  return {set,hide,sync,MODES,ORDER,get open(){return !!cur();},get mode(){return cur();},toggle(){cur()?hide():set('sea');}};
+})();
 /* tiroir du Codex : fermé par défaut, ouvert depuis la plaque du pupitre */
 function setDrawer(v){const was=document.body.classList.contains('codexDrawer');if(was===v)return;document.body.classList.toggle('codexDrawer',v);Sfx.drawer(v);
   document.getElementById('deskCodex').setAttribute('aria-expanded',v);
@@ -2053,7 +2363,7 @@ syncSnd();syncMus();
 /* sound design des boutons : un son logique selon l'action (délégation au clic) */
 const UI_SKIP=new Set(['gHint','gGive','hgHint','hgGive','openBtn','sndBtn','sndMute','deskCodex','closeCodex']);
 /* (les boutons de bonus jouent leur propre son) */
-document.addEventListener('click',e=>{const b=e.target.closest('button,.row,[role=button]');if(!b||b.disabled||b.closest('.bonus')||UI_SKIP.has(b.id)||(b.type==='submit'&&b.form)||b.closest('#tome'))return;
+document.addEventListener('click',e=>{const b=e.target.closest('button,.row,[role=button]');if(!b||b.disabled||b.closest('.bonus')||b.closest('#deskSea')||b.classList.contains('seaChip')||UI_SKIP.has(b.id)||(b.type==='submit'&&b.form)||b.closest('#tome'))return;
   setTimeout(()=>{const id=b.id;
     if(id==='closeEntry'||id==='hgClose'||id==='helpClose'||b.classList.contains('close'))Sfx.whoosh(false);
     else if(id==='maxEntry')Sfx.whoosh(!entryCompact);

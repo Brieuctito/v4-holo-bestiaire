@@ -538,5 +538,546 @@
     "w": "Only in 1983: the \"blue goose\" is just a colour form of the snow goose."
    }
   }
+ },
+ "orcinus_orca": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Où vit la plus grande population d'orques du monde ?",
+    "o": [
+     "Océan Austral, autour de l'Antarctique",
+     "Mer de Norvège",
+     "Golfe du Mexique",
+     "Mer Méditerranée"
+    ],
+    "w": "Environ 25 000 orques vivent au sud du 60e parallèle, soit près de la moitié de la population mondiale estimée."
+   },
+   "en": {
+    "t": "Region",
+    "q": "Where does the world's largest orca population live?",
+    "o": [
+     "Southern Ocean, around Antarctica",
+     "Norwegian Sea",
+     "Gulf of Mexico",
+     "Mediterranean Sea"
+    ],
+    "w": "About 25,000 orcas live south of 60°S, close to half of the estimated world population."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Les orques « résidentes » du Pacifique Nord-Est mangent presque uniquement…",
+    "o": [
+     "Du saumon chinook",
+     "Des phoques",
+     "Des baleineaux",
+     "Des manchots"
+    ],
+    "w": "Chaque écotype d'orque a son menu et sa culture de chasse. Les résidentes du Pacifique Nord-Est se nourrissent surtout de saumon chinook, et leur déclin suit celui de ce poisson."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "The North-East Pacific \"resident\" orcas eat almost nothing but…",
+    "o": [
+     "Chinook salmon",
+     "Seals",
+     "Whale calves",
+     "Penguins"
+    ],
+    "w": "Each orca ecotype has its own menu and hunting culture. North-East Pacific residents feed mostly on Chinook salmon, and their decline tracks that fish's."
+   }
+  }
+ },
+ "loxodonta_africana": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays abrite le plus d'éléphants de savane ?",
+    "o": [
+     "Botswana",
+     "Kenya",
+     "Afrique du Sud",
+     "Tanzanie"
+    ],
+    "w": "Le Botswana compte environ 130 000 éléphants, la plus grande population du continent."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to the most savanna elephants?",
+    "o": [
+     "Botswana",
+     "Kenya",
+     "South Africa",
+     "Tanzania"
+    ],
+    "w": "Botswana holds about 130,000 elephants, the largest population on the continent."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Par quelle partie du corps l'éléphant capte-t-il des grondements lointains ?",
+    "o": [
+     "Les pieds",
+     "Les défenses",
+     "La queue",
+     "Les paupières"
+    ],
+    "w": "Ses pieds contiennent des récepteurs sensibles aux vibrations : il perçoit par le sol des grondements graves émis à plusieurs kilomètres."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "With which body part does an elephant pick up distant rumbles?",
+    "o": [
+     "Its feet",
+     "Its tusks",
+     "Its tail",
+     "Its eyelids"
+    ],
+    "w": "Its feet hold vibration-sensitive receptors: it senses low rumbles through the ground from kilometres away."
+   }
+  }
+ },
+ "giraffa_camelopardalis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question inversée",
+    "q": "Dans quel pays n'y a-t-il PAS de girafes sauvages ?",
+    "o": [
+     "Maroc",
+     "Niger",
+     "Tchad",
+     "Cameroun"
+    ],
+    "w": "Le Niger abrite les dernières girafes d'Afrique de l'Ouest, le Tchad (Zakouma) et le nord du Cameroun (complexe de la Bénoué) des girafes du Kordofan. Au Maroc, la girafe a disparu depuis des siècles avec l'assèchement du Sahara : il n'en reste que des gravures rupestres."
+   },
+   "en": {
+    "t": "Reverse question",
+    "q": "In which country are there NO wild giraffes?",
+    "o": [
+     "Morocco",
+     "Niger",
+     "Chad",
+     "Cameroon"
+    ],
+    "w": "Niger shelters West Africa's last giraffes; Chad (Zakouma) and northern Cameroon (Bénoué complex) hold Kordofan giraffes. In Morocco, giraffes vanished centuries ago as the Sahara dried out: only rock engravings remain."
+   }
+  },
+  "final": {
+   "a": 2,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien d'espèces de girafes l'UICN reconnaît-elle depuis août 2025 ?",
+    "o": [
+     "Une seule",
+     "Deux",
+     "Quatre",
+     "Neuf"
+    ],
+    "w": "Après des analyses génétiques, l'UICN reconnaît quatre espèces : girafe du Nord, réticulée, masaï et du Sud. Le nom Giraffa camelopardalis désigne désormais la seule girafe du Nord."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How many giraffe species has the IUCN recognised since August 2025?",
+    "o": [
+     "Just one",
+     "Two",
+     "Four",
+     "Nine"
+    ],
+    "w": "After genetic studies, the IUCN recognises four species: northern, reticulated, Masai and southern giraffe. The name Giraffa camelopardalis now covers only the northern giraffe."
+   }
+  },
+  "noIucn": true
+ },
+ "panthera_tigris": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays abrite environ les trois quarts des tigres sauvages ?",
+    "o": [
+     "Inde",
+     "Russie",
+     "Indonésie",
+     "Népal"
+    ],
+    "w": "Le recensement indien de 2022 compte environ 3 700 tigres, près de 75 % de la population mondiale."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to about three quarters of wild tigers?",
+    "o": [
+     "India",
+     "Russia",
+     "Indonesia",
+     "Nepal"
+    ],
+    "w": "India's 2022 census counted about 3,700 tigers, close to 75% of the world population."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Si on rasait un tigre, que verrait-on ?",
+    "o": [
+     "Ses rayures, imprimées dans la peau",
+     "Une peau entièrement orange",
+     "Une peau blanche unie",
+     "Des taches comme un léopard"
+    ],
+    "w": "Les rayures ne sont pas que dans le pelage : la peau elle-même est pigmentée selon le même motif, unique à chaque individu."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "If you shaved a tiger, what would you see?",
+    "o": [
+     "Its stripes, printed in the skin",
+     "Plain orange skin",
+     "Plain white skin",
+     "Leopard-like spots"
+    ],
+    "w": "The stripes aren't just in the fur: the skin itself carries the same pattern, unique to each individual."
+   }
+  }
+ },
+ "panthera_leo": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays abrite le plus de lions sauvages ?",
+    "o": [
+     "Tanzanie",
+     "Afrique du Sud",
+     "Kenya",
+     "Botswana"
+    ],
+    "w": "La Tanzanie concentre la plus grande population, loin devant les autres pays."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country has the most wild lions?",
+    "o": [
+     "Tanzania",
+     "South Africa",
+     "Kenya",
+     "Botswana"
+    ],
+    "w": "Tanzania holds the largest population, far ahead of other countries."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Où survivent les derniers lions sauvages d'Asie ?",
+    "o": [
+     "Dans la forêt de Gir, en Inde",
+     "Dans les monts Zagros, en Iran",
+     "Au Sri Lanka",
+     "Dans les Sundarbans"
+    ],
+    "w": "Les lions d'Asie ne vivent plus que dans la région de Gir, au Gujarat, après avoir frôlé l'extinction au début du XXe siècle."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Where do Asia's last wild lions survive?",
+    "o": [
+     "In the Gir Forest, India",
+     "In Iran's Zagros Mountains",
+     "In Sri Lanka",
+     "In the Sundarbans"
+    ],
+    "w": "Asiatic lions now live only around Gir, in Gujarat, after coming close to extinction in the early 20th century."
+   }
+  }
+ },
+ "ursus_arctos": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays abrite le plus d'ours bruns ?",
+    "o": [
+     "Russie",
+     "Canada",
+     "États-Unis",
+     "Roumanie"
+    ],
+    "w": "La Russie en compte plus de 100 000, la plus grande population du monde."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country has the most brown bears?",
+    "o": [
+     "Russia",
+     "Canada",
+     "United States",
+     "Romania"
+    ],
+    "w": "Russia holds over 100,000, the largest population in the world."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment l'ours brun garde-t-il ses muscles pendant des mois d'hibernation ?",
+    "o": [
+     "Il recycle l'urée pour fabriquer des protéines",
+     "Il se réveille chaque semaine pour manger",
+     "Il fait de l'exercice dans sa tanière",
+     "Il stocke des protéines dans sa graisse"
+    ],
+    "w": "Sans manger ni boire ni uriner, il recycle l'azote de son urée en acides aminés et perd très peu de muscle."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How does a brown bear keep its muscles through months of hibernation?",
+    "o": [
+     "It recycles urea to make protein",
+     "It wakes weekly to eat",
+     "It exercises in its den",
+     "It stores protein in its fat"
+    ],
+    "w": "Without eating, drinking or urinating, it recycles the nitrogen from its urea into amino acids and loses very little muscle."
+   }
+  }
+ },
+ "megaptera_novaeangliae": {
+  "q1": {
+   "a": 1,
+   "fixed": false,
+   "fr": {
+    "t": "Migration",
+    "q": "Quelle distance une baleine à bosse peut-elle parcourir lors d'une migration (aller simple) ?",
+    "o": [
+     "Environ 800 km",
+     "Jusqu'à 8 000 km",
+     "Environ 25 000 km",
+     "Moins de 200 km"
+    ],
+    "w": "Entre zones d'alimentation polaires et zones de reproduction tropicales, elle parcourt jusqu'à 8 000 km, parmi les plus longues migrations des mammifères."
+   },
+   "en": {
+    "t": "Migration",
+    "q": "How far can a humpback whale travel on one migration (one way)?",
+    "o": [
+     "About 800 km",
+     "Up to 8,000 km",
+     "About 25,000 km",
+     "Under 200 km"
+    ],
+    "w": "Between polar feeding grounds and tropical breeding grounds it covers up to 8,000 km, among the longest mammal migrations."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que se passe-t-il avec le chant des mâles ?",
+    "o": [
+     "Il change et se propage d'une population à l'autre à travers le Pacifique",
+     "Il est identique depuis des siècles",
+     "Il sert à repérer les proies par écho",
+     "Seules les femelles chantent"
+    ],
+    "w": "Un nouveau chant peut naître en Australie et gagner en quelques années les populations jusqu'à la Polynésie : une vraie « mode » culturelle."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What happens to the males' song?",
+    "o": [
+     "It changes and spreads from population to population across the Pacific",
+     "It has stayed identical for centuries",
+     "It's used to find prey by echo",
+     "Only females sing"
+    ],
+    "w": "A new song can arise off Australia and reach populations as far as Polynesia within a few years: a true cultural fad."
+   }
+  }
+ },
+ "thunnus_thynnus": {
+  "q1": {
+   "a": 1,
+   "fixed": false,
+   "fr": {
+    "t": "Profondeur",
+    "q": "Jusqu'à quelle profondeur le thon rouge peut-il plonger ?",
+    "o": [
+     "Une trentaine de mètres",
+     "Plus de 1 000 mètres",
+     "Environ 4 000 mètres",
+     "Il reste en surface"
+    ],
+    "w": "Des balises électroniques ont enregistré des plongées au-delà de 1 000 m."
+   },
+   "en": {
+    "t": "Depth",
+    "q": "How deep can an Atlantic bluefin tuna dive?",
+    "o": [
+     "About 30 metres",
+     "Over 1,000 metres",
+     "About 4,000 metres",
+     "It stays at the surface"
+    ],
+    "w": "Electronic tags have recorded dives beyond 1,000 m."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment le thon rouge garde-t-il ses muscles chauds en eau froide ?",
+    "o": [
+     "Un échangeur de chaleur dans ses vaisseaux sanguins",
+     "Une épaisse couche de graisse",
+     "Il frissonne",
+     "Il se réchauffe au soleil en surface"
+    ],
+    "w": "Un réseau de vaisseaux à contre-courant (rete mirabile) récupère la chaleur des muscles : ils restent bien plus chauds que l'eau."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How does a bluefin tuna keep its muscles warm in cold water?",
+    "o": [
+     "A heat exchanger in its blood vessels",
+     "A thick layer of fat",
+     "It shivers",
+     "It basks at the surface"
+    ],
+    "w": "A countercurrent network of vessels (rete mirabile) retains muscle heat, keeping it far warmer than the water."
+   }
+  }
+ },
+ "salmo_salar": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Migration",
+    "q": "Où les saumons d'Europe vont-ils grossir en mer ?",
+    "o": [
+     "Au large du Groenland et des îles Féroé",
+     "En mer des Sargasses",
+     "En Méditerranée",
+     "Dans le golfe de Guinée"
+    ],
+    "w": "Après la rivière, ils gagnent l'Atlantique Nord, jusqu'aux eaux du Groenland et des Féroé. La mer des Sargasses, c'est l'anguille."
+   },
+   "en": {
+    "t": "Migration",
+    "q": "Where do European salmon go to fatten up at sea?",
+    "o": [
+     "Off Greenland and the Faroe Islands",
+     "The Sargasso Sea",
+     "The Mediterranean",
+     "The Gulf of Guinea"
+    ],
+    "w": "After the river they head into the North Atlantic, as far as Greenland and Faroese waters. The Sargasso Sea is the eel's."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment le saumon retrouve-t-il sa rivière natale ?",
+    "o": [
+     "À l'odeur de l'eau, mémorisée jeune",
+     "En suivant les étoiles",
+     "À la couleur de l'eau",
+     "En suivant d'autres saumons au hasard"
+    ],
+    "w": "Le champ magnétique l'oriente en mer, puis il reconnaît l'odeur unique de sa rivière, imprimée dans sa mémoire quand il était jeune."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How does a salmon find its home river?",
+    "o": [
+     "By the smell of the water, memorised when young",
+     "By following the stars",
+     "By the colour of the water",
+     "By randomly following other salmon"
+    ],
+    "w": "The magnetic field guides it at sea, then it recognises its river's unique smell, imprinted when it was young."
+   }
+  }
+ },
+ "hippocampus_hippocampus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans l'estuaire de quel fleuve a-t-on découvert des hippocampes à museau court en 2008 ?",
+    "o": [
+     "La Tamise",
+     "La Seine",
+     "Le Rhin",
+     "L'Escaut"
+    ],
+    "w": "Le Zoological Society of London en a trouvé dans l'estuaire de la Tamise, jusqu'à Dagenham, puis un juvénile à Greenwich en 2011. Un symbole : la Tamise avait été déclarée « biologiquement morte » dans les années 1950."
+   },
+   "en": {
+    "t": "Region",
+    "q": "In which river's estuary were short-snouted seahorses discovered in 2008?",
+    "o": [
+     "The Thames",
+     "The Seine",
+     "The Rhine",
+     "The Scheldt"
+    ],
+    "w": "The Zoological Society of London found them in the Thames estuary as far as Dagenham, then a juvenile at Greenwich in 2011. A symbol: the Thames had been declared \"biologically dead\" in the 1950s."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Pourquoi l'hippocampe doit-il manger presque en continu ?",
+    "o": [
+     "Il n'a pas d'estomac",
+     "Il digère par la peau",
+     "Il filtre l'eau par ses branchies",
+     "Il ne mange qu'une fois par semaine"
+    ],
+    "w": "Sans véritable estomac, la nourriture traverse son intestin très vite : il aspire de minuscules crustacés toute la journée."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Why must a seahorse eat almost constantly?",
+    "o": [
+     "It has no stomach",
+     "It digests through its skin",
+     "It filters water through its gills",
+     "It only eats once a week"
+    ],
+    "w": "With no true stomach, food passes through its gut very fast: it sucks up tiny crustaceans all day."
+   }
+  }
  }
 }

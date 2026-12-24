@@ -55,10 +55,11 @@
   "page": "https://en.wikipedia.org/wiki/African_bush_elephant"
  },
  "ambystoma_mexicanum": {
-  "artist": "LoKiLeCh",
-  "license": "CC BY-SA 3.0",
-  "desc": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
-  "page": "https://en.wikipedia.org/wiki/Axolotl"
+  "artist": "Ruben Undheim",
+  "license": "CC BY-SA 2.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_(6337857516).jpg",
+  "page": "https://en.wikipedia.org/wiki/Axolotl",
+  "pos": "60% 50%"
  },
  "daubentonia_madagascariensis": {
   "artist": "nomis-simon",

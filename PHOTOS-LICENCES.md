@@ -34,6 +34,9 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Tigre, lion, autruche, raton laveur : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0
 - Ours brun : « Stylized Animals BIG PACK » par WildMesh 3D, CC BY 4.0
 - Baleine à bosse, grand dauphin, hippocampe, poisson-clown, pieuvre commune, squille, saumon atlantique, grand requin-marteau : « Animals Of The Sea » par The WarVet, CC BY 4.0
+- Toucan toco (modes holographiques) : « Toco Toucan Bird 3D Model Free » par iRahulRajput, CC BY 4.0
+- Crabe des cocotiers (modes holographiques) : « Coconut Crab Birgus latro » par le Western Australian Museum, CC BY 4.0
+
 Modèles allégés (textures retirées, géométrie simplifiée) pour l'affichage holographique.
 three.js : licence MIT (vendor/three/LICENSE).
 
