@@ -47,7 +47,13 @@
    "question_en": "If each orca clan has its own dialect, can we speak of animal cultures?",
    "source": "https://en.wikipedia.org/wiki/Orca",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "alias": [
+    "epaulard",
+    "killer whale",
+    "orca",
+    "orque"
+   ]
   },
   {
    "id": "monodon_monoceros",
@@ -152,7 +158,12 @@
    "question_en": "How does hearing through its feet change how an elephant perceives the world?",
    "source": "https://en.wikipedia.org/wiki/African_bush_elephant",
    "verifie_le": "2026-12",
-   "niveau": 2
+   "niveau": 2,
+   "alias": [
+    "elephant",
+    "african bush elephant",
+    "elephant de savane"
+   ]
   },
   {
    "id": "smutsia_temminckii",
@@ -611,7 +622,16 @@
    "question_en": "Why does living in total darkness push animals to make their own light?",
    "source": "https://en.wikipedia.org/wiki/Humpback_anglerfish",
    "verifie_le": "2026-12",
-   "niveau": 3
+   "niveau": 3,
+   "alias": [
+    "anglerfish",
+    "baudroie",
+    "baudroie abyssale",
+    "poisson pecheur"
+   ],
+   "exact": [
+    "melanocetus"
+   ]
   }
  ]
 }

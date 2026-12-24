@@ -106,5 +106,181 @@
   "nc": true,
   "source": "https://sketchfab.com/apex.unilasalle",
   "yaw": 0
+ },
+ "orcinus_orca": {
+  "file": "models/orcinus_orca.glb",
+  "title": "Animals Of The Sea (killer whale)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 1.57
+ },
+ "loxodonta_africana": {
+  "file": "models/loxodonta_africana.glb",
+  "title": "Collection with 17 Animals (elephant)",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/jungle_jim",
+  "yaw": 0.5
+ },
+ "giraffa_camelopardalis": {
+  "file": "models/giraffa_camelopardalis.glb",
+  "title": "Collection with 17 Animals (giraffe)",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/jungle_jim",
+  "yaw": 0.5
+ },
+ "melanocetus_johnsonii": {
+  "file": "models/melanocetus_johnsonii.glb",
+  "title": "Animals Of The Sea (angler fish)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 1.57
+ },
+ "opisthoteuthis": {
+  "file": "models/opisthoteuthis.glb",
+  "title": "Animals Of The Sea (flapjack octopus)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.4
+ },
+ "pongo_abelii": {
+  "file": "models/pongo_abelii.glb",
+  "title": "Orangutan animal 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 0.4
+ },
+ "canis_simensis": {
+  "file": "models/canis_simensis.glb",
+  "title": "Ethiopian wolf animal 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 1.57
+ },
+ "rhinoceros_unicornis": {
+  "file": "models/rhinoceros_unicornis.glb",
+  "title": "Indian Rhino (Smoothie 3D)",
+  "author": "Thomas Flynn",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/nebulousflynn",
+  "yaw": 0.3
+ },
+ "panthera_tigris": {
+  "file": "models/panthera_tigris.glb",
+  "title": "Collection with 17 Animals (tiger)",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/jungle_jim",
+  "yaw": 0.3
+ },
+ "ursus_arctos": {
+  "file": "models/ursus_arctos.glb",
+  "title": "Stylized Animals BIG PACK (bear)",
+  "author": "WildMesh 3D",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/WildMesh_3D",
+  "yaw": 0.3
+ },
+ "panthera_leo": {
+  "file": "models/panthera_leo.glb",
+  "title": "Collection with 17 Animals (lion)",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/jungle_jim",
+  "yaw": 0.3
+ },
+ "struthio_camelus": {
+  "file": "models/struthio_camelus.glb",
+  "title": "Collection with 17 Animals (ostrich)",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/jungle_jim",
+  "yaw": 0.4
+ },
+ "megaptera_novaeangliae": {
+  "file": "models/megaptera_novaeangliae.glb",
+  "title": "Animals Of The Sea (humpback whale)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.3
+ },
+ "tursiops_truncatus": {
+  "file": "models/tursiops_truncatus.glb",
+  "title": "Animals Of The Sea (dolphin)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.3
+ },
+ "procyon_lotor": {
+  "file": "models/procyon_lotor.glb",
+  "title": "Collection with 17 Animals (raccoon)",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/jungle_jim",
+  "yaw": 0.3
+ },
+ "hippocampus_hippocampus": {
+  "file": "models/hippocampus_hippocampus.glb",
+  "title": "Animals Of The Sea (sea horse)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.5
+ },
+ "amphiprion_ocellaris": {
+  "file": "models/amphiprion_ocellaris.glb",
+  "title": "Animals Of The Sea (clown fish)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 1.57
+ },
+ "octopus_vulgaris": {
+  "file": "models/octopus_vulgaris.glb",
+  "title": "Animals Of The Sea (octopus)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.3
+ },
+ "odontodactylus_scyllarus": {
+  "file": "models/odontodactylus_scyllarus.glb",
+  "title": "Animals Of The Sea (mantis shrimp)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 1.57
+ },
+ "salmo_salar": {
+  "file": "models/salmo_salar.glb",
+  "title": "Animals Of The Sea (salmon)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.3
+ },
+ "sphyrna_mokarran": {
+  "file": "models/sphyrna_mokarran.glb",
+  "title": "Animals Of The Sea (hammerhead shark)",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/TheWidowedWarVet",
+  "yaw": 0.3
+ },
+ "ceratotherium_simum": {
+  "file": "models/ceratotherium_simum.glb",
+  "title": "Rhino 3D Model Free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/rt699448",
+  "yaw": 1.57
  }
 }

@@ -1146,10 +1146,10 @@
   "page": "https://en.wikipedia.org/wiki/Indian_peafowl"
  },
  "salmo_salar": {
-  "artist": "User:Wolfgang Striewski",
+  "artist": "U.S. Fish and Wildlife Service Northeast Region",
   "license": "Public domain",
-  "desc": "https://commons.wikimedia.org/wiki/File:Wst_atlantischer_lachs_stoer_001.jpg",
-  "page": "https://en.wikipedia.org/wiki/Atlantic_salmon"
+  "desc": "Saumon atlantique mâle vivant, avec le crochet (kype) de la mâchoire inférieure typique de la saison du frai.",
+  "page": "https://commons.wikimedia.org/wiki/File:Atlantic_Salmon_Male_(5198590554).jpg"
  },
  "musca_domestica": {
   "artist": "USDAgov",
@@ -1162,5 +1162,77 @@
   "license": "CC BY-SA 3.0",
   "desc": "https://commons.wikimedia.org/wiki/File:Lampyridae_-_Lampyris_noctiluca.JPG",
   "page": "https://en.wikipedia.org/wiki/Lampyris_noctiluca"
+ },
+ "opisthoteuthis": {
+  "artist": "Ed Bowlby, NOAA/Olympic Coast NMS",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Opisthoteuthis_californiana.jpg",
+  "page": "https://en.wikipedia.org/wiki/Opisthoteuthis_californiana"
+ },
+ "pongo_abelii": {
+  "artist": "Fiver, der Hellseher",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Sumatra-Orang-Utan_im_Pongoland.jpg",
+  "page": "https://en.wikipedia.org/wiki/Sumatran_orangutan"
+ },
+ "canis_simensis": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Ethiopian_wolf_(Canis_simensis_citernii).jpg",
+  "page": "https://en.wikipedia.org/wiki/Ethiopian_wolf"
+ },
+ "rhinoceros_unicornis": {
+  "artist": "Mayank1704",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Great-Indian-one-horned-rhinoceros-at-Kaziranga-national-park-in-Assam-India.jpg",
+  "page": "https://en.wikipedia.org/wiki/Indian_rhinoceros"
+ },
+ "panthera_tigris": {
+  "artist": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg",
+  "page": "https://en.wikipedia.org/wiki/Tiger"
+ },
+ "ursus_arctos": {
+  "artist": "Yathin S Krishnappa",
+  "license": "CC BY-SA 3.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg",
+  "page": "https://en.wikipedia.org/wiki/Brown_bear"
+ },
+ "panthera_leo": {
+  "artist": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+  "page": "https://en.wikipedia.org/wiki/Lion"
+ },
+ "struthio_camelus": {
+  "artist": "Yathin S Krishnappa",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_(3).jpg",
+  "page": "https://en.wikipedia.org/wiki/Common_ostrich"
+ },
+ "megaptera_novaeangliae": {
+  "artist": "Juan Cruzado Cortés",
+  "license": "CC BY 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg",
+  "page": "https://en.wikipedia.org/wiki/Humpback_whale"
+ },
+ "tursiops_truncatus": {
+  "artist": "NASA",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+  "page": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin"
+ },
+ "procyon_lotor": {
+  "artist": "Rhododendrites",
+  "license": "CC BY-SA 4.0",
+  "desc": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg",
+  "page": "https://en.wikipedia.org/wiki/Raccoon"
+ },
+ "enteroctopus_dofleini": {
+  "artist": "NOAA/R. N. Lea [1]",
+  "license": "Public domain",
+  "desc": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dolfeini.jpg",
+  "page": "https://en.wikipedia.org/wiki/Giant_Pacific_octopus"
  }
 }

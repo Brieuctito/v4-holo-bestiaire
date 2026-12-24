@@ -6455,7 +6455,7 @@
    "alias": [
     "dromadaire",
     "dromedary",
-    "chameau"
+    "dromedary camel"
    ],
    "niveau": 1
   },
@@ -6872,6 +6872,563 @@
     "lampyre"
    ],
    "niveau": 1
+  },
+  {
+   "id": "opisthoteuthis",
+   "nom_commun": "Pieuvre flapjack",
+   "nom_commun_en": "Flapjack octopus",
+   "nom_scientifique": "Opisthoteuthis sp.",
+   "coord": [
+    36.7,
+    -122.0
+   ],
+   "geographie": [
+    "ocean_pacifique",
+    "amerique_nord"
+   ],
+   "habitat": [
+    "fonds vaseux du Pacifique Nord, de 125 m à plus de 1 000 m"
+   ],
+   "habitat_en": [
+    "muddy seafloor of the North Pacific, 125 m to over 1,000 m deep"
+   ],
+   "statut_conservation": "DD",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Dans « Le Monde de Nemo », Pearl, la petite pieuvre rose, se plaint qu'on lui ait « fait faire de l'encre ». Pourtant, la pieuvre flapjack, l'espèce de Pearl, n'a pas de poche à encre.",
+    "Cette pieuvre des grands fonds peut s'aplatir comme une crêpe sur le fond marin, d'où son nom anglais, qui désigne une sorte de pancake. À plusieurs centaines de mètres de profondeur, dans le noir, de l'encre ne lui servirait de toute façon à rien.",
+    "En 2015, une chercheuse a proposé de baptiser « adorabilis » une espèce voisine encore non décrite, parce qu'elle la trouvait trop mignonne. Ce nom reste un surnom tant que l'espèce n'est pas officiellement décrite."
+   ],
+   "fun_facts_en": [
+    "In Finding Nemo, Pearl, the little pink octopus, complains that the others made her \"ink\". Yet the flapjack octopus, Pearl's species, has no ink sac.",
+    "This deep-sea octopus can flatten itself like a pancake on the seafloor, hence its name. Hundreds of metres down, in the dark, ink would be useless anyway.",
+    "In 2015, a researcher suggested naming a related, still undescribed species \"adorabilis\" because she found it so cute. The name stays a nickname until the species is formally described."
+   ],
+   "fun_fact": "Dans « Le Monde de Nemo », Pearl, la petite pieuvre rose, se plaint qu'on lui ait « fait faire de l'encre ». Pourtant, la pieuvre flapjack, l'espèce de Pearl, n'a pas de poche à encre.",
+   "fun_fact_en": "In Finding Nemo, Pearl, the little pink octopus, complains that the others made her \"ink\". Yet the flapjack octopus, Pearl's species, has no ink sac.",
+   "verifie": true,
+   "category": "marin",
+   "question": "Sans encre et sans lumière, comment une pieuvre échappe-t-elle à ses prédateurs à 1 000 mètres de fond ?",
+   "question_en": "With no ink and no light, how does an octopus escape predators 1,000 metres down?",
+   "source": "https://en.wikipedia.org/wiki/Opisthoteuthis_californiana",
+   "verifie_le": "2026-12",
+   "niveau": 2,
+   "alias": [
+    "pieuvre crepe",
+    "pieuvre-crepe",
+    "poulpe crepe",
+    "poulpe flapjack",
+    "flapjack octopus",
+    "pieuvre",
+    "poulpe",
+    "octopus"
+   ],
+   "exact": [
+    "flapjack",
+    "opisthoteuthis"
+   ]
+  },
+  {
+   "id": "pongo_abelii",
+   "nom_commun": "Orang-outan de Sumatra",
+   "nom_commun_en": "Sumatran orangutan",
+   "nom_scientifique": "Pongo abelii",
+   "coord": [
+    3.75,
+    97.25
+   ],
+   "geographie": [
+    "asie"
+   ],
+   "habitat": [
+    "forêts tropicales du nord de Sumatra"
+   ],
+   "habitat_en": [
+    "rainforests of northern Sumatra"
+   ],
+   "statut_conservation": "CR",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Rakus, un orang-outan de Sumatra blessé au visage, a mâché les feuilles d'une liane médicinale puis les a appliquées sur sa plaie comme un pansement.",
+    "C'est la première fois qu'on observe un animal sauvage soigner une blessure avec une plante aux vertus médicinales connues. La plaie de l'orang-outan s'est refermée en cinq jours et n'a jamais montré de signe d'infection."
+   ],
+   "fun_facts_en": [
+    "Rakus, a Sumatran orangutan with a facial wound, chewed the leaves of a medicinal vine and pressed them onto the wound like a bandage.",
+    "It is the first time a wild animal has been seen treating a wound with a plant of known medicinal value. The orangutan's wound closed within five days and never showed signs of infection."
+   ],
+   "fun_fact": "Rakus, un orang-outan de Sumatra blessé au visage, a mâché les feuilles d'une liane médicinale puis les a appliquées sur sa plaie comme un pansement.",
+   "fun_fact_en": "Rakus, a Sumatran orangutan with a facial wound, chewed the leaves of a medicinal vine and pressed them onto the wound like a bandage.",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Comment un animal apprend-il à se soigner ?",
+   "question_en": "How does an animal learn to treat itself?",
+   "source": "https://www.nature.com/articles/s41598-024-58988-7",
+   "verifie_le": "2026-12",
+   "alias": [
+    "orang outan",
+    "orang-outan",
+    "orangutan",
+    "orang outan de sumatra"
+   ],
+   "niveau": 2
+  },
+  {
+   "id": "canis_simensis",
+   "nom_commun": "Loup d'Abyssinie",
+   "nom_commun_en": "Ethiopian wolf",
+   "nom_scientifique": "Canis simensis",
+   "coord": [
+    6.9,
+    39.8
+   ],
+   "geographie": [
+    "afrique"
+   ],
+   "habitat": [
+    "hauts plateaux afro-alpins d'Éthiopie"
+   ],
+   "habitat_en": [
+    "Afroalpine highlands of Ethiopia"
+   ],
+   "statut_conservation": "EN",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Le loup d'Abyssinie lèche le nectar des fleurs de « tisonnier ardent » sur les hauts plateaux d'Éthiopie, et repart le museau couvert de pollen.",
+    "Le loup d'Abyssinie est le premier grand carnivore observé en train de se nourrir de nectar, et il pourrait même polliniser ces fleurs. Il en reste moins de 500 : c'est le carnivore le plus menacé d'Afrique."
+   ],
+   "fun_facts_en": [
+    "The Ethiopian wolf licks nectar from red hot poker flowers in the Ethiopian highlands and walks away with a muzzle covered in pollen.",
+    "The Ethiopian wolf is the first large carnivore seen feeding on nectar, and it may even pollinate these flowers. Fewer than 500 remain: it is Africa's most threatened carnivore."
+   ],
+   "fun_fact": "Le loup d'Abyssinie lèche le nectar des fleurs de « tisonnier ardent » sur les hauts plateaux d'Éthiopie, et repart le museau couvert de pollen.",
+   "fun_fact_en": "The Ethiopian wolf licks nectar from red hot poker flowers in the Ethiopian highlands and walks away with a muzzle covered in pollen.",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Un prédateur peut-il aider des plantes à se reproduire ?",
+   "question_en": "Can a predator help plants reproduce?",
+   "source": "https://www.ox.ac.uk/news/2024-11-22-ethiopian-wolves-reported-feed-nectar-first-time",
+   "verifie_le": "2026-12",
+   "alias": [
+    "loup",
+    "loup d abyssinie",
+    "loup d ethiopie",
+    "ethiopian wolf",
+    "wolf"
+   ],
+   "niveau": 3
+  },
+  {
+   "id": "rhinoceros_unicornis",
+   "nom_commun": "Rhinocéros indien",
+   "nom_commun_en": "Indian rhinoceros",
+   "nom_scientifique": "Rhinoceros unicornis",
+   "coord": [
+    26.6,
+    93.4
+   ],
+   "geographie": [
+    "asie"
+   ],
+   "habitat": [
+    "prairies inondables d'Inde et du Népal"
+   ],
+   "habitat_en": [
+    "floodplain grasslands of India and Nepal"
+   ],
+   "statut_conservation": "VU",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Au début du XXe siècle, il ne restait qu'environ 200 rhinocéros indiens. Ils sont aujourd'hui plus de 4 000.",
+    "Le rhinocéros indien n'a qu'une seule corne, et sa peau forme de grandes plaques qui ressemblent à une armure. La majorité de la population vit au parc de Kaziranga, en Inde."
+   ],
+   "fun_facts_en": [
+    "At the start of the 20th century, only about 200 Indian rhinos were left. Today there are more than 4,000.",
+    "The Indian rhino has a single horn, and its skin forms large plates that look like armour. Most of the population lives in Kaziranga National Park, India."
+   ],
+   "fun_fact": "Au début du XXe siècle, il ne restait qu'environ 200 rhinocéros indiens. Ils sont aujourd'hui plus de 4 000.",
+   "fun_fact_en": "At the start of the 20th century, only about 200 Indian rhinos were left. Today there are more than 4,000.",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Comment une espèce remonte-t-elle de 200 à plus de 4 000 individus ?",
+   "question_en": "How does a species climb back from 200 to over 4,000 animals?",
+   "source": "https://www.worldwildlife.org/species/greater-one-horned-rhino",
+   "verifie_le": "2026-12",
+   "alias": [
+    "rhinoceros",
+    "rhino",
+    "rhinoceros unicorne",
+    "greater one horned rhino"
+   ],
+   "niveau": 2
+  },
+  {
+   "id": "panthera_tigris",
+   "nom_commun": "Tigre",
+   "nom_commun_en": "Tiger",
+   "nom_scientifique": "Panthera tigris",
+   "coord": [
+    22.3,
+    80.6
+   ],
+   "geographie": [
+    "asie"
+   ],
+   "habitat": [
+    "forêts et mangroves d'Asie"
+   ],
+   "habitat_en": [
+    "forests and mangroves of Asia"
+   ],
+   "statut_conservation": "EN",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Le liquide dont le tigre marque son territoire contient la même molécule que celle qui donne son parfum au riz basmati.",
+    "Cette molécule, la 2-acétyl-1-pyrroline, sent aussi le pain chaud et le pop-corn beurré. Le tigre est l'un des rares félins à aimer l'eau, et il nage très bien."
+   ],
+   "fun_facts_en": [
+    "The fluid a tiger uses to mark its territory contains the same molecule that gives basmati rice its aroma.",
+    "This molecule, 2-acetyl-1-pyrroline, also smells of fresh bread and buttered popcorn. The tiger is one of the few cats that loves water, and it is an excellent swimmer."
+   ],
+   "fun_fact": "Le liquide dont le tigre marque son territoire contient la même molécule que celle qui donne son parfum au riz basmati.",
+   "fun_fact_en": "The fluid a tiger uses to mark its territory contains the same molecule that gives basmati rice its aroma.",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Pourquoi une odeur de riz servirait-elle à marquer un territoire ?",
+   "question_en": "Why would a rice-like smell mark a territory?",
+   "source": "https://en.wikipedia.org/wiki/2-Acetyl-1-pyrroline",
+   "verifie_le": "2026-12",
+   "alias": [
+    "tigre",
+    "tiger"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "ursus_arctos",
+   "nom_commun": "Ours brun",
+   "nom_commun_en": "Brown bear",
+   "nom_scientifique": "Ursus arctos",
+   "coord": [
+    58.55,
+    -155.78
+   ],
+   "geographie": [
+    "amerique_nord",
+    "europe",
+    "asie"
+   ],
+   "habitat": [
+    "forêts, toundra et montagnes de l'hémisphère Nord"
+   ],
+   "habitat_en": [
+    "forests, tundra and mountains of the Northern Hemisphere"
+   ],
+   "statut_conservation": "LC",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Chaque automne, en Alaska, des internautes du monde entier votent pour l'ours brun le plus gras du parc de Katmai, pendant la « Fat Bear Week ».",
+    "Pour un ours brun, être gros est une victoire : ses réserves de graisse doivent le faire tenir tout l'hiver d'hibernation. En 2025, ce concours a dépassé 1,5 million de votes."
+   ],
+   "fun_facts_en": [
+    "Every autumn in Alaska, people around the world vote for the fattest brown bear in Katmai National Park during \"Fat Bear Week\".",
+    "For a brown bear, being fat is a win: its fat reserves must carry it through winter hibernation. In 2025 the contest passed 1.5 million votes."
+   ],
+   "fun_fact": "Chaque automne, en Alaska, des internautes du monde entier votent pour l'ours brun le plus gras du parc de Katmai, pendant la « Fat Bear Week ».",
+   "fun_fact_en": "Every autumn in Alaska, people around the world vote for the fattest brown bear in Katmai National Park during \"Fat Bear Week\".",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Pourquoi être le plus gros est-il une victoire pour un ours avant l'hiver ?",
+   "question_en": "Why is being the biggest a win for a bear before winter?",
+   "source": "https://www.nps.gov/katm/learn/news/something-big-is-coming-fat-bear-week-begins-september-23-2025.htm",
+   "verifie_le": "2026-12",
+   "alias": [
+    "ours",
+    "bear",
+    "grizzly",
+    "ours brun",
+    "brown bear"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "panthera_leo",
+   "nom_commun": "Lion",
+   "nom_commun_en": "Lion",
+   "nom_scientifique": "Panthera leo",
+   "coord": [
+    -2.3,
+    34.8
+   ],
+   "geographie": [
+    "afrique",
+    "asie"
+   ],
+   "habitat": [
+    "savanes d'Afrique et forêt de Gir en Inde"
+   ],
+   "habitat_en": [
+    "African savannas and India's Gir forest"
+   ],
+   "statut_conservation": "VU",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Au Serengeti, les lionnes préfèrent les mâles à la crinière la plus foncée.",
+    "Une crinière sombre signale un lion en bonne santé, mais elle a un prix : elle retient la chaleur et fatigue davantage le mâle par temps chaud."
+   ],
+   "fun_facts_en": [
+    "In the Serengeti, lionesses prefer the males with the darkest manes.",
+    "A dark mane signals a healthy lion, but it comes at a cost: it traps heat and tires the male more in hot weather."
+   ],
+   "fun_fact": "Au Serengeti, les lionnes préfèrent les mâles à la crinière la plus foncée.",
+   "fun_fact_en": "In the Serengeti, lionesses prefer the males with the darkest manes.",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Pourquoi un atout pour séduire peut-il devenir un fardeau pour survivre ?",
+   "question_en": "Why can a trait that attracts mates become a burden for survival?",
+   "source": "https://en.wikipedia.org/wiki/Lion",
+   "verifie_le": "2026-12",
+   "alias": [
+    "lion"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "struthio_camelus",
+   "nom_commun": "Autruche",
+   "nom_commun_en": "Common ostrich",
+   "nom_scientifique": "Struthio camelus",
+   "coord": [
+    -1.5,
+    36.0
+   ],
+   "geographie": [
+    "afrique"
+   ],
+   "habitat": [
+    "savanes et zones semi-arides d'Afrique"
+   ],
+   "habitat_en": [
+    "savannas and semi-arid lands of Africa"
+   ],
+   "statut_conservation": "LC",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "L'œil de l'autruche mesure environ 5 cm : c'est le plus grand de tous les animaux terrestres, et il est plus gros que son cerveau.",
+    "L'autruche ne cache pas sa tête dans le sable. Ce mythe viendrait des oiseaux qui retournent leurs œufs, la tête baissée dans le nid creusé au sol."
+   ],
+   "fun_facts_en": [
+    "The ostrich's eye is about 5 cm across: the largest of any land animal, and bigger than its brain.",
+    "The ostrich does not bury its head in the sand. The myth may come from birds turning their eggs, head down in the nest dug into the ground."
+   ],
+   "fun_fact": "L'œil de l'autruche mesure environ 5 cm : c'est le plus grand de tous les animaux terrestres, et il est plus gros que son cerveau.",
+   "fun_fact_en": "The ostrich's eye is about 5 cm across: the largest of any land animal, and bigger than its brain.",
+   "verifie": true,
+   "category": "oiseau",
+   "question": "Pourquoi un oiseau qui ne vole pas a-t-il besoin d'yeux aussi grands ?",
+   "question_en": "Why does a bird that cannot fly need such huge eyes?",
+   "source": "https://en.wikipedia.org/wiki/Common_ostrich",
+   "verifie_le": "2026-12",
+   "alias": [
+    "autruche",
+    "ostrich"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "megaptera_novaeangliae",
+   "nom_commun": "Baleine à bosse",
+   "nom_commun_en": "Humpback whale",
+   "nom_scientifique": "Megaptera novaeangliae",
+   "coord": [
+    -20.0,
+    -165.0
+   ],
+   "geographie": [
+    "ocean_pacifique",
+    "ocean_atlantique",
+    "ocean_indien"
+   ],
+   "habitat": [
+    "tous les océans, des eaux polaires aux tropiques"
+   ],
+   "habitat_en": [
+    "all oceans, from polar waters to the tropics"
+   ],
+   "statut_conservation": "LC",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Tous les mâles de baleine à bosse d'une même région chantent le même chant, et un nouveau chant peut se propager d'un groupe à l'autre à travers tout le Pacifique Sud, comme une mode.",
+    "Le chant d'une baleine à bosse peut durer plus de 20 minutes et être répété pendant des heures."
+   ],
+   "fun_facts_en": [
+    "All the male humpback whales in one region sing the same song, and a new song can spread from group to group across the whole South Pacific, like a trend.",
+    "A humpback whale's song can last more than 20 minutes and be repeated for hours."
+   ],
+   "fun_fact": "Tous les mâles de baleine à bosse d'une même région chantent le même chant, et un nouveau chant peut se propager d'un groupe à l'autre à travers tout le Pacifique Sud, comme une mode.",
+   "fun_fact_en": "All the male humpback whales in one region sing the same song, and a new song can spread from group to group across the whole South Pacific, like a trend.",
+   "verifie": true,
+   "category": "marin",
+   "question": "Les animaux ont-ils des modes, comme nous ?",
+   "question_en": "Do animals follow trends, like we do?",
+   "source": "https://en.wikipedia.org/wiki/Humpback_whale",
+   "verifie_le": "2026-12",
+   "alias": [
+    "baleine",
+    "whale",
+    "baleine a bosse",
+    "humpback"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "tursiops_truncatus",
+   "nom_commun": "Grand dauphin",
+   "nom_commun_en": "Common bottlenose dolphin",
+   "nom_scientifique": "Tursiops truncatus",
+   "coord": [
+    27.0,
+    -82.8
+   ],
+   "geographie": [
+    "ocean_atlantique",
+    "ocean_pacifique",
+    "ocean_indien"
+   ],
+   "habitat": [
+    "eaux côtières tempérées et tropicales du monde entier"
+   ],
+   "habitat_en": [
+    "temperate and tropical coastal waters worldwide"
+   ],
+   "statut_conservation": "LC",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Chaque grand dauphin a un sifflement unique, qui lui sert de prénom. Les autres dauphins l'imitent pour l'appeler.",
+    "Le grand dauphin dort avec une seule moitié du cerveau à la fois, ce qui lui permet de continuer à nager et à remonter respirer."
+   ],
+   "fun_facts_en": [
+    "Every bottlenose dolphin has a unique whistle that works like a name. Other dolphins copy it to call that individual.",
+    "The bottlenose dolphin sleeps with one half of its brain at a time, so it can keep swimming and surfacing to breathe."
+   ],
+   "fun_fact": "Chaque grand dauphin a un sifflement unique, qui lui sert de prénom. Les autres dauphins l'imitent pour l'appeler.",
+   "fun_fact_en": "Every bottlenose dolphin has a unique whistle that works like a name. Other dolphins copy it to call that individual.",
+   "verifie": true,
+   "category": "marin",
+   "question": "Un animal peut-il avoir un prénom ?",
+   "question_en": "Can an animal have a name?",
+   "source": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin",
+   "verifie_le": "2026-12",
+   "alias": [
+    "dauphin",
+    "dolphin",
+    "grand dauphin",
+    "bottlenose dolphin",
+    "tursiops"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "procyon_lotor",
+   "nom_commun": "Raton laveur",
+   "nom_commun_en": "Raccoon",
+   "nom_scientifique": "Procyon lotor",
+   "coord": [
+    45.5,
+    -73.6
+   ],
+   "geographie": [
+    "amerique_nord"
+   ],
+   "habitat": [
+    "forêts et villes d'Amérique du Nord"
+   ],
+   "habitat_en": [
+    "forests and cities of North America"
+   ],
+   "statut_conservation": "LC",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Lors d'expériences menées en 1907, des ratons laveurs ont ouvert des serrures compliquées et s'en souvenaient encore trois ans plus tard.",
+    "Le raton laveur ne lave pas vraiment sa nourriture : en la trempant dans l'eau, il rend ses pattes plus sensibles, comme s'il la regardait avec ses doigts."
+   ],
+   "fun_facts_en": [
+    "In experiments run in 1907, raccoons opened complex locks and still remembered how three years later.",
+    "The raccoon does not really wash its food: dipping it in water makes its paws more sensitive, as if it were looking with its fingers."
+   ],
+   "fun_fact": "Lors d'expériences menées en 1907, des ratons laveurs ont ouvert des serrures compliquées et s'en souvenaient encore trois ans plus tard.",
+   "fun_fact_en": "In experiments run in 1907, raccoons opened complex locks and still remembered how three years later.",
+   "verifie": true,
+   "category": "mammifere",
+   "question": "Pourquoi les animaux des villes deviennent-ils si débrouillards ?",
+   "question_en": "Why do city animals become so resourceful?",
+   "source": "https://en.wikipedia.org/wiki/Raccoon",
+   "verifie_le": "2026-12",
+   "alias": [
+    "raton laveur",
+    "raccoon",
+    "racoon"
+   ],
+   "niveau": 1
+  },
+  {
+   "id": "enteroctopus_dofleini",
+   "nom_commun": "Pieuvre géante du Pacifique",
+   "nom_commun_en": "Giant Pacific octopus",
+   "nom_scientifique": "Enteroctopus dofleini",
+   "coord": [
+    47.6,
+    -122.4
+   ],
+   "geographie": [
+    "ocean_pacifique",
+    "amerique_nord",
+    "asie"
+   ],
+   "habitat": [
+    "côtes rocheuses du Pacifique Nord"
+   ],
+   "habitat_en": [
+    "rocky coasts of the North Pacific"
+   ],
+   "statut_conservation": "LC",
+   "photo_url": "",
+   "photo_credit": "",
+   "fun_facts": [
+    "Dans un aquarium de Seattle, des pieuvres géantes du Pacifique ont appris à distinguer deux personnes habillées pareil : celle qui les nourrissait et celle qui les piquait avec une brosse.",
+    "C'est la plus grande pieuvre du monde : elle peut dépasser plusieurs dizaines de kilos et déployer ses bras sur plus de 4 mètres. La femelle garde ses œufs pendant des mois sans s'alimenter, puis meurt peu après l'éclosion."
+   ],
+   "fun_facts_en": [
+    "At a Seattle aquarium, giant Pacific octopuses learned to tell apart two identically dressed people: the one who fed them and the one who poked them with a bristly stick.",
+    "It is the world's largest octopus: it can weigh several tens of kilos and spread its arms over more than 4 metres. The female guards her eggs for months without eating, then dies soon after they hatch."
+   ],
+   "fun_fact": "Dans un aquarium de Seattle, des pieuvres géantes du Pacifique ont appris à distinguer deux personnes habillées pareil : celle qui les nourrissait et celle qui les piquait avec une brosse.",
+   "fun_fact_en": "At a Seattle aquarium, giant Pacific octopuses learned to tell apart two identically dressed people: the one who fed them and the one who poked them with a bristly stick.",
+   "verifie": true,
+   "category": "marin",
+   "question": "Comment un animal sans os ni colonne vertébrale reconnaît-il un visage humain ?",
+   "question_en": "How does an animal with no bones or spine recognise a human face?",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/20563906/",
+   "verifie_le": "2026-12",
+   "alias": [
+    "pieuvre",
+    "poulpe",
+    "octopus",
+    "pieuvre geante",
+    "poulpe geant",
+    "giant octopus"
+   ],
+   "niveau": 2
   }
  ]
 }

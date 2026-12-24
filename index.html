@@ -6,8 +6,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Faune Facts Atlas</title>
-<meta name="claude:search" content="Un bestiaire interactif : un grimoire relié cuir s'ouvre et projette la Terre en hologramme cyan avec 194 points d'intérêt animaliers. On fait tourner le globe, on touche les créatures pour les consigner dans un codex, et chaque fiche affiche une photo avec son fait insoupçonné animé en surimpression. Style carnet naturaliste ancien et interface rétro-futuriste, façon pokédex ou bestiaire de jeu.">
-<meta name="description" content="Un bestiaire du monde : ouvre le grimoire, fais jaillir la Terre en hologramme et consigne 194 créatures aux faits insoupçonnés.">
+<meta name="claude:search" content="Un bestiaire interactif : un grimoire relié cuir s'ouvre et projette la Terre en hologramme cyan avec 206 points d'intérêt animaliers. On fait tourner le globe, on touche les créatures pour les consigner dans un codex, et chaque fiche affiche une photo avec son fait insoupçonné animé en surimpression. Style carnet naturaliste ancien et interface rétro-futuriste, façon pokédex ou bestiaire de jeu.">
+<meta name="description" content="Un bestiaire du monde : ouvre le grimoire, fais jaillir la Terre en hologramme et consigne 206 créatures aux faits insoupçonnés.">
 <meta name="theme-color" content="#07090c">
 <link rel="preload" as="image" href="assets/scene/couverture.jpg">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -371,6 +371,11 @@ body.hgbig #hgPanel{z-index:9}
   #hgPanel .maxb{display:none}
 }
 
+/* « C'est ta réponse finale ? » */
+.final{margin-top:8px;padding:10px 12px;border-radius:8px;border:1px dashed rgba(255,181,71,.6);background:rgba(255,181,71,.08)}
+.final p{font:400 15px/1.35 var(--fell);color:#ffe2b0;margin:0 0 4px}
+.final p b{color:#fff;font-style:normal}.final p small{display:block;font:500 11px/1.4 var(--mono);letter-spacing:.06em;color:var(--rubric);margin-top:4px}
+.final .pbtn[data-act=keep]{background:var(--rubric);border-color:var(--rubric);color:#1b0f02}
 /* ===================== HOLOGUESS ===================== */
 .chip.holo{display:inline-flex;align-items:center;gap:7px;color:#bff6ff;border-color:rgba(127,233,255,.55);box-shadow:0 0 18px rgba(127,233,255,.18) inset}
 .chip.holo b{font-weight:700;color:var(--rubric)}
@@ -404,6 +409,8 @@ body.hgbig #hgPanel{z-index:9}
 #hgPanel.solved .play{display:none}
 #hgPanel.solved .win{display:block}
 #hgPanel .win h3{color:#fff6dc;text-shadow:0 0 22px rgba(255,181,71,.6)}
+#hgPanel .gain small{display:block;font:500 10px/1.4 var(--mono);letter-spacing:.08em;color:#a9e6f4;margin-top:6px;text-transform:uppercase}
+#toast small{font:500 10px/1.4 var(--mono);letter-spacing:.08em;opacity:.8}
 #hgPanel .gain{font:700 22px/1 var(--mono);color:var(--rubric);letter-spacing:.06em;margin:4px 0 12px}
 body.hg #entry{visibility:hidden!important}
 @media (max-width:860px){
@@ -512,6 +519,7 @@ body.hg #entry{visibility:hidden!important}
   <div class="scroll" id="entryBody"></div>
   <form id="guessBar" hidden autocomplete="off">
     <p class="gmsg" id="gMsg" aria-live="polite"></p>
+    <div class="final" id="gFinal" hidden><p></p><div class="grow"><button type="button" class="pbtn" data-act="refine"></button><button type="button" class="pbtn ink" data-act="keep"></button></div></div>
     <div class="grow"><input id="gIn" type="text" data-iph="guess_ph" placeholder="Écris son nom…" data-ia="guess_ph"><button class="pbtn ink" type="submit" data-i="guess_go">Valider</button></div>
     <div class="grow"><button type="button" class="pbtn" id="gHint"><span data-i="hint_b">Indice</span><span class="cost">−1◈</span></button><button type="button" class="pbtn" id="gGive"><span data-i="give">Révéler</span><span class="cost">−3◈</span></button></div>
   </form>
@@ -539,6 +547,7 @@ body.hg #entry{visibility:hidden!important}
     <form id="hgForm" autocomplete="off"><div class="row"><input id="hgIn" type="text" data-iph="guess_ph" data-ia="guess_ph"><button class="pbtn ink" type="submit" data-i="guess_go">Valider</button></div></form>
     <div class="row"><button class="pbtn" id="hgHint" type="button"></button><button class="pbtn" id="hgGive" type="button"></button></div>
     <p class="msg" id="hgMsg"></p>
+    <div class="final" id="hgFinal" hidden><p></p><div class="row"><button type="button" class="pbtn" data-act="refine"></button><button type="button" class="pbtn ink" data-act="keep"></button></div></div>
   </div>
   <div class="win">
     <div class="k"><span data-i="hg_found">Spécimen identifié</span><span></span></div>
@@ -580,11 +589,11 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- Langue ---------- */
 let LANG=store.get('lang','fr');
 const I18N={
- fr:{title:"Faune<br>Facts Atlas",subtitle:"Bestiaire du monde vivant",count:"CXCIV · CRÉATURES",tagline:"Chaque créature cache un fait que presque personne ne connaît.",
+ fr:{title:"Faune<br>Facts Atlas",subtitle:"Bestiaire du monde vivant",count:"CCVI · CRÉATURES",tagline:"Chaque créature cache un fait que presque personne ne connaît.",
   open:"Ouvrir le bestiaire",hint:"ou appuie sur Entrée",brandsub:"Holo-bestiaire",surprise:"✦ Surprends-moi",spin_on:"Rotation : on",spin_off:"Rotation : off",
   codex_sub:"Les créatures que tu as consignées",logged:"Consignées",search:"Chercher une créature, un lieu…",all:"Tout",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"Comment explorer",ok:"Compris",
-  help:["<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Exporte n'importe quelle fiche en visuel <b>Post</b> ou <b>Story</b>.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
+  help:["<b>Éclats ◈</b> : une énigme rapporte 2, 4 ou 6 selon le niveau (◆ à ◆◆◆), un Hologuess 4, 6 ou 9. <b>Parfait</b> (réponse précise, sans indice, du premier coup) : +2 en énigme, +3 en Hologuess. Chaque erreur coûte 1, une réponse générale aussi.","<b>Fais tourner</b> la Terre en la glissant, <b>zoome</b> à la molette ou en pinçant.","Les <b>losanges</b> sont des créatures inconnues : touche-les pour ouvrir leur légende, puis <b>devine leur nom</b> pour les consigner. <b>✦ Surprends-moi</b> t'en propose une au hasard.","Les <b>points pleins</b> sont déjà consignés.","Exporte n'importe quelle fiche en visuel <b>Post</b> ou <b>Story</b>.","Clavier : <kbd>←</kbd> <kbd>→</kbd> fiche précédente/suivante, <kbd>/</kbd> recherche, <kbd>Échap</kbd> fermer."],
   unknown:"Créature inconnue",touch:"Touche pour deviner son nom",who:"Qui suis-je ? Lis la légende et écris mon nom.",guess_ph:"Écris son nom…",guess_go:"Valider",hint_b:"Indice",give:"Révéler",riddle_sub:"Créature à identifier",nope:"Ce n'est pas ça. Relis la légende.",warm:"Tu chauffes : un mot est juste.",hint1:"Indice : ",short:"Écris au moins 3 lettres.",hidden:"Une créature se cache ici. Touche le losange pour la consigner.",
   newentry:"Nouvelle<br>entrée<br>consignée",q:"Pour aller plus loin",warn:"Fiche en cours de vérification scientifique.",checked:"Fiche vérifiée en décembre 2026",src:"source",
   photo:"Planche",nophoto:"Aucune planche libre trouvée pour cette créature.",loadphoto:"La planche se dessine…",didyou:"Le savais-tu ?",
@@ -604,15 +613,15 @@ const I18N={
         ["Hologuess","Seule la silhouette 3D est projetée : devine l'animal. Plus la créature est obscure (◆◆◆), plus elle rapporte d'éclats ◈, que tu dépenses en indices."],
         ["Surprends-moi","Pas d'idée ? Une créature inconnue tirée au hasard, à identifier en lisant sa légende."]],
   empty_hint:"<b>Par où commencer ?</b> Touche un losange sur la Terre, lance <b>✦ Surprends-moi</b> ou un <b>Hologuess</b>.",
-  lvl:{1:"Connu",2:"Intermédiaire",3:"Obscur"},lvl_t:"Plus la créature est obscure, plus elle rapporte d'éclats",nudge_diamond:"Touche un losange",nudge_guess:"Écris son nom ici",holo3d:"◈ 3D",
+  lvl:{1:"Connu",2:"Intermédiaire",3:"Obscur"},lvl_t:"Plus la créature est obscure, plus elle rapporte d'éclats",final_q:"« {g} », c'est ta réponse finale ?",final_hint:"Attention, réponse générale : −{n} ◈. La fiche sera quand même débloquée. Pour le gain complet, précise :",final_refine:"Préciser l'espèce",final_keep:"Valider ainsi",final_which:"Quelle espèce exactement ?",win_precise:"Réponse précise : +{n} ◈",win_general:"Réponse générale validée : +{n} ◈",hg_gain_precise:"Précis ! +{n} éclats",hg_zero:"Réponse générale : fiche débloquée, sans éclat",sc_base:"base",sc_perfect:"parfait",sc_err:"erreurs",sc_general:"générale",win_perfect:"Parfait ! +{n} ◈",hg_perfect:"Parfait ! +{n} éclats",hg_gain_general:"Réponse générale : +{n} éclats",nudge_diamond:"Touche un losange",nudge_guess:"Écris son nom ici",holo3d:"◈ 3D",
   cats:{mammifere:"Mammifères",oiseau:"Oiseaux",marin:"Vie marine",reptile_amphibien:"Reptiles & amphibiens",insecte:"Insectes & invertébrés"},
   iucn:{LC:"Préoccupation mineure",NT:"Quasi menacé",VU:"Vulnérable",EN:"En danger",CR:"En danger critique",DD:"Données insuffisantes",NE:"Non évalué"},
   reg:{ocean_pacifique:"Océan Pacifique",amerique_sud:"Amérique du Sud",ocean_indien:"Océan Indien",ocean_atlantique:"Océan Atlantique",afrique:"Afrique",asie:"Asie",oceanie:"Océanie",europe:"Europe",amerique_nord:"Amérique du Nord",ocean_austral:"Océan Austral",arctique:"Arctique",ocean_arctique:"Océan Arctique",antarctique:"Antarctique"}},
- en:{title:"Faune<br>Facts Atlas",subtitle:"A bestiary of the living world",count:"CXCIV · CREATURES",tagline:"Every creature hides a fact almost nobody knows.",
+ en:{title:"Faune<br>Facts Atlas",subtitle:"A bestiary of the living world",count:"CCVI · CREATURES",tagline:"Every creature hides a fact almost nobody knows.",
   open:"Open the bestiary",hint:"or press Enter",brandsub:"Holo-bestiary",surprise:"✦ Surprise me",spin_on:"Spin: on",spin_off:"Spin: off",
   codex_sub:"The creatures you have logged",logged:"Logged",search:"Search a creature, a place…",all:"All",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"How to explore",ok:"Got it",
-  help:["<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Export any entry as a <b>Post</b> or <b>Story</b> visual.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
+  help:["<b>Shards ◈</b>: a riddle earns 2, 4 or 6 by level (◆ to ◆◆◆), a Hologuess 4, 6 or 9. <b>Perfect</b> (precise, no hint, first try): +2 in riddles, +3 in Hologuess. Each mistake costs 1, so does a general answer.","<b>Spin</b> the Earth by dragging it, <b>zoom</b> with the wheel or a pinch.","<b>Diamonds</b> are unknown creatures: tap one to open its legend, then <b>guess its name</b> to log it. <b>✦ Surprise me</b> picks one at random.","<b>Solid dots</b> are already logged.","Export any entry as a <b>Post</b> or <b>Story</b> visual.","Keyboard: <kbd>←</kbd> <kbd>→</kbd> previous/next entry, <kbd>/</kbd> search, <kbd>Esc</kbd> close."],
   unknown:"Unknown creature",touch:"Tap to guess its name",who:"Who am I? Read the legend and type my name.",guess_ph:"Type its name…",guess_go:"Check",hint_b:"Hint",give:"Reveal",riddle_sub:"Creature to identify",nope:"Not quite. Read the legend again.",warm:"Getting warm: one word is right.",hint1:"Hint: ",short:"Type at least 3 letters.",hidden:"A creature hides here. Tap the diamond to log it.",
   newentry:"New<br>entry<br>logged",q:"Go further",warn:"Entry under scientific review.",checked:"Entry checked in December 2026",src:"source",
   photo:"Plate",nophoto:"No free plate found for this creature.",loadphoto:"The plate is being drawn…",didyou:"Did you know?",
@@ -632,7 +641,7 @@ const I18N={
         ["Hologuess","Only the 3D silhouette is projected: guess the animal. The more obscure the creature (◆◆◆), the more shards ◈ it earns, to spend on hints."],
         ["Surprise me","No idea? A random unknown creature to identify by reading its legend."]],
   empty_hint:"<b>Where to start?</b> Tap a diamond on the Earth, try <b>✦ Surprise me</b> or a <b>Hologuess</b>.",
-  lvl:{1:"Known",2:"Intermediate",3:"Obscure"},lvl_t:"The more obscure the creature, the more shards it earns",nudge_diamond:"Tap a diamond",nudge_guess:"Type its name here",holo3d:"◈ 3D",
+  lvl:{1:"Known",2:"Intermediate",3:"Obscure"},lvl_t:"The more obscure the creature, the more shards it earns",final_q:"“{g}”, is that your final answer?",final_hint:"Careful, general answer: −{n} ◈. The entry still unlocks. For the full reward, be precise:",final_refine:"Name the species",final_keep:"Keep it",final_which:"Which species exactly?",win_precise:"Precise answer: +{n} ◈",win_general:"General answer accepted: +{n} ◈",hg_gain_precise:"Spot on! +{n} shards",hg_zero:"General answer: entry unlocked, no shards",sc_base:"base",sc_perfect:"perfect",sc_err:"mistakes",sc_general:"general",win_perfect:"Perfect! +{n} ◈",hg_perfect:"Perfect! +{n} shards",hg_gain_general:"General answer: +{n} shards",nudge_diamond:"Tap a diamond",nudge_guess:"Type its name here",holo3d:"◈ 3D",
   cats:{mammifere:"Mammals",oiseau:"Birds",marin:"Sea life",reptile_amphibien:"Reptiles & amphibians",insecte:"Insects & invertebrates"},
   iucn:{LC:"Least concern",NT:"Near threatened",VU:"Vulnerable",EN:"Endangered",CR:"Critically endangered",DD:"Data deficient",NE:"Not evaluated"},
   reg:{ocean_pacifique:"Pacific Ocean",amerique_sud:"South America",ocean_indien:"Indian Ocean",ocean_atlantique:"Atlantic Ocean",afrique:"Africa",asie:"Asia",oceanie:"Oceania",europe:"Europe",amerique_nord:"North America",ocean_austral:"Southern Ocean",arctique:"Arctic",ocean_arctique:"Arctic Ocean",antarctique:"Antarctica"}}
@@ -648,7 +657,19 @@ let found=new Set(store.get('found',[]));
 const nm=a=>(LANG==='en'&&a.nom_commun_en)||a.nom_commun;
 /* niveau de difficulté : 1 connu, 2 intermédiaire, 3 obscur. Plus c'est obscur, plus ça rapporte. */
 const lvl=a=>a.niveau||3;
-const GAIN={riddle:{1:1,2:2,3:3},holo:{1:3,2:5,3:7}};
+/* BARÈME DES ÉCLATS
+   base selon le niveau et le mode (l'hologramme, sans texte, est plus dur qu'une énigme)
+   + « Parfait » : réponse précise, sans indice, du premier coup
+   − 1 par erreur (2 au plus)   − 1 si la réponse est générale   minimum 1 pour toute bonne réponse
+   Les indices ne retirent rien au gain : ils coûtent déjà des éclats à l'achat et font perdre le bonus Parfait. */
+const SCORE={base:{riddle:{1:2,2:4,3:6},holo:{1:4,2:6,3:9}},perfect:{riddle:2,holo:3},general:1,maxErr:2};
+function score(mode,a,{precise,hints,errors}){
+  const b=SCORE.base[mode][lvl(a)],err=Math.min(SCORE.maxErr,errors||0),perfect=precise&&!hints&&!err;
+  const n=Math.max(1,b-err-(precise?0:SCORE.general)+(perfect?SCORE.perfect[mode]:0));
+  return {n,perfect,b,err,general:!precise,bonus:perfect?SCORE.perfect[mode]:0};
+}
+/* détail lisible du gain : « base 4 + parfait 2 » */
+function scoreLine(r){const p=[`${t('sc_base')} ${r.b}`];if(r.bonus)p.push(`+ ${t('sc_perfect')} ${r.bonus}`);if(r.err)p.push(`− ${t('sc_err')} ${r.err}`);if(r.general)p.push(`− ${t('sc_general')} ${SCORE.general}`);return p.join(' ');}
 const lvlTag=a=>`<span class="lvl l${lvl(a)}" title="${t('lvl_t')}">${'◆'.repeat(lvl(a))}${'◇'.repeat(3-lvl(a))} ${t('lvl')[lvl(a)]}</span>`;
 const facts=a=>{const en=LANG==='en';const arr=(en&&a.fun_facts_en&&a.fun_facts_en.length)?a.fun_facts_en:(en&&a.fun_fact_en)?[a.fun_fact_en]:(a.fun_facts&&a.fun_facts.length)?a.fun_facts:[a.fun_fact];return arr.filter(Boolean);};
 const ques=a=>(LANG==='en'&&a.question_en)||a.question||'';
@@ -1005,7 +1026,7 @@ function esc(s){return (s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>'
    FICHE
    ========================================================================= */
 const entry=document.getElementById('entry'), body=document.getElementById('entryBody');
-let entryShown=false, mystery=null, hintLvl=0;
+let entryShown=false, mystery=null, hintLvl=0, riddleErr=0;
 const gIn=document.getElementById('gIn'), gMsg=document.getElementById('gMsg');
 function select(a,{fly=false,reveal=false}={}){
   if(!found.has(a.id)&&!reveal){mystery=a;selected=a;if(fly)flyTo(a.lon,a.lat);renderEntry(a,false,true);renderList();return;}
@@ -1029,6 +1050,24 @@ function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1
   for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length];}
 function nameList(a){const out=[];[a.nom_commun,a.nom_commun_en,a.nom_scientifique,...(a.alias||[])].filter(Boolean).forEach(n=>{out.push(n,n.replace(/\(.*?\)/g,''));(n.match(/\((.*?)\)/g)||[]).forEach(p=>out.push(p.slice(1,-1)));});return out.map(clean).filter(Boolean);}
 function guessOk(a,g){const G=clean(g);if(G.length<3)return false;return nameList(a).some(n=>n===G||(n.length>=6&&lev(n,G)<=Math.floor(n.length/6)));}
+/* Réponse précise (l'espèce exacte) ou générale (le groupe : « rhinocéros », « thon »…).
+   La générale débloque quand même la fiche, mais la précise rapporte un bonus. */
+const GENERAL_COST=1; // rappel affiché : une réponse générale rapporte 1 éclat de moins
+function preciseNames(a){const out=[];[a.nom_commun,a.nom_commun_en,a.nom_scientifique].filter(Boolean).forEach(n=>{out.push(n,n.replace(/\(.*?\)/g,''));(n.match(/\((.*?)\)/g)||[]).forEach(p=>out.push(p.slice(1,-1)));});
+  (a.alias||[]).forEach(x=>{if(clean(x).split(' ').length>=2)out.push(x);});
+  (a.exact||[]).forEach(x=>out.push(x)); // noms d'un seul mot comptés comme exacts (ex. Melanocetus)
+  return [...new Set(out.map(clean).filter(Boolean))];}
+function generalNames(a){const out=[];(a.alias||[]).forEach(x=>{if(clean(x).split(' ').length<2)out.push(x);});
+  [a.nom_commun,a.nom_commun_en].filter(Boolean).forEach(n=>{const w=clean(n.replace(/\(.*?\)/g,'')).split(' ')[0];if(w&&w.length>=3&&!STOP.has(w))out.push(w);});
+  if(a.nom_scientifique)out.push(a.nom_scientifique.split(' ')[0]);
+  return [...new Set(out.map(clean).filter(Boolean))].filter(x=>!preciseNames(a).includes(x));}
+const near=(n,G)=>n===G||(n.length>=6&&lev(n,G)<=Math.floor(n.length/6));
+function guessKind(a,g){const G=clean(g);if(G.length<3)return null;
+  if(preciseNames(a).some(n=>near(n,G)))return 'precise';
+  if(generalNames(a).some(n=>near(n,G)))return 'general';
+  return null;}
+/* indice offert quand la réponse est générale : le premier mot visible, la suite en tirets */
+function precisePattern(a){const n=nm(a).replace(/\(.*?\)/g,'').trim().split(/\s+/);return n.map((w,i)=>i===0?w:[...w].map(c=>/\p{L}/u.test(c)?'_':c).join(' ')).join('   ');}
 function guessWarm(a,g){const gw=clean(g).split(' ');return nameList(a).some(n=>n.split(' ').some(w=>w.length>=4&&!STOP.has(w)&&gw.includes(w)));}
 function maskName(a){const ws=new Set();
   [a.nom_commun,a.nom_commun_en,(a.nom_scientifique||'').split(' ')[0]].filter(Boolean).forEach(n=>n.replace(/[()'’,]/g,' ').split(/[\s-]+/).forEach(w=>{if(w.length>=4&&!STOP.has(norm(w)))ws.add(w.toLowerCase());}));
@@ -1038,7 +1077,8 @@ function maskName(a){const ws=new Set();
 function pattern(n,l){return n.replace(/\(.*?\)/g,'').trim().split(/\s+/).map(w=>[...w].map((c,i)=>/\p{L}/u.test(c)&&!(i===0||(l>1&&i%2===0))?'_':c).join(' ')).join('   ');}
 function setGuess(mys){
   document.getElementById('guessBar').hidden=!mys;entry.querySelector('footer').hidden=!!mys;
-  if(mys){hintLvl=0;gIn.value='';gMsg.textContent=t('who');if(W>860)setTimeout(()=>{if(mystery)gIn.focus({preventScroll:true});},900);}
+  document.getElementById('gFinal').hidden=true;
+  if(mys){hintLvl=0;riddleErr=0;gIn.value='';gMsg.textContent=t('who');if(W>860)setTimeout(()=>{if(mystery)gIn.focus({preventScroll:true});},900);}
 }
 function renderEntry(a,isNew,mys){
   const mask=mys?maskName(a):(x=>x);
@@ -1419,7 +1459,7 @@ const HG=window.HG=(()=>{
     clueEl.innerHTML=out;
   }
   async function round(id){
-    solved=false;hint=0;tries=0;panel.classList.remove('solved');msgEl.textContent='';inp.value='';
+    solved=false;hint=0;tries=0;panel.classList.remove('solved');document.getElementById('hgFinal').hidden=true;msgEl.textContent='';inp.value='';
     const ids=pool();cur=byId[id||ids.filter(x=>!cur||x!==cur.id)[Math.floor(Math.random()*Math.max(1,ids.filter(x=>!cur||x!==cur.id).length))]||ids[0]];
     clueEl.textContent=t('hg_loading');setButtons();credit(false);
     let g;try{g=await loadModel(cur.id);}catch(e){clueEl.textContent=t('hg_nogl');return;}
@@ -1452,12 +1492,12 @@ const HG=window.HG=(()=>{
     gsap.to(cvs,{opacity:0,duration:.35});gsap.to('#holo',{opacity:1,duration:.6});
     gsap.to(panel,{opacity:0,scaleY:.02,duration:.3,ease:'power2.in',onComplete:()=>panel.style.visibility='hidden'});
   }
-  function win(gain){
+  function win(gain,precise,r){
     solved=true;panel.classList.add('solved');gsap.killTweensOf(reveal);reveal.v=1;
     const a=cur,isNew=!found.has(a.id);
     document.getElementById('hgName').textContent=nm(a);document.getElementById('hgSci').textContent=a.nom_scientifique||'';
     let g=gain;if(gain>0&&!isNew)g=1;
-    document.getElementById('hgGain').textContent=gain<0?t('hg_nogain'):(isNew?t('hg_gain'):t('hg_again')).replace('{n}',g);
+    document.getElementById('hgGain').innerHTML=gain<0?t('hg_nogain'):!isNew?t('hg_again').replace('{n}',g):`${(r&&r.perfect?t('hg_perfect'):precise?t('hg_gain_precise'):t('hg_gain_general')).replace('{n}',g)}<small>${r?esc(scoreLine(r)):''}</small>`;
     if(gain>0)Shards.add(g);
     if(isNew){found.add(a.id);store.set('found',[...found]);updateProgress(true);renderChapters();renderList();}
     credit(true);
@@ -1469,7 +1509,10 @@ const HG=window.HG=(()=>{
   function guess(e){
     e.preventDefault();if(!cur||solved)return;const g=inp.value;
     if(clean(g).length<3){msgEl.textContent=t('short');return;}
-    if(guessOk(cur,g)){win(Math.max(1,GAIN.holo[lvl(cur)]-hint-tries));return;}
+    const kind=guessKind(cur,g),box=document.getElementById('hgFinal');box.hidden=true;
+    const go=precise=>{const r=score('holo',cur,{precise,hints:hint,errors:tries});win(r.n,precise,r);};
+    if(kind==='precise'){go(true);return;}
+    if(kind==='general'){msgEl.textContent='';askFinal(box,cur,g,'holo',()=>go(false),()=>{inp.value='';inp.focus();msgEl.textContent=t('final_which');});return;}
     tries++;msgEl.textContent=guessWarm(cur,g)?t('warm'):t('nope').split('.')[0]+'.';
     if(!REDUCED){gsap.fromTo(inp,{x:-8},{x:0,duration:.5,ease:'elastic.out(1,.3)'});mats.forEach(m=>gsap.fromTo(m.uniforms.uAlpha,{value:.15},{value:1,duration:.5,ease:'steps(4)'}));}
   }
@@ -1575,11 +1618,24 @@ document.getElementById('prevE').onclick=()=>step(-1);
 document.getElementById('nextE').onclick=()=>step(1);
 document.getElementById('exPost').onclick=()=>exportCard('post');
 document.getElementById('exStory').onclick=()=>exportCard('story');
+
+/* demande de confirmation quand la réponse est générale */
+function askFinal(box,a,g,mode,onKeep,onRefine){
+  const b=GENERAL_COST;
+  box.querySelector('p').innerHTML=t('final_q').replace('{g}',`<b>${esc(g.trim())}</b>`)+`<small>${t('final_hint').replace('{n}',b)} ${esc(precisePattern(a))}</small>`;
+  const [rf,kp]=box.querySelectorAll('button');rf.textContent=t('final_refine');kp.textContent=t('final_keep');
+  rf.onclick=()=>{box.hidden=true;onRefine();};kp.onclick=()=>{box.hidden=true;onKeep();};
+  box.hidden=false;if(!REDUCED)gsap.fromTo(box,{opacity:0,y:6},{opacity:1,y:0,duration:.35});
+}
 document.getElementById('guessBar').addEventListener('submit',e=>{
   e.preventDefault();const a=mystery;if(!a)return;const g=gIn.value;
   if(clean(g).length<3){gMsg.textContent=t('short');return;}
-  if(guessOk(a,g)){const n=Math.max(1,GAIN.riddle[lvl(a)]-(hintLvl?1:0));Shards.add(n);setTimeout(()=>toast(t('win_toast').replace('{n}',n)),600);select(a,{reveal:true});return;}
-  gMsg.textContent=guessWarm(a,g)?t('warm'):t('nope');
+  const kind=guessKind(a,g), box=document.getElementById('gFinal');box.hidden=true;
+  const solve=precise=>{const r=score('riddle',a,{precise,hints:hintLvl,errors:riddleErr});Shards.add(r.n);
+    setTimeout(()=>toast(`${(r.perfect?t('win_perfect'):precise?t('win_precise'):t('win_general')).replace('{n}',r.n)}<br><small>${esc(scoreLine(r))}</small>`),600);select(a,{reveal:true});};
+  if(kind==='precise'){solve(true);return;}
+  if(kind==='general'){gMsg.textContent='';askFinal(box,a,g,'riddle',()=>solve(false),()=>{gIn.value='';gIn.focus();gMsg.textContent=t('final_which');});return;}
+  riddleErr++;gMsg.textContent=guessWarm(a,g)?t('warm'):t('nope');
   if(!REDUCED)gsap.fromTo(gIn,{x:-8},{x:0,duration:.5,ease:'elastic.out(1,.3)'});
 });
 document.getElementById('gHint').onclick=()=>{if(!mystery||hintLvl>=2)return;if(!Shards.spend(1,gMsg))return;hintLvl=Math.min(2,hintLvl+1);gMsg.textContent=t('hint1')+pattern(nm(mystery),hintLvl);};

@@ -25,5 +25,14 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Poisson-lune : « Sunfish / Poisson Lune » par Batton, CC BY 4.0
 - Thon rouge : « Tuna Fish » par GoldenZtuff, CC BY 4.0
 - Limule : « Limulus Polyphemus » par APEX UniLaSalle, CC BY-NC-SA 4.0 (usage non commercial uniquement, à retirer si le projet devient payant)
+- Orque : « Animals Of The Sea » (killer whale) par The WarVet, CC BY 4.0
+- Éléphant de savane d'Afrique et girafe : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0
+- Baudroie abyssale de Johnson : « Animals Of The Sea » (angler fish) par The WarVet, CC BY 4.0
+- Pieuvre flapjack : « Animals Of The Sea » (flapjack octopus) par The WarVet, CC BY 4.0
+- Orang-outan de Sumatra, loup d'Abyssinie, rhinocéros blanc : modèles de iRahulRajput, CC BY 4.0
+- Rhinocéros indien : « Indian Rhino (Smoothie 3D) » par Thomas Flynn, CC BY 4.0
+- Tigre, lion, autruche, raton laveur : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0
+- Ours brun : « Stylized Animals BIG PACK » par WildMesh 3D, CC BY 4.0
+- Baleine à bosse, grand dauphin, hippocampe, poisson-clown, pieuvre commune, squille, saumon atlantique, grand requin-marteau : « Animals Of The Sea » par The WarVet, CC BY 4.0
 Modèles allégés (textures retirées, géométrie simplifiée) pour l'affichage holographique.
 three.js : licence MIT (vendor/three/LICENSE).
