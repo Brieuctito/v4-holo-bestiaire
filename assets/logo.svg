@@ -1,0 +1,28 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Faune Facts Atlas">
+  <!-- anneau extérieur -->
+  <circle cx="50" cy="50" r="45.5" fill="none" stroke="#C8643C" stroke-width="1.5"/>
+  <!-- globe : sphère + méridiens + parallèles -->
+  <g fill="none" stroke="#234B36" stroke-width="1.5" stroke-linecap="round">
+    <circle cx="50" cy="50" r="31"/>
+    <line x1="50" y1="19" x2="50" y2="81"/>
+    <ellipse cx="50" cy="50" rx="11.5" ry="31"/>
+    <ellipse cx="50" cy="50" rx="23" ry="31"/>
+    <line x1="19" y1="50" x2="81" y2="50"/>
+    <path d="M25.5 33 Q50 41 74.5 33"/>
+    <path d="M25.5 67 Q50 59 74.5 67"/>
+  </g>
+  <!-- oiseau en vol (aile longue qui balaie le globe) -->
+  <path d="M24 54 C39 46 50 48 58 51 C64 53 69 50 75 47 C72 53 65 56 57 55 C48 59 36 60 24 54 Z"
+        fill="#C8643C"/>
+  <path d="M40 55 C45 58 52 58 57 55 L55 62 C50 63 46 62 43 60 Z" fill="#C8643C"/>
+  <!-- micro-faune sur l'hémisphère gauche (vert) -->
+  <g fill="#234B36">
+    <!-- petit quadrupède -->
+    <path d="M30 41.5 q2.2 -2 4.4 0 l-0.2 1.4 l1.1 1.1 l-1.4 0.2 q-1.9 1.3 -3.8 0 l-1.3 0.2 l1.1 -1.2 z"/>
+    <!-- coléoptère -->
+    <ellipse cx="40.5" cy="43" rx="1.7" ry="2.3"/>
+    <line x1="40.5" y1="40.4" x2="40.5" y2="38.8" stroke="#234B36" stroke-width="0.7" stroke-linecap="round"/>
+    <!-- poisson -->
+    <path d="M31 61 q3.2 -2.4 6.4 0 q-1.6 1.2 -3.2 1.2 q-1.6 0 -3.2 -1.2 z M37.4 61 l2 -1 v2 z"/>
+  </g>
+</svg>

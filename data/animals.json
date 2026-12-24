@@ -1,0 +1,589 @@
+{
+  "_meta": {
+    "description": "Couche éditoriale curée de Faune Facts Atlas (les « Animal Curiosa »). Posée par-dessus l'arbre GBIF. 'coord':[lat,lon] sert au placement sur la carte Natural Earth équirectangulaire. 'geographie[]' référence regions.json. Bilingue : champs _en (nom_commun_en, habitat_en, fun_fact_en) pour l'anglais ; fallback FR si absent.",
+    "champs": {
+      "coord": "[latitude, longitude] d'un point représentatif (décimal, WGS84).",
+      "verifie": "false = fun_fact / statut non encore fact-checkés. Passer à true après vérification.",
+      "statut_conservation": "Code UICN : LC, NT, VU, EN, CR, DD, NE.",
+      "photo_url": "URL libre de droits à remplir.",
+      "i18n": "nom_commun/nom_commun_en, habitat/habitat_en, fun_fact/fun_fact_en. L'app affiche la variante selon la langue active (fallback FR)."
+    },
+    "version": "2.1"
+  },
+  "especes": [
+    {
+      "id": "orcinus_orca",
+      "nom_commun": "Orque",
+      "nom_commun_en": "Killer whale (Orca)",
+      "nom_scientifique": "Orcinus orca",
+      "coord": [
+        60,
+        -150
+      ],
+      "geographie": [
+        "ocean_pacifique",
+        "ocean_atlantique",
+        "ocean_austral",
+        "ocean_arctique"
+      ],
+      "habitat": [
+        "océan ouvert",
+        "côtes",
+        "banquise"
+      ],
+      "habitat_en": [
+        "open ocean",
+        "coasts",
+        "sea ice"
+      ],
+      "statut_conservation": "DD",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Les orques se divisent en écotypes qui ne se croisent presque jamais et possèdent des dialectes vocaux propres à chaque clan, transmis culturellement. Les femelles ménopausées vivent des décennies après leur dernière reproduction et guident le clan vers la nourriture en période de disette.",
+      "fun_fact_en": "Killer whales split into ecotypes that almost never interbreed, each clan with its own vocal dialect passed down culturally. Post-menopausal females live for decades after their last calf and lead the pod to food in times of scarcity.",
+      "verifie": true,
+      "category": "marin",
+      "question": "Si chaque clan d'orques a son propre dialecte, peut-on parler de cultures animales ?",
+      "question_en": "If each orca clan has its own dialect, can we speak of animal cultures?",
+      "source": "https://en.wikipedia.org/wiki/Orca",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "monodon_monoceros",
+      "nom_commun": "Narval",
+      "nom_commun_en": "Narwhal",
+      "nom_scientifique": "Monodon monoceros",
+      "coord": [
+        78,
+        -70
+      ],
+      "geographie": [
+        "ocean_arctique",
+        "arctique"
+      ],
+      "habitat": [
+        "eaux arctiques",
+        "sous la banquise"
+      ],
+      "habitat_en": [
+        "Arctic waters",
+        "under the sea ice"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "La « corne » du narval est en réalité une canine gauche qui transperce sa lèvre supérieure, criblée de millions de terminaisons nerveuses : un organe sensoriel qui détecterait la salinité et la température de l'eau.",
+      "fun_fact_en": "The narwhal's \"tusk\" is actually a left canine tooth that pierces through its upper lip, riddled with millions of nerve endings: a sensory organ thought to detect water salinity and temperature.",
+      "verifie": true,
+      "category": "marin",
+      "question": "A quoi sert vraiment la defense du narval : arme, sens, ou signal social ?",
+      "question_en": "What is the narwhal's tusk really for: weapon, sense, or social signal?",
+      "source": "https://en.wikipedia.org/wiki/Narwhal",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "dugong_dugon",
+      "nom_commun": "Dugong",
+      "nom_commun_en": "Dugong",
+      "nom_scientifique": "Dugong dugon",
+      "coord": [
+        -18,
+        122
+      ],
+      "geographie": [
+        "ocean_indien",
+        "ocean_pacifique"
+      ],
+      "habitat": [
+        "herbiers marins",
+        "lagons côtiers"
+      ],
+      "habitat_en": [
+        "seagrass meadows",
+        "coastal lagoons"
+      ],
+      "statut_conservation": "VU",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Brouteur exclusif d'herbiers marins, le dugong laisse de longs sillons de broutage sur les fonds. Sa plus proche parente, la rhytine de Steller, fut exterminée en seulement 27 ans après sa découverte. On pense que les dugongs ont nourri le mythe des sirènes.",
+      "fun_fact_en": "An exclusive seagrass grazer, the dugong leaves long grazing furrows on the seabed. Its closest relative, Steller's sea cow, was wiped out just 27 years after its discovery. Dugongs are thought to have inspired the mermaid myth.",
+      "verifie": true,
+      "category": "marin",
+      "question": "Comment un animal aussi lent a-t-il pu inspirer le mythe des sirenes ?",
+      "question_en": "How could such a slow animal inspire the mermaid myth?",
+      "source": "https://en.wikipedia.org/wiki/Dugong",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "loxodonta_africana",
+      "nom_commun": "Éléphant de savane d'Afrique",
+      "nom_commun_en": "African savanna elephant",
+      "nom_scientifique": "Loxodonta africana",
+      "coord": [
+        -2,
+        35
+      ],
+      "geographie": [
+        "afrique"
+      ],
+      "habitat": [
+        "savane",
+        "forêt claire"
+      ],
+      "habitat_en": [
+        "savanna",
+        "open woodland"
+      ],
+      "statut_conservation": "EN",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Les éléphants communiquent par infrasons (sous 20 Hz) qui voyagent sur plusieurs kilomètres. Ils perçoivent ces vibrations sismiques par les coussinets de leurs pieds et peuvent ainsi « entendre » un troupeau lointain à travers le sol.",
+      "fun_fact_en": "Elephants communicate through infrasound (below 20 Hz) that travels several kilometres. They sense these seismic vibrations through the pads of their feet, effectively \"hearing\" a distant herd through the ground.",
+      "verifie": true,
+      "category": "mammifere",
+      "question": "Comment entendre avec ses pieds change-t-il la facon dont un elephant percoit le monde ?",
+      "question_en": "How does hearing through its feet change how an elephant perceives the world?",
+      "source": "https://en.wikipedia.org/wiki/African_bush_elephant",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "smutsia_temminckii",
+      "nom_commun": "Pangolin de Temminck",
+      "nom_commun_en": "Temminck's pangolin",
+      "nom_scientifique": "Smutsia temminckii",
+      "coord": [
+        -24,
+        28
+      ],
+      "geographie": [
+        "afrique"
+      ],
+      "habitat": [
+        "savane",
+        "broussailles"
+      ],
+      "habitat_en": [
+        "savanna",
+        "scrubland"
+      ],
+      "statut_conservation": "VU",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Seul mammifère entièrement couvert d'écailles de kératine, le pangolin n'a aucune dent : son estomac musculeux broie les fourmis avec du gravier avalé. Sa langue, très longue, prend racine près du bassin.",
+      "fun_fact_en": "The only mammal fully covered in keratin scales, the pangolin has no teeth: its muscular stomach grinds ants with swallowed grit. Its very long tongue is rooted near the pelvis.",
+      "verifie": true,
+      "category": "mammifere",
+      "question": "Pourquoi le pangolin, sans dents ni venin, est-il le mammifere le plus braconne au monde ?",
+      "question_en": "Why is the pangolin, with no teeth or venom, the most trafficked mammal on Earth?",
+      "source": "https://en.wikipedia.org/wiki/Ground_pangolin",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "okapia_johnstoni",
+      "nom_commun": "Okapi",
+      "nom_commun_en": "Okapi",
+      "nom_scientifique": "Okapia johnstoni",
+      "coord": [
+        1,
+        28
+      ],
+      "geographie": [
+        "afrique"
+      ],
+      "habitat": [
+        "forêt tropicale dense (Congo)"
+      ],
+      "habitat_en": [
+        "dense rainforest (Congo)"
+      ],
+      "statut_conservation": "EN",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Unique cousin vivant de la girafe, l'okapi possède une langue préhensile bleu-noir d'environ 30 cm, assez longue pour nettoyer ses propres yeux et oreilles. Il est resté inconnu de la science occidentale jusqu'en 1901.",
+      "fun_fact_en": "The giraffe's only living cousin, the okapi has a blue-black prehensile tongue about 30 cm long, long enough to clean its own eyes and ears. It remained unknown to Western science until 1901.",
+      "verifie": true,
+      "category": "mammifere",
+      "question": "Comment un animal aussi grand a-t-il pu rester inconnu de la science jusqu'en 1901 ?",
+      "question_en": "How could such a large animal stay unknown to science until 1901?",
+      "source": "https://en.wikipedia.org/wiki/Okapi",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "apteryx_australis",
+      "nom_commun": "Kiwi austral",
+      "nom_commun_en": "Southern brown kiwi",
+      "nom_scientifique": "Apteryx australis",
+      "coord": [
+        -43,
+        170
+      ],
+      "geographie": [
+        "oceanie"
+      ],
+      "habitat": [
+        "forêts tempérées de Nouvelle-Zélande"
+      ],
+      "habitat_en": [
+        "New Zealand temperate forests"
+      ],
+      "statut_conservation": "VU",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "La femelle kiwi pond un œuf représentant jusqu'à 20 % de sa masse corporelle. Seul oiseau dont les narines se trouvent au bout du bec, le kiwi chasse à l'odorat dans le sol et possède des os pleins plutôt que pneumatiques.",
+      "fun_fact_en": "The female kiwi lays an egg amounting to up to 20% of her body mass. The only bird with nostrils at the tip of its beak, the kiwi hunts by smell in the soil and has solid rather than air-filled bones.",
+      "verifie": true,
+      "category": "oiseau",
+      "question": "Que nous apprend le kiwi sur ce que signifie etre un oiseau ?",
+      "question_en": "What does the kiwi teach us about what it means to be a bird?",
+      "source": "https://en.wikipedia.org/wiki/Southern_brown_kiwi",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "fregata_magnificens",
+      "nom_commun": "Frégate superbe",
+      "nom_commun_en": "Magnificent frigatebird",
+      "nom_scientifique": "Fregata magnificens",
+      "coord": [
+        0,
+        -90
+      ],
+      "geographie": [
+        "ocean_atlantique",
+        "ocean_pacifique",
+        "amerique_sud"
+      ],
+      "habitat": [
+        "côtes tropicales",
+        "îles océaniques"
+      ],
+      "habitat_en": [
+        "tropical coasts",
+        "oceanic islands"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "La frégate peut dormir en plein vol grâce au sommeil unihémisphérique et rester des semaines en mer sans se poser. Paradoxe : malgré sa vie océanique, son plumage n'est pas imperméable, elle ne peut donc pas décoller de l'eau.",
+      "fun_fact_en": "The frigatebird can sleep in mid-flight thanks to unihemispheric sleep and stay weeks at sea without landing. Paradoxically, despite its oceanic life, its plumage isn't waterproof, so it can't take off from water.",
+      "verifie": true,
+      "category": "oiseau",
+      "question": "Comment dormir en plein vol est-il possible sans s'ecraser ?",
+      "question_en": "How is sleeping mid-flight possible without crashing?",
+      "source": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "harpia_harpyja",
+      "nom_commun": "Harpie féroce",
+      "nom_commun_en": "Harpy eagle",
+      "nom_scientifique": "Harpia harpyja",
+      "coord": [
+        -3,
+        -60
+      ],
+      "geographie": [
+        "amerique_sud"
+      ],
+      "habitat": [
+        "canopée de forêt tropicale"
+      ],
+      "habitat_en": [
+        "rainforest canopy"
+      ],
+      "statut_conservation": "VU",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Rapace le plus puissant du monde, la harpie a des serres aussi grandes que les griffes d'un grizzli (environ 13 cm). Elle arrache paresseux et singes de la canopée, soulevant des proies pesant presque son propre poids.",
+      "fun_fact_en": "The most powerful raptor in the world, the harpy eagle has talons as large as a grizzly's claws (about 13 cm). It plucks sloths and monkeys from the canopy, lifting prey weighing almost as much as itself.",
+      "verifie": true,
+      "category": "oiseau",
+      "question": "Que se passerait-il dans la foret si le plus grand rapace disparaissait ?",
+      "question_en": "What would happen in the forest if the largest raptor disappeared?",
+      "source": "https://en.wikipedia.org/wiki/Harpy_eagle",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "sphenodon_punctatus",
+      "nom_commun": "Tuatara",
+      "nom_commun_en": "Tuatara",
+      "nom_scientifique": "Sphenodon punctatus",
+      "coord": [
+        -41,
+        174
+      ],
+      "geographie": [
+        "oceanie"
+      ],
+      "habitat": [
+        "îlots de Nouvelle-Zélande"
+      ],
+      "habitat_en": [
+        "New Zealand islets"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Le tuatara est le dernier survivant des Rhynchocéphales, une lignée vieille de plus de 240 millions d'années. Il possède un troisième œil pariétal photosensible sur le sommet du crâne, vit plus de 100 ans et respire parfois une seule fois par heure au repos.",
+      "fun_fact_en": "The tuatara is the last survivor of the Rhynchocephalia, a lineage over 240 million years old. It has a light-sensitive third \"parietal\" eye on top of its skull, lives over 100 years, and at rest sometimes breathes just once an hour.",
+      "verifie": true,
+      "category": "reptile_amphibien",
+      "question": "Qu'est-ce qu'un fossile vivant peut reveler sur 240 millions d'annees d'evolution ?",
+      "question_en": "What can a living fossil reveal about 240 million years of evolution?",
+      "source": "https://en.wikipedia.org/wiki/Tuatara",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "gekko_gecko",
+      "nom_commun": "Gecko tokay",
+      "nom_commun_en": "Tokay gecko",
+      "nom_scientifique": "Gekko gecko",
+      "coord": [
+        13,
+        100
+      ],
+      "geographie": [
+        "asie"
+      ],
+      "habitat": [
+        "forêts tropicales",
+        "habitations humaines"
+      ],
+      "habitat_en": [
+        "tropical forests",
+        "human dwellings"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Le gecko tokay adhère aux surfaces lisses grâce à des millions de micro-poils (setae) qui exploitent les forces de van der Waals, pas une colle. Son cri sonore « to-kay » lui a donné son nom.",
+      "fun_fact_en": "The tokay gecko clings to smooth surfaces using millions of micro-hairs (setae) that exploit van der Waals forces, not glue. Its loud \"to-kay\" call gave it its name.",
+      "verifie": true,
+      "category": "reptile_amphibien",
+      "question": "Si le gecko colle sans glu, peut-on s'en inspirer pour inventer de nouveaux adhesifs ?",
+      "question_en": "If the gecko sticks without glue, could it inspire new adhesives?",
+      "source": "https://en.wikipedia.org/wiki/Tokay_gecko",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "crocodylus_porosus",
+      "nom_commun": "Crocodile marin",
+      "nom_commun_en": "Saltwater crocodile",
+      "nom_scientifique": "Crocodylus porosus",
+      "coord": [
+        -12,
+        131
+      ],
+      "geographie": [
+        "asie",
+        "oceanie",
+        "ocean_indien",
+        "ocean_pacifique"
+      ],
+      "habitat": [
+        "estuaires",
+        "mangroves"
+      ],
+      "habitat_en": [
+        "estuaries",
+        "mangroves"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Plus grand reptile vivant, le crocodile marin détient la force de morsure la plus élevée jamais mesurée chez un animal actuel. Il parcourt des centaines de kilomètres en mer en « surfant » les courants océaniques plutôt qu'en nageant.",
+      "fun_fact_en": "The largest living reptile, the saltwater crocodile has the highest bite force ever measured in a living animal. It travels hundreds of kilometres at sea by \"surfing\" ocean currents rather than swimming.",
+      "verifie": true,
+      "category": "reptile_amphibien",
+      "question": "Comment un reptile peut-il traverser des centaines de km en mer sans nager vraiment ?",
+      "question_en": "How can a reptile cross hundreds of km at sea without really swimming?",
+      "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "eciton_burchellii",
+      "nom_commun": "Fourmi légionnaire",
+      "nom_commun_en": "Army ant",
+      "nom_scientifique": "Eciton burchellii",
+      "coord": [
+        -4,
+        -63
+      ],
+      "geographie": [
+        "amerique_sud"
+      ],
+      "habitat": [
+        "sol forestier tropical"
+      ],
+      "habitat_en": [
+        "tropical forest floor"
+      ],
+      "statut_conservation": "NE",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Cette fourmi ne construit aucun nid fixe : la colonie forme un « bivouac » vivant fait de leurs propres corps accrochés ensemble. Leurs raids de chasse mobilisent des centaines de milliers d'ouvrières, et les soldats portent des mandibules en forme de faucille.",
+      "fun_fact_en": "This ant builds no fixed nest: the colony forms a living \"bivouac\" made of their own interlocked bodies. Their hunting raids mobilise hundreds of thousands of workers, and the soldiers bear sickle-shaped mandibles.",
+      "verifie": true,
+      "category": "insecte",
+      "question": "Une colonie qui se construit avec ses propres corps : peut-on appeler ca un seul super-organisme ?",
+      "question_en": "A colony built from its own bodies: can we call it a single superorganism?",
+      "source": "https://en.wikipedia.org/wiki/Eciton_burchellii",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "mantis_religiosa",
+      "nom_commun": "Mante religieuse",
+      "nom_commun_en": "European mantis",
+      "nom_scientifique": "Mantis religiosa",
+      "coord": [
+        45,
+        5
+      ],
+      "geographie": [
+        "europe",
+        "afrique",
+        "asie"
+      ],
+      "habitat": [
+        "prairies",
+        "friches"
+      ],
+      "habitat_en": [
+        "grasslands",
+        "wastelands"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "La mante est le seul insecte connu doté d'une vraie vision stéréoscopique en 3D, utilisée pour juger la distance de ses proies. Elle pivote la tête à près de 180° et, chez certaines, la femelle pratique le cannibalisme sexuel.",
+      "fun_fact_en": "The mantis is the only insect known to have true 3D stereoscopic vision, used to judge the distance of its prey. It rotates its head nearly 180°, and in some species the female practises sexual cannibalism.",
+      "verifie": true,
+      "category": "insecte",
+      "question": "Pourquoi une vision 3D est-elle si rare chez les insectes ?",
+      "question_en": "Why is 3D vision so rare among insects?",
+      "source": "https://en.wikipedia.org/wiki/European_mantis",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "ambystoma_mexicanum",
+      "nom_commun": "Axolotl",
+      "nom_commun_en": "Axolotl",
+      "nom_scientifique": "Ambystoma mexicanum",
+      "coord": [
+        19,
+        -99
+      ],
+      "geographie": [
+        "amerique_nord"
+      ],
+      "habitat": [
+        "canaux de Xochimilco (Mexico)"
+      ],
+      "habitat_en": [
+        "Xochimilco canals (Mexico City)"
+      ],
+      "statut_conservation": "CR",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Par néoténie, l'axolotl reste larvaire toute sa vie et conserve ses branchies externes. Il régénère membres, cœur et même des portions de cerveau sans cicatrice. Quasi éteint à l'état sauvage, il est pourtant l'un des amphibiens les plus répandus en laboratoire.",
+      "fun_fact_en": "Through neoteny, the axolotl stays larval its whole life and keeps its external gills. It regenerates limbs, heart and even parts of its brain without scarring. Nearly extinct in the wild, it is paradoxically one of the most widespread amphibians in laboratories.",
+      "verifie": true,
+      "category": "reptile_amphibien",
+      "question": "Que pourrait-on soigner chez l'humain si on percait le secret de la regeneration de l'axolotl ?",
+      "question_en": "What human conditions might we treat if we cracked the axolotl's regeneration?",
+      "source": "https://en.wikipedia.org/wiki/Axolotl",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "hyalinobatrachium_valerioi",
+      "nom_commun": "Grenouille de verre",
+      "nom_commun_en": "Glass frog",
+      "nom_scientifique": "Hyalinobatrachium valerioi",
+      "coord": [
+        9,
+        -83
+      ],
+      "geographie": [
+        "amerique_sud"
+      ],
+      "habitat": [
+        "végétation au-dessus des ruisseaux"
+      ],
+      "habitat_en": [
+        "vegetation above streams"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "La peau du ventre de la grenouille de verre est transparente : on y voit ses organes, même si chez cette espèce le cœur reste caché sous un tissu blanc. Chez les grenouilles de verre, une étude de 2022 a montré qu'en dormant, elles stockent presque tous leurs globules rouges dans le foie pour devenir presque invisibles.",
+      "fun_fact_en": "The glass frog's belly skin is transparent: you can see its organs, although in this species the heart stays hidden under white tissue. In glass frogs, a 2022 study showed that while asleep they store nearly all their red blood cells in the liver to become almost invisible.",
+      "verifie": true,
+      "category": "reptile_amphibien",
+      "question": "A quoi sert d'etre transparent quand on vit la nuit ?",
+      "question_en": "What's the point of being transparent when you live at night?",
+      "source": "https://en.wikipedia.org/wiki/Hyalinobatrachium_valerioi",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "chimaera_monstrosa",
+      "nom_commun": "Chimère commune",
+      "nom_commun_en": "Rabbit fish (chimaera)",
+      "nom_scientifique": "Chimaera monstrosa",
+      "coord": [
+        60,
+        -10
+      ],
+      "geographie": [
+        "ocean_atlantique"
+      ],
+      "habitat": [
+        "fonds vaseux profonds"
+      ],
+      "habitat_en": [
+        "deep muddy bottoms"
+      ],
+      "statut_conservation": "VU",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "Cousine cartilagineuse des requins, la chimère s'en est séparée il y a près de 400 millions d'années. Le mâle porte un appendice rétractable sur le front (le tenaculum) et l'animal repère ses proies enfouies grâce à l'électroréception.",
+      "fun_fact_en": "A cartilaginous cousin of sharks, the chimaera split from them nearly 400 million years ago. The male carries a retractable appendage on its forehead (the tenaculum), and the animal locates buried prey through electroreception.",
+      "verifie": true,
+      "category": "marin",
+      "question": "Que nous dit une lignee vieille de 400 millions d'annees sur les ancetres des requins ?",
+      "question_en": "What does a 400-million-year-old lineage tell us about sharks' ancestors?",
+      "source": "https://en.wikipedia.org/wiki/Rabbit_fish",
+      "verifie_le": "2026-12"
+    },
+    {
+      "id": "melanocetus_johnsonii",
+      "nom_commun": "Baudroie abyssale de Johnson",
+      "nom_commun_en": "Humpback anglerfish",
+      "nom_scientifique": "Melanocetus johnsonii",
+      "coord": [
+        10,
+        -40
+      ],
+      "geographie": [
+        "ocean_atlantique",
+        "ocean_pacifique",
+        "ocean_indien"
+      ],
+      "habitat": [
+        "grands fonds, obscurité totale"
+      ],
+      "habitat_en": [
+        "deep sea, total darkness"
+      ],
+      "statut_conservation": "LC",
+      "photo_url": "",
+      "photo_credit": "",
+      "fun_fact": "La femelle porte un leurre lumineux (esca) peuplé de bactéries bioluminescentes symbiotiques. Chez cette espèce, le mâle nain s'accroche à la femelle le temps de la reproduction. Chez d'autres baudroies abyssales, il va jusqu'à fusionner avec elle et partager sa circulation sanguine.",
+      "fun_fact_en": "The female carries a glowing lure (esca) populated by symbiotic bioluminescent bacteria. In this species the dwarf male clings to the female only to mate. In other deep-sea anglerfish he goes further, fusing with her until they share a blood supply.",
+      "verifie": true,
+      "category": "marin",
+      "question": "Pourquoi vivre dans le noir total pousse-t-il a fabriquer sa propre lumiere ?",
+      "question_en": "Why does living in total darkness push animals to make their own light?",
+      "source": "https://en.wikipedia.org/wiki/Humpback_anglerfish",
+      "verifie_le": "2026-12"
+    }
+  ]
+}
