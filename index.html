@@ -594,6 +594,9 @@ body.hg #entry{visibility:hidden!important}
 /* ===== légende : panneau holographique à gauche (bureau) ===== */
 #legend .lg-h,#legend .seaChip{display:none}
 #legend:not(.on){visibility:hidden!important}
+/* l'index des filtres ne sert qu'au globe : il s'efface dès qu'un autre mode ou panneau prend la main */
+#legend.on{transition:opacity .35s,visibility 0s}
+body.hg #legend,body.entryOn #legend,body.hcOpen #legend,body.seaOpen #legend,body.codexDrawer #legend,body.codexOpen #legend{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transition:opacity .35s,visibility 0s .35s}
 @media (min-width:861px){
   #legend{left:max(22px,calc(50vw - 676px));right:auto;top:50%;bottom:auto;margin:-150px 0 0;width:272px;max-width:none;flex-direction:column;flex-wrap:nowrap;gap:3px;
     padding:16px 14px 14px;color:#c6f5ff;border:1px solid rgba(127,233,255,.3);border-radius:4px;mix-blend-mode:screen;
@@ -619,7 +622,6 @@ body.hg #entry{visibility:hidden!important}
   #legend .chip i{width:8px;height:8px;transform:rotate(45deg);border-radius:1px}
   #legend .chip.off{opacity:.34;background:none}
   #legend .chip.off i{background:none;border:1px solid var(--c)}
-  body.seaOpen #legend{opacity:.3!important;pointer-events:none!important;transition:opacity .4s}
 }
 @keyframes lgFlick{0%,100%{filter:none}43%{filter:brightness(.8)}44%{filter:none}71%{filter:brightness(.9)}72%{filter:none}}
 @keyframes lgScan{0%{transform:translateY(-40px)}100%{transform:translateY(320px)}}
@@ -1008,6 +1010,8 @@ function layout(){
   // mode fiche : l'hologramme quitte le pupitre et se place à droite de la fiche
   const focus=entryShown&&!entryCompact&&!mobile&&!document.body.classList.contains('hg');
   document.body.classList.toggle('focus',focus);
+  document.body.classList.toggle('entryOn',!!(entryShown&&selected));
+  if(lgHover&&/\b(hg|entryOn|hcOpen|seaOpen|codexDrawer|codexOpen)\b/.test(document.body.className))lgHover=null;
   focusT+=((focus?1:0)-focusT)*.09;
   const ex=Math.max(24,0)+Math.min(900,W*.6-24), free=W-ex;
   const fR=Math.max(90,Math.min(free/2-40,(H-170)/2,330));
