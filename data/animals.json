@@ -54,7 +54,9 @@
     "orca",
     "orque"
    ],
-   "famille": "Delphinidae"
+   "famille": "Delphinidae",
+   "corps": "Dos noir, ventre blanc, ovale blanc derrière l'œil. Chez le mâle, la nageoire dorsale peut atteindre la hauteur d'un homme.",
+   "corps_en": "Black back, white belly, white oval behind the eye. The male's dorsal fin can stand as tall as a man."
   },
   {
    "id": "monodon_monoceros",
@@ -80,11 +82,11 @@
    "statut_conservation": "LC",
    "photo_url": "",
    "photo_credit": "",
-   "fun_fact": "La « corne » du narval est en réalité une canine gauche qui transperce sa lèvre supérieure, criblée de millions de terminaisons nerveuses : un organe sensoriel qui détecterait la salinité et la température de l'eau.",
-   "fun_fact_en": "The narwhal's \"tusk\" is actually a left canine tooth that pierces through its upper lip, riddled with millions of nerve endings: a sensory organ thought to detect water salinity and temperature.",
+   "fun_fact": "La « corne » du narval est en réalité une canine gauche qui transperce sa lèvre supérieure, criblée de millions de terminaisons nerveuses : un organe sensible, qui réagit au sel de l'eau.",
+   "fun_fact_en": "The narwhal's \"tusk\" is actually a left canine tooth that pierces through its upper lip, riddled with millions of nerve endings: a sensitive organ that reacts to salt in the water.",
    "verifie": true,
    "category": "marin",
-   "question": "A quoi sert vraiment la defense du narval : arme, sens, ou signal social ?",
+   "question": "À quoi sert vraiment la défense du narval : arme, sens, ou signal social ?",
    "question_en": "What is the narwhal's tusk really for: weapon, sense, or social signal?",
    "source": "https://en.wikipedia.org/wiki/Narwhal",
    "verifie_le": "2026-12",
@@ -93,7 +95,9 @@
     "narwhal"
    ],
    "niveau": 2,
-   "famille": "Monodontidae"
+   "famille": "Monodontidae",
+   "corps": "Corps gris moucheté, pas de nageoire dorsale. Chez le mâle, une dent gauche perce la lèvre et s'allonge en spirale, parfois au-delà de deux mètres.",
+   "corps_en": "Mottled grey body, no dorsal fin. In males a left tooth pierces the lip and grows in a spiral, sometimes beyond two metres."
   },
   {
    "id": "dugong_dugon",
@@ -119,16 +123,18 @@
    "statut_conservation": "VU",
    "photo_url": "",
    "photo_credit": "",
-   "fun_fact": "Brouteur exclusif d'herbiers marins, le dugong laisse de longs sillons de broutage sur les fonds. Sa plus proche parente, la rhytine de Steller, fut exterminée en seulement 27 ans après sa découverte. On pense que les dugongs ont nourri le mythe des sirènes.",
-   "fun_fact_en": "An exclusive seagrass grazer, the dugong leaves long grazing furrows on the seabed. Its closest relative, Steller's sea cow, was wiped out just 27 years after its discovery. Dugongs are thought to have inspired the mermaid myth.",
+   "fun_fact": "Brouteur exclusif d'herbiers marins, le dugong laisse de longs sillons de broutage sur les fonds. Sa plus proche parente, la rhytine de Steller, fut exterminée en seulement 27 ans après sa découverte. Avec les lamantins, il forme l'ordre des siréniens, nommé d'après les sirènes.",
+   "fun_fact_en": "An exclusive seagrass grazer, the dugong leaves long grazing furrows on the seabed. Its closest relative, Steller's sea cow, was wiped out just 27 years after its discovery. With manatees, it belongs to the order Sirenia, named after the sirens.",
    "verifie": true,
    "category": "marin",
-   "question": "Comment un animal aussi lent a-t-il pu inspirer le mythe des sirenes ?",
+   "question": "Comment un animal aussi lent a-t-il pu inspirer le mythe des sirènes ?",
    "question_en": "How could such a slow animal inspire the mermaid myth?",
    "source": "https://en.wikipedia.org/wiki/Dugong",
    "verifie_le": "2026-12",
    "niveau": 2,
-   "famille": "Dugongidae"
+   "famille": "Dugongidae",
+   "corps": "Gros corps gris en fuseau, queue fourchue comme celle d'un dauphin, et un mufle orienté vers le bas pour brouter le fond.",
+   "corps_en": "A bulky grey spindle, a forked tail like a dolphin's, and a muzzle turned down to graze the seabed."
   },
   {
    "id": "loxodonta_africana",
@@ -157,7 +163,7 @@
    "fun_fact_en": "Elephants communicate through infrasound (below 20 Hz) that travels several kilometres. They sense these seismic vibrations through the pads of their feet, effectively \"hearing\" a distant herd through the ground.",
    "verifie": true,
    "category": "mammifere",
-   "question": "Comment entendre avec ses pieds change-t-il la facon dont un elephant percoit le monde ?",
+   "question": "Comment entendre avec ses pieds change-t-il la façon dont un éléphant perçoit le monde ?",
    "question_en": "How does hearing through its feet change how an elephant perceives the world?",
    "source": "https://en.wikipedia.org/wiki/African_bush_elephant",
    "verifie_le": "2026-12",
@@ -167,7 +173,9 @@
     "african bush elephant",
     "elephant de savane"
    ],
-   "famille": "Elephantidae"
+   "famille": "Elephantidae",
+   "corps": "Plusieurs tonnes, de très grandes oreilles qui évacuent la chaleur, et un nez musclé terminé par deux « doigts ».",
+   "corps_en": "Several tonnes, very large ears that shed heat, and a muscular nose ending in two \"fingers\"."
   },
   {
    "id": "smutsia_temminckii",
@@ -196,7 +204,7 @@
    "fun_fact_en": "The only mammal fully covered in keratin scales, the pangolin has no teeth: its muscular stomach grinds ants with swallowed grit. Its very long tongue is rooted near the pelvis.",
    "verifie": true,
    "category": "mammifere",
-   "question": "Pourquoi le pangolin, sans dents ni venin, est-il le mammifere le plus braconne au monde ?",
+   "question": "Pourquoi le pangolin, sans dents ni venin, est-il le mammifère le plus braconné au monde ?",
    "question_en": "Why is the pangolin, with no teeth or venom, the most trafficked mammal on Earth?",
    "source": "https://en.wikipedia.org/wiki/Ground_pangolin",
    "verifie_le": "2026-12",
@@ -204,7 +212,9 @@
     "pangolin"
    ],
    "niveau": 2,
-   "famille": "Manidae"
+   "famille": "Manidae",
+   "corps": "Corps couvert d'écailles dures en kératine, comme nos ongles. Aucune dent, et une langue très longue. Il marche sur ses pattes arrière.",
+   "corps_en": "Body covered in hard keratin scales, like our nails. No teeth, and a very long tongue. It walks on its hind legs."
   },
   {
    "id": "okapia_johnstoni",
@@ -236,7 +246,9 @@
    "source": "https://en.wikipedia.org/wiki/Okapi",
    "verifie_le": "2026-12",
    "niveau": 2,
-   "famille": "Giraffidae"
+   "famille": "Giraffidae",
+   "corps": "Taille d'un cheval, robe chocolat, croupe et pattes rayées de blanc, et une langue bleutée assez longue pour se nettoyer les oreilles.",
+   "corps_en": "Horse-sized, chocolate coat, white-striped rump and legs, and a bluish tongue long enough to clean its own ears."
   },
   {
    "id": "apteryx_australis",
@@ -263,12 +275,14 @@
    "fun_fact_en": "The female kiwi lays an egg amounting to up to 20% of her body mass. The only bird with nostrils at the tip of its beak, the kiwi hunts by smell in the soil and has solid rather than air-filled bones.",
    "verifie": true,
    "category": "oiseau",
-   "question": "Que nous apprend le kiwi sur ce que signifie etre un oiseau ?",
+   "question": "Que nous apprend le kiwi sur ce que signifie être un oiseau ?",
    "question_en": "What does the kiwi teach us about what it means to be a bird?",
    "source": "https://en.wikipedia.org/wiki/Southern_brown_kiwi",
    "verifie_le": "2026-12",
    "niveau": 2,
-   "famille": "Apterygidae"
+   "famille": "Apterygidae",
+   "corps": "Taille d'une poule, plumes semblables à des poils, ailes invisibles, et des narines tout au bout du bec.",
+   "corps_en": "Hen-sized, feathers like hair, invisible wings, and nostrils at the very tip of the bill."
   },
   {
    "id": "fregata_magnificens",
@@ -295,16 +309,18 @@
    "statut_conservation": "LC",
    "photo_url": "",
    "photo_credit": "",
-   "fun_fact": "La frégate peut dormir en plein vol grâce au sommeil unihémisphérique et rester des semaines en mer sans se poser. Paradoxe : malgré sa vie océanique, son plumage n'est pas imperméable, elle ne peut donc pas décoller de l'eau.",
-   "fun_fact_en": "The frigatebird can sleep in mid-flight thanks to unihemispheric sleep and stay weeks at sea without landing. Paradoxically, despite its oceanic life, its plumage isn't waterproof, so it can't take off from water.",
+   "fun_fact": "Les frégates dorment en vol. En 2016, des capteurs l'ont prouvé chez une cousine, la frégate du Pacifique : souvent, une moitié du cerveau dort pendant que l'autre surveille la route. Et il vaut mieux ne pas tomber : leur plumage n'est pas imperméable, elles ne peuvent pas se reposer sur l'eau.",
+   "fun_fact_en": "Frigatebirds sleep in flight. In 2016, sensors proved it in a cousin, the great frigatebird: often, half of the brain sleeps while the other half watches the way. And falling is not an option: their plumage isn't waterproof, so they can't rest on the water.",
    "verifie": true,
    "category": "oiseau",
-   "question": "Comment dormir en plein vol est-il possible sans s'ecraser ?",
+   "question": "Comment dormir en plein vol est-il possible sans s'écraser ?",
    "question_en": "How is sleeping mid-flight possible without crashing?",
    "source": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
    "verifie_le": "2026-12",
    "niveau": 3,
-   "famille": "Fregatidae"
+   "famille": "Fregatidae",
+   "corps": "Ailes immenses pour un corps très léger, queue fourchue. Le mâle gonfle sous la gorge un sac rouge gros comme un ballon.",
+   "corps_en": "Huge wings on a very light body, forked tail. The male inflates a red throat pouch the size of a balloon."
   },
   {
    "id": "harpia_harpyja",
@@ -327,16 +343,18 @@
    "statut_conservation": "VU",
    "photo_url": "",
    "photo_credit": "",
-   "fun_fact": "Rapace le plus puissant du monde, la harpie a des serres aussi grandes que les griffes d'un grizzli (environ 13 cm). Elle arrache paresseux et singes de la canopée, soulevant des proies pesant presque son propre poids.",
-   "fun_fact_en": "The most powerful raptor in the world, the harpy eagle has talons as large as a grizzly's claws (about 13 cm). It plucks sloths and monkeys from the canopy, lifting prey weighing almost as much as itself.",
+   "fun_fact": "La harpie a les plus grandes serres de tous les aigles vivants : environ 12 cm chez la femelle. Elle arrache des paresseux et des singes aux branches, et peut emporter une proie qui pèse la moitié de son poids.",
+   "fun_fact_en": "The harpy eagle has the largest talons of any living eagle: about 12 cm in females. It snatches sloths and monkeys from the branches, and can carry prey weighing half as much as itself.",
    "verifie": true,
    "category": "oiseau",
-   "question": "Que se passerait-il dans la foret si le plus grand rapace disparaissait ?",
+   "question": "Que se passerait-il dans la forêt si le plus grand rapace disparaissait ?",
    "question_en": "What would happen in the forest if the largest raptor disappeared?",
    "source": "https://en.wikipedia.org/wiki/Harpy_eagle",
    "verifie_le": "2026-12",
    "niveau": 3,
-   "famille": "Accipitridae"
+   "famille": "Accipitridae",
+   "corps": "Double huppe grise, disque de plumes autour de la face, et des serres aussi longues que les griffes d'un ours.",
+   "corps_en": "Double grey crest, a disc of feathers around the face, and talons as long as a bear's claws."
   },
   {
    "id": "sphenodon_punctatus",
@@ -363,12 +381,14 @@
    "fun_fact_en": "The tuatara is the last survivor of the Rhynchocephalia, a lineage over 240 million years old. It has a light-sensitive third \"parietal\" eye on top of its skull, lives over 100 years, and at rest sometimes breathes just once an hour.",
    "verifie": true,
    "category": "reptile_amphibien",
-   "question": "Qu'est-ce qu'un fossile vivant peut reveler sur 240 millions d'annees d'evolution ?",
+   "question": "Qu'est-ce qu'un fossile vivant peut révéler sur 240 millions d'années d'évolution ?",
    "question_en": "What can a living fossil reveal about 240 million years of evolution?",
    "source": "https://en.wikipedia.org/wiki/Tuatara",
    "verifie_le": "2026-12",
    "niveau": 3,
-   "famille": "Sphenodontidae"
+   "famille": "Sphenodontidae",
+   "corps": "Allure de lézard avec une crête d'épines molles. Il porte sur le crâne un troisième œil, visible chez les jeunes, et ses dents sont soudées à la mâchoire.",
+   "corps_en": "Looks like a lizard with a crest of soft spines. It has a third eye on top of its skull, visible in the young, and teeth fused to the jaw."
   },
   {
    "id": "gekko_gecko",
@@ -397,12 +417,14 @@
    "fun_fact_en": "The tokay gecko clings to smooth surfaces using millions of micro-hairs (setae) that exploit van der Waals forces, not glue. Its loud \"to-kay\" call gave it its name.",
    "verifie": true,
    "category": "reptile_amphibien",
-   "question": "Si le gecko colle sans glu, peut-on s'en inspirer pour inventer de nouveaux adhesifs ?",
+   "question": "Si le gecko colle sans glu, peut-on s'en inspirer pour inventer de nouveaux adhésifs ?",
    "question_en": "If the gecko sticks without glue, could it inspire new adhesives?",
    "source": "https://en.wikipedia.org/wiki/Tokay_gecko",
    "verifie_le": "2026-12",
    "niveau": 3,
-   "famille": "Gekkonidae"
+   "famille": "Gekkonidae",
+   "corps": "Long comme un avant-bras, bleu-gris à points orange. Pas de paupières : il lèche ses yeux. Des lamelles sous les doigts le tiennent au plafond.",
+   "corps_en": "As long as a forearm, blue-grey with orange dots. No eyelids: it licks its eyes. Pads under its toes hold it to the ceiling."
   },
   {
    "id": "crocodylus_porosus",
@@ -439,7 +461,9 @@
    "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
    "verifie_le": "2026-12",
    "niveau": 2,
-   "famille": "Crocodylidae"
+   "famille": "Crocodylidae",
+   "corps": "Le plus lourd des reptiles vivants. Un cœur à quatre cavités, des yeux et des narines au ras de l'eau, et des dents remplacées toute la vie.",
+   "corps_en": "The heaviest living reptile. A four-chambered heart, eyes and nostrils at water level, and teeth replaced throughout life."
   },
   {
    "id": "eciton_burchellii",
@@ -466,12 +490,14 @@
    "fun_fact_en": "This ant builds no fixed nest: the colony forms a living \"bivouac\" made of their own interlocked bodies. Their hunting raids mobilise hundreds of thousands of workers, and the soldiers bear sickle-shaped mandibles.",
    "verifie": true,
    "category": "insecte",
-   "question": "Une colonie qui se construit avec ses propres corps : peut-on appeler ca un seul super-organisme ?",
+   "question": "Une colonie qui se construit avec ses propres corps : peut-on appeler ça un seul super-organisme ?",
    "question_en": "A colony built from its own bodies: can we call it a single superorganism?",
    "source": "https://en.wikipedia.org/wiki/Eciton_burchellii",
    "verifie_le": "2026-12",
    "niveau": 2,
-   "famille": "Formicidae"
+   "famille": "Formicidae",
+   "corps": "Quelques millimètres pour les plus petites. Les soldats portent des mandibules en crochets si longues qu'ils ne peuvent pas se nourrir seuls.",
+   "corps_en": "A few millimetres for the smallest. Soldiers carry hooked mandibles so long that they cannot feed themselves."
   },
   {
    "id": "mantis_religiosa",
@@ -507,7 +533,9 @@
    "source": "https://en.wikipedia.org/wiki/European_mantis",
    "verifie_le": "2026-12",
    "niveau": 2,
-   "famille": "Mantidae"
+   "famille": "Mantidae",
+   "corps": "Longue comme un doigt, verte ou brune. Tête triangulaire qui pivote, pattes avant repliées et épineuses, et une seule oreille, sous le thorax.",
+   "corps_en": "Finger-long, green or brown. A triangular head that swivels, folded spiny forelegs, and a single ear under the thorax."
   },
   {
    "id": "ambystoma_mexicanum",
@@ -534,7 +562,7 @@
    "fun_fact_en": "Through neoteny, the axolotl stays larval its whole life and keeps its external gills. It regenerates limbs, heart and even parts of its brain without scarring. Nearly extinct in the wild, it is paradoxically one of the most widespread amphibians in laboratories.",
    "verifie": true,
    "category": "reptile_amphibien",
-   "question": "Que pourrait-on soigner chez l'humain si on percait le secret de la regeneration de l'axolotl ?",
+   "question": "Que pourrait-on soigner chez l'humain si on perçait le secret de la régénération de l'axolotl ?",
    "question_en": "What human conditions might we treat if we cracked the axolotl's regeneration?",
    "source": "https://en.wikipedia.org/wiki/Axolotl",
    "verifie_le": "2026-12",
@@ -542,7 +570,9 @@
     "axolotl"
    ],
    "niveau": 2,
-   "famille": "Ambystomatidae"
+   "famille": "Ambystomatidae",
+   "corps": "Long comme une main, il garde toute sa vie son corps de larve : trois branchies en plumeau de chaque côté de la tête et une nageoire sur le dos.",
+   "corps_en": "As long as a hand, it keeps its larval body for life: three feathery gills on each side of the head and a fin along the back."
   },
   {
    "id": "hyalinobatrachium_valerioi",
@@ -569,12 +599,14 @@
    "fun_fact_en": "The glass frog's belly skin is transparent: you can see its organs, although in this species the heart stays hidden under white tissue. In glass frogs, a 2022 study showed that while asleep they store nearly all their red blood cells in the liver to become almost invisible.",
    "verifie": true,
    "category": "reptile_amphibien",
-   "question": "A quoi sert d'etre transparent quand on vit la nuit ?",
+   "question": "À quoi sert d'être transparent quand on vit la nuit ?",
    "question_en": "What's the point of being transparent when you live at night?",
    "source": "https://en.wikipedia.org/wiki/Hyalinobatrachium_valerioi",
    "verifie_le": "2026-12",
    "niveau": 3,
-   "famille": "Centrolenidae"
+   "famille": "Centrolenidae",
+   "corps": "Pas plus grande qu'un pouce, vert clair à taches jaunes. La peau de son ventre est transparente : on voit ses organes.",
+   "corps_en": "No bigger than a thumb, pale green with yellow spots. The skin of its belly is transparent: you can see its organs."
   },
   {
    "id": "chimaera_monstrosa",
@@ -601,12 +633,14 @@
    "fun_fact_en": "A cartilaginous cousin of sharks, the chimaera split from them nearly 400 million years ago. The male carries a retractable appendage on its forehead (the tenaculum), and the animal locates buried prey through electroreception.",
    "verifie": true,
    "category": "marin",
-   "question": "Que nous dit une lignee vieille de 400 millions d'annees sur les ancetres des requins ?",
+   "question": "Que nous dit une lignée vieille de 400 millions d'années sur les ancêtres des requins ?",
    "question_en": "What does a 400-million-year-old lineage tell us about sharks' ancestors?",
    "source": "https://en.wikipedia.org/wiki/Rabbit_fish",
    "verifie_le": "2026-12",
    "niveau": 3,
-   "famille": "Chimaeridae"
+   "famille": "Chimaeridae",
+   "corps": "Squelette en cartilage, grands yeux verts, queue en fouet, et une épine venimeuse devant la nageoire dorsale.",
+   "corps_en": "Cartilage skeleton, large green eyes, a whip-like tail, and a venomous spine in front of the dorsal fin."
   },
   {
    "id": "melanocetus_johnsonii",
@@ -635,7 +669,7 @@
    "fun_fact_en": "The female carries a glowing lure (esca) populated by symbiotic bioluminescent bacteria. In this species the dwarf male clings to the female only to mate. In other deep-sea anglerfish he goes further, fusing with her until they share a blood supply.",
    "verifie": true,
    "category": "marin",
-   "question": "Pourquoi vivre dans le noir total pousse-t-il a fabriquer sa propre lumiere ?",
+   "question": "Pourquoi vivre dans le noir total pousse-t-il à fabriquer sa propre lumière ?",
    "question_en": "Why does living in total darkness push animals to make their own light?",
    "source": "https://en.wikipedia.org/wiki/Humpback_anglerfish",
    "verifie_le": "2026-12",
@@ -649,7 +683,9 @@
    "exact": [
     "melanocetus"
    ],
-   "famille": "Melanocetidae"
+   "famille": "Melanocetidae",
+   "corps": "La femelle est grosse comme un pamplemousse, noire, avec une bouche énorme et une lampe au bout d'une tige. Le mâle mesure à peine trois centimètres.",
+   "corps_en": "The female is grapefruit-sized and black, with a huge mouth and a lamp on a stalk. The male is barely three centimetres long."
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Photos du bestiaire : sources et licences
 
-Les 144 photos du dossier `photos/` viennent de Wikimedia Commons, choisies comme image principale de l'article Wikipédia de chaque espèce.
+Les 206 photos du dossier `photos/` viennent de Wikimedia Commons, choisies comme image principale de l'article Wikipédia de chaque espèce.
 Toutes sont sous licence libre : Creative Commons (BY, BY-SA), CC0, domaine public ou GFDL. Aucune n'interdit l'usage commercial.
 
 Ce que ça implique pour un usage Instagram / TikTok :

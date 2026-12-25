@@ -143,10 +143,10 @@
     "o": [
      "15",
      "50",
-     "150",
+     "160",
      "500"
     ],
-    "w": "Jusqu'à 150 fois par minute, avec une langue collante de 60 cm."
+    "w": "Environ 160 fois par minute, et sa langue sort de 45 cm."
    },
    "en": {
     "t": "Final question",
@@ -154,10 +154,10 @@
     "o": [
      "15",
      "50",
-     "150",
+     "160",
      "500"
     ],
-    "w": "Up to 150 times a minute, with a sticky 60 cm tongue."
+    "w": "About 160 times a minute, and its tongue reaches out 45 cm."
    }
   }
  },
@@ -1077,6 +1077,816 @@
      "It only eats once a week"
     ],
     "w": "With no true stomach, food passes through its gut very fast: it sucks up tiny crustaceans all day."
+   }
+  }
+ },
+ "struthio_camelus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays, très loin de l'Afrique, des autruches échappées d'élevages vivent-elles en liberté ?",
+    "o": [
+     "Australie",
+     "Brésil",
+     "Inde",
+     "Espagne"
+    ],
+    "w": "On y a élevé des autruches pour leurs plumes dès la fin du XIXe siècle. Des échappées se sont installées dans l'arrière-pays."
+   },
+   "en": {
+    "t": "Country",
+    "q": "In which country, far from Africa, do ostriches escaped from farms live in the wild?",
+    "o": [
+     "Australia",
+     "Brazil",
+     "India",
+     "Spain"
+    ],
+    "w": "Ostriches were farmed there for their feathers from the late 19th century. Escaped birds settled in the outback."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quand elle se sent menacée et ne s'enfuit pas, que fait vraiment l'autruche ?",
+    "o": [
+     "Elle s'aplatit au sol",
+     "Elle enfouit sa tête dans le sable",
+     "Elle grimpe sur une termitière",
+     "Elle se roule en boule"
+    ],
+    "w": "Couchée, le cou allongé contre la terre, elle ressemble de loin à un monticule. C'est peut-être une autre origine du mythe de la tête dans le sable."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "When it feels threatened and does not run, what does an ostrich really do?",
+    "o": [
+     "It lies flat on the ground",
+     "It buries its head in the sand",
+     "It climbs a termite mound",
+     "It rolls into a ball"
+    ],
+    "w": "Lying down with its neck stretched along the ground, it looks like a mound from afar. That may be another origin of the head-in-the-sand myth."
+   }
+  }
+ },
+ "mola_mola": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Corps",
+    "q": "Que lui manque-t-il, contrairement à presque tous les poissons ?",
+    "o": [
+     "Une vraie queue",
+     "Des yeux",
+     "Une bouche",
+     "Des nageoires"
+    ],
+    "w": "Sa queue a disparu au cours de l'évolution. Un bord bosselé, le clavus, la remplace."
+   },
+   "en": {
+    "t": "Body",
+    "q": "What does it lack, unlike almost every other fish?",
+    "o": [
+     "A true tail",
+     "Eyes",
+     "A mouth",
+     "Fins"
+    ],
+    "w": "Its tail disappeared over the course of evolution. A lumpy rim, the clavus, replaces it."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quel record lui a-t-on longtemps attribué par erreur ?",
+    "o": [
+     "Poisson osseux le plus lourd",
+     "Poisson le plus rapide",
+     "Poisson le plus profond",
+     "Poisson le plus vieux"
+    ],
+    "w": "Le record appartient à une espèce cousine, Mola alexandrini : un individu trouvé aux Açores en 2021 pesait plus de 2,7 tonnes."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which record was wrongly credited to it for a long time?",
+    "o": [
+     "Heaviest bony fish",
+     "Fastest fish",
+     "Deepest fish",
+     "Oldest fish"
+    ],
+    "w": "The record belongs to a cousin, Mola alexandrini: one found in the Azores in 2021 weighed more than 2.7 tonnes."
+   }
+  }
+ },
+ "limulus_polyphemus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Où vit une population de limules isolée de celles des États-Unis ?",
+    "o": [
+     "Dans la péninsule du Yucatán, au Mexique",
+     "En Méditerranée",
+     "Autour de l'Islande",
+     "Au large du Brésil"
+    ],
+    "w": "Les échanges entre les deux populations sont rares ou nuls, au point que certains chercheurs demandent une révision de l'espèce."
+   },
+   "en": {
+    "t": "Region",
+    "q": "Where does a population live cut off from those of the United States?",
+    "o": [
+     "The Yucatán Peninsula, Mexico",
+     "The Mediterranean",
+     "Around Iceland",
+     "Off Brazil"
+    ],
+    "w": "There is little or no mixing between the two populations, so much so that some researchers call for the species to be reviewed."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Malgré sa carapace, de qui la limule est-elle la plus proche parente ?",
+    "o": [
+     "Des araignées et des scorpions",
+     "Des crabes",
+     "Des tortues",
+     "Des coquillages"
+    ],
+    "w": "Ce n'est pas un crustacé. Son nom anglais, « crabe fer à cheval », est donc trompeur."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Despite its shell, what is the horseshoe crab most closely related to?",
+    "o": [
+     "Spiders and scorpions",
+     "Crabs",
+     "Turtles",
+     "Shellfish"
+    ],
+    "w": "It is not a crustacean, so its name is misleading."
+   }
+  }
+ },
+ "melanocetus_johnsonii": {
+  "q1": {
+   "a": 1,
+   "fixed": true,
+   "fr": {
+    "t": "Profondeur",
+    "q": "À quelle profondeur la rencontre-t-on le plus souvent ?",
+    "o": [
+     "Moins de 50 m",
+     "Entre 200 et 1 500 m",
+     "Entre 4 000 et 6 000 m",
+     "Au-delà de 8 000 m"
+    ],
+    "w": "Elle vit moins profond que ses cousines : la plupart des individus connus viennent des mille premiers mètres."
+   },
+   "en": {
+    "t": "Depth",
+    "q": "At what depth is it most often found?",
+    "o": [
+     "Less than 50 m",
+     "Between 200 and 1,500 m",
+     "Between 4,000 and 6,000 m",
+     "Beyond 8,000 m"
+    ],
+    "w": "It lives shallower than its cousins: most known specimens come from the top thousand metres."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Avant les années 1920, qu'ont cru les savants en voyant un mâle ?",
+    "o": [
+     "Qu'il s'agissait d'une autre espèce",
+     "Qu'il s'agissait d'un fossile",
+     "Qu'il venait d'eau douce",
+     "Qu'il s'agissait d'une femelle malade"
+    ],
+    "w": "Minuscule et sans leurre, il ressemble si peu à la femelle qu'on l'avait classé à part. L'énigme a été résolue en 1924."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Before the 1920s, what did scientists think when they saw a male?",
+    "o": [
+     "That it was another species",
+     "That it was a fossil",
+     "That it came from fresh water",
+     "That it was a sick female"
+    ],
+    "w": "Tiny and without a lure, it looks so unlike the female that it had been classified separately. The puzzle was solved in 1924."
+   }
+  }
+ },
+ "opisthoteuthis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Corps",
+    "q": "Où se trouvent ses nageoires ?",
+    "o": [
+     "Au-dessus des yeux",
+     "Au bout des bras",
+     "Sous la bouche",
+     "Elle n'en a pas"
+    ],
+    "w": "Elles ressemblent à deux petites oreilles, comme chez certains calmars."
+   },
+   "en": {
+    "t": "Body",
+    "q": "Where are its fins?",
+    "o": [
+     "Above its eyes",
+     "At the tips of its arms",
+     "Under its mouth",
+     "It has none"
+    ],
+    "w": "They look like two small ears, as in some squid."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qu'a-t-on trouvé dans son estomac ?",
+    "o": [
+     "De petits crustacés du fond",
+     "Des algues",
+     "Des oiseaux marins",
+     "Des méduses géantes"
+    ],
+    "w": "Copépodes, crevettes et autres minuscules animaux du fond : la crêpe des abysses chasse petit."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What has been found in its stomach?",
+    "o": [
+     "Small bottom-dwelling crustaceans",
+     "Seaweed",
+     "Seabirds",
+     "Giant jellyfish"
+    ],
+    "w": "Copepods, shrimps and other tiny animals of the seabed: the pancake of the deep hunts small."
+   }
+  }
+ },
+ "pongo_abelii": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelle province d'Indonésie vivent plus de 80 % de ces orangs-outans ?",
+    "o": [
+     "Aceh",
+     "Bali",
+     "Papouasie",
+     "Java oriental"
+    ],
+    "w": "Ils sont presque tous concentrés à la pointe nord de Sumatra."
+   },
+   "en": {
+    "t": "Region",
+    "q": "In which Indonesian province do more than 80% of these orangutans live?",
+    "o": [
+     "Aceh",
+     "Bali",
+     "Papua",
+     "East Java"
+    ],
+    "w": "Almost all of them are concentrated at the northern tip of Sumatra."
+   }
+  },
+  "final": {
+   "a": 3,
+   "fixed": true,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien d'années séparent en moyenne deux naissances chez une même mère ?",
+    "o": [
+     "Environ 1 an",
+     "Environ 3 ans",
+     "Environ 5 ans",
+     "Environ 9 ans"
+    ],
+    "w": "C'est le plus long intervalle connu chez les grands singes. Une population décimée met donc des générations à se relever."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "On average, how many years separate two births for the same mother?",
+    "o": [
+     "About 1 year",
+     "About 3 years",
+     "About 5 years",
+     "About 9 years"
+    ],
+    "w": "It is the longest known interval among the great apes. A decimated population therefore takes generations to recover."
+   }
+  }
+ },
+ "canis_simensis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelles montagnes vit plus de la moitié de ces loups ?",
+    "o": [
+     "Les monts du Balé",
+     "L'Atlas",
+     "Le Drakensberg",
+     "Le Kilimandjaro"
+    ],
+    "w": "Le reste est éparpillé sur quelques sommets d'Éthiopie, au-dessus de 3 000 m."
+   },
+   "en": {
+    "t": "Region",
+    "q": "In which mountains do more than half of these wolves live?",
+    "o": [
+     "The Bale Mountains",
+     "The Atlas",
+     "The Drakensberg",
+     "Kilimanjaro"
+    ],
+    "w": "The rest are scattered over a few Ethiopian peaks, above 3,000 m."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quelle maladie venue des villages décime parfois ses meutes ?",
+    "o": [
+     "La rage",
+     "Le paludisme",
+     "La peste",
+     "La grippe aviaire"
+    ],
+    "w": "Elle est transmise par les chiens. Vacciner les chiens des bergers fait donc partie du plan pour sauver le loup."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which disease from the villages sometimes wipes out its packs?",
+    "o": [
+     "Rabies",
+     "Malaria",
+     "Plague",
+     "Bird flu"
+    ],
+    "w": "It is passed on by dogs. Vaccinating shepherds' dogs is therefore part of the plan to save the wolf."
+   }
+  }
+ },
+ "rhinoceros_unicornis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Quel État de l'Inde abrite le plus de ces rhinocéros ?",
+    "o": [
+     "Assam",
+     "Rajasthan",
+     "Kerala",
+     "Goa"
+    ],
+    "w": "La plupart vivent dans la vallée du Brahmapoutre, surtout au parc de Kaziranga."
+   },
+   "en": {
+    "t": "Region",
+    "q": "Which Indian state has the most of these rhinos?",
+    "o": [
+     "Assam",
+     "Rajasthan",
+     "Kerala",
+     "Goa"
+    ],
+    "w": "Most live in the Brahmaputra Valley, above all in Kaziranga National Park."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quoi est faite sa corne ?",
+    "o": [
+     "De kératine, comme nos ongles",
+     "D'ivoire",
+     "D'os",
+     "De calcaire"
+    ],
+    "w": "Elle n'apparaît que vers six ans. On tue donc ces animaux pour une matière que chacun porte au bout des doigts."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What is its horn made of?",
+    "o": [
+     "Keratin, like our nails",
+     "Ivory",
+     "Bone",
+     "Limestone"
+    ],
+    "w": "It only shows after about six years. These animals are therefore killed for a material we all carry at our fingertips."
+   }
+  }
+ },
+ "tursiops_truncatus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question inversée",
+    "q": "Dans quelles eaux n'en trouve-t-on PAS ?",
+    "o": [
+     "Les eaux polaires",
+     "La Méditerranée",
+     "Le golfe du Mexique",
+     "Les côtes du Japon"
+    ],
+    "w": "Il vit dans toutes les mers tempérées et tropicales du globe, mais évite les pôles."
+   },
+   "en": {
+    "t": "Reverse question",
+    "q": "In which waters is it NOT found?",
+    "o": [
+     "Polar waters",
+     "The Mediterranean",
+     "The Gulf of Mexico",
+     "The coasts of Japan"
+    ],
+    "w": "It lives in temperate and tropical seas all over the world but avoids the poles."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que fait une mère de son sifflement quand son petit est près d'elle ?",
+    "o": [
+     "Elle le rend plus aigu",
+     "Elle le rend plus grave",
+     "Elle se tait",
+     "Elle prend celui d'un autre"
+    ],
+    "w": "Les 19 femelles étudiées en Floride le faisaient toutes. Nous faisons pareil en parlant aux bébés."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does a mother do with her whistle when her calf is close by?",
+    "o": [
+     "She makes it higher",
+     "She makes it lower",
+     "She goes silent",
+     "She uses another dolphin's"
+    ],
+    "w": "All 19 females studied in Florida did it. We do the same when talking to babies."
+   }
+  }
+ },
+ "procyon_lotor": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Hors d'Amérique du Nord, quel pays en abrite le plus ?",
+    "o": [
+     "Allemagne",
+     "Portugal",
+     "Turquie",
+     "Norvège"
+    ],
+    "w": "Ils descendent d'animaux échappés ou relâchés au XXe siècle et colonisent aujourd'hui les pays voisins."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Outside North America, which country has the most?",
+    "o": [
+     "Germany",
+     "Portugal",
+     "Turkey",
+     "Norway"
+    ],
+    "w": "They descend from animals that escaped or were released in the 20th century and are now spreading to neighbouring countries."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qu'a-t-on remarqué en 2025 chez les ratons laveurs des villes ?",
+    "o": [
+     "Leur museau est plus court",
+     "Leur queue a disparu",
+     "Ils sont devenus diurnes",
+     "Ils ont perdu leur masque"
+    ],
+    "w": "Près de 20 000 photos ont été comparées. Un museau plus court fait partie des signes d'un début de domestication."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What was noticed in 2025 in city raccoons?",
+    "o": [
+     "Their snouts are shorter",
+     "Their tails have vanished",
+     "They have become daytime animals",
+     "They have lost their mask"
+    ],
+    "w": "Nearly 20,000 photos were compared. A shorter snout is one of the signs of early domestication."
+   }
+  }
+ },
+ "amphiprion_ocellaris": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelles eaux vit-il à l'état sauvage ?",
+    "o": [
+     "Est de l'océan Indien et ouest du Pacifique",
+     "Mer des Caraïbes",
+     "Méditerranée",
+     "Côtes du Pérou"
+    ],
+    "w": "Aucun poisson-clown ne vit dans l'Atlantique, même si les aquariums en ont porté dans le monde entier."
+   },
+   "en": {
+    "t": "Region",
+    "q": "In which waters does it live in the wild?",
+    "o": [
+     "Eastern Indian Ocean and western Pacific",
+     "Caribbean Sea",
+     "Mediterranean Sea",
+     "Coasts of Peru"
+    ],
+    "w": "No clownfish live in the Atlantic, even though aquariums have carried them all over the world."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Dans un groupe, qui est le plus grand ?",
+    "o": [
+     "La femelle dominante",
+     "Le mâle reproducteur",
+     "Le plus jeune",
+     "Tous ont la même taille"
+    ],
+    "w": "La taille suit le rang : la femelle d'abord, son mâle ensuite, puis les autres, qui attendent leur tour."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "In a group, who is the largest?",
+    "o": [
+     "The dominant female",
+     "The breeding male",
+     "The youngest",
+     "They are all the same size"
+    ],
+    "w": "Size follows rank: the female first, then her male, then the others, waiting their turn."
+   }
+  }
+ },
+ "octopus_vulgaris": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelle mer peut-on la rencontrer ?",
+    "o": [
+     "La Méditerranée",
+     "La mer de Weddell",
+     "La baie d'Hudson",
+     "La mer de Béring"
+    ],
+    "w": "Elle vit aussi sur les côtes de l'Atlantique, du sud de l'Angleterre à l'Afrique du Sud."
+   },
+   "en": {
+    "t": "Region",
+    "q": "In which sea can you meet it?",
+    "o": [
+     "The Mediterranean",
+     "The Weddell Sea",
+     "Hudson Bay",
+     "The Bering Sea"
+    ],
+    "w": "It also lives along the Atlantic coast, from southern England to South Africa."
+   }
+  },
+  "final": {
+   "a": 2,
+   "fixed": true,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien de cœurs a-t-elle ?",
+    "o": [
+     "Un",
+     "Deux",
+     "Trois",
+     "Huit"
+    ],
+    "w": "Deux petits cœurs poussent le sang dans les branchies, le troisième l'envoie dans tout le corps."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How many hearts does it have?",
+    "o": [
+     "One",
+     "Two",
+     "Three",
+     "Eight"
+    ],
+    "w": "Two small hearts push blood through the gills, and the third sends it around the body."
+   }
+  }
+ },
+ "odontodactylus_scyllarus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Région",
+    "q": "Dans quelles eaux vit-elle ?",
+    "o": [
+     "L'Indo-Pacifique",
+     "L'Atlantique Nord",
+     "La mer Baltique",
+     "La mer Noire"
+    ],
+    "w": "On la trouve de l'Afrique de l'Est aux îles Mariannes, sur les fonds proches des récifs."
+   },
+   "en": {
+    "t": "Region",
+    "q": "In which waters does it live?",
+    "o": [
+     "The Indo-Pacific",
+     "The North Atlantic",
+     "The Baltic Sea",
+     "The Black Sea"
+    ],
+    "w": "It is found from East Africa to the Mariana Islands, on the seabed near reefs."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Malgré ses 12 récepteurs de couleurs, que fait-elle mal ?",
+    "o": [
+     "Distinguer deux teintes proches",
+     "Voir la nuit",
+     "Voir le mouvement",
+     "Voir sous l'eau"
+    ],
+    "w": "Son œil reconnaît les couleurs au vol, sans les comparer finement. Il gagne en vitesse ce qu'il perd en précision."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Despite its 12 colour receptors, what is it bad at?",
+    "o": [
+     "Telling two similar shades apart",
+     "Seeing at night",
+     "Seeing movement",
+     "Seeing underwater"
+    ],
+    "w": "Its eye recognises colours on the fly without comparing them finely. It gains in speed what it loses in precision."
+   }
+  }
+ },
+ "sphyrna_mokarran": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Comment utilise-t-il sa tête quand il attrape une raie ?",
+    "o": [
+     "Il la plaque contre le fond",
+     "Il la lance hors de l'eau",
+     "Il l'aveugle",
+     "Il creuse un trou"
+    ],
+    "w": "La tête en marteau sert de détecteur, puis de presse."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "How does it use its head when it catches a stingray?",
+    "o": [
+     "It pins it to the seabed",
+     "It throws it out of the water",
+     "It blinds it",
+     "It digs a hole"
+    ],
+    "w": "The hammer-shaped head works as a detector, then as a press."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment nage-t-il souvent pour économiser ses forces ?",
+    "o": [
+     "Penché sur le côté",
+     "Sur le dos",
+     "À reculons",
+     "À la verticale"
+    ],
+    "w": "Des balises l'ont révélé en 2016 : incliné, sa grande nageoire dorsale le porte comme une aile, et il dépense environ 10 % d'énergie en moins."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How does it often swim to save energy?",
+    "o": [
+     "Tilted on its side",
+     "On its back",
+     "Backwards",
+     "Upright"
+    ],
+    "w": "Tags revealed it in 2016: when tilted, its tall dorsal fin carries it like a wing, and it uses about 10% less energy."
+   }
+  }
+ },
+ "ceratotherium_simum": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays ces rhinocéros sont-ils les plus nombreux ?",
+    "o": [
+     "Afrique du Sud",
+     "Maroc",
+     "Sénégal",
+     "Égypte"
+    ],
+    "w": "Presque tous appartiennent à la sous-espèce du Sud, sauvée de justesse à la fin du XIXe siècle."
+   },
+   "en": {
+    "t": "Country",
+    "q": "In which country are these rhinos most numerous?",
+    "o": [
+     "South Africa",
+     "Morocco",
+     "Senegal",
+     "Egypt"
+    ],
+    "w": "Almost all belong to the southern subspecies, narrowly saved at the end of the 19th century."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Selon une théorie célèbre, d'où viendrait son nom de rhinocéros « blanc » ?",
+    "o": [
+     "D'une mauvaise traduction de « large »",
+     "De la couleur de sa peau",
+     "De la couleur de sa corne",
+     "Du nom d'un explorateur"
+    ],
+    "w": "Le mot néerlandais « wijd » décrirait sa large bouche. L'histoire est belle, mais aucun texte ancien ne la confirme."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "According to a famous theory, where does the name \"white\" rhino come from?",
+    "o": [
+     "A mistranslation of \"wide\"",
+     "The colour of its skin",
+     "The colour of its horn",
+     "An explorer's name"
+    ],
+    "w": "The Dutch word \"wijd\" would describe its wide mouth. It is a nice story, but no old text confirms it."
    }
   }
  }

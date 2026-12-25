@@ -1,0 +1,4946 @@
+{
+ "dugong_dugon": {
+  "fr": [
+   "Ses os sont pleins et très lourds : ils l'aident à rester au fond.",
+   "un pêcheur de perles, en Australie",
+   "Un gros corps gris, sans aileron sur le dos",
+   "Il laissait un long sillon dans le sable, derrière lui",
+   "Une queue fourchue comme celle d'un dauphin",
+   "On raconte que sa cousine des mers froides a disparu vingt-sept ans après avoir été découverte.",
+   "v",
+   "Il broutait l'herbe du fond, comme une vache",
+   ""
+  ],
+  "en": [
+   "Its bones are solid and very heavy: they help it stay on the bottom.",
+   "a pearl diver, in Australia",
+   "A big grey body with no fin on its back",
+   "It left a long furrow in the sand behind it",
+   "A forked tail, like a dolphin's",
+   "They say its cold-water cousin vanished twenty-seven years after it was discovered.",
+   "v",
+   "It grazed the seabed grass like a cow",
+   ""
+  ]
+ },
+ "okapia_johnstoni": {
+  "fr": [
+   "Sa langue est assez longue pour nettoyer ses propres oreilles.",
+   "une cueilleuse, dans une forêt du Congo",
+   "Grand comme un cheval, couleur chocolat",
+   "Il a disparu entre les arbres sans un bruit",
+   "Une langue bleu foncé",
+   "On raconte que les savants d'Europe ne l'ont découvert qu'en 1901.",
+   "v",
+   "Les fesses et les pattes rayées comme un zèbre",
+   ""
+  ],
+  "en": [
+   "Its tongue is long enough to clean its own ears.",
+   "a fruit picker, in a forest in Congo",
+   "As big as a horse, chocolate brown",
+   "It vanished between the trees without a sound",
+   "A dark blue tongue",
+   "They say European scientists only discovered it in 1901.",
+   "v",
+   "A rump and legs striped like a zebra's",
+   ""
+  ]
+ },
+ "apteryx_australis": {
+  "fr": [
+   "Ses os sont lourds et remplis de moelle, comme les tiens.",
+   "un campeur, en Nouvelle-Zélande, la nuit",
+   "Gros comme une poule, sans ailes visibles",
+   "Des plumes qui ressemblent à des poils",
+   "Il enfonçait son long bec dans la terre et il reniflait",
+   "On raconte que la femelle pond un œuf qui peut peser un cinquième de son propre poids.",
+   "v",
+   "Ses narines sont tout au bout du bec",
+   ""
+  ],
+  "en": [
+   "Its bones are heavy and filled with marrow, like yours.",
+   "a camper, in New Zealand, at night",
+   "As big as a hen, with no visible wings",
+   "Feathers that look like hair",
+   "It pushed its long beak into the soil and sniffed",
+   "They say the female lays an egg that can weigh a fifth of her own weight.",
+   "v",
+   "Its nostrils are at the very tip of the beak",
+   ""
+  ]
+ },
+ "fregata_magnificens": {
+  "fr": [
+   "Ses plumes prennent l'eau, alors qu'il passe sa vie en mer.",
+   "une matelote, aux îles Galápagos",
+   "Des ailes immenses pour un corps très léger",
+   "Il volait le poisson des autres oiseaux, en plein vol",
+   "Une longue queue en fourche",
+   "On raconte qu'il dort en volant.",
+   "v",
+   "Un sac rouge gonflé sous la gorge, gros comme un ballon",
+   "Des capteurs l'ont prouvé en 2016 chez sa cousine du Pacifique : elle dort moins d'une heure par jour, en plein vol."
+  ],
+  "en": [
+   "Its feathers soak up water, though it spends its life at sea.",
+   "a sailor, in the Galápagos Islands",
+   "Huge wings for a very light body",
+   "It stole fish from other birds in mid-air",
+   "A long forked tail",
+   "They say it sleeps while flying.",
+   "v",
+   "A red pouch blown up under its throat, big as a balloon",
+   "Sensors proved it in 2016 in its Pacific cousin: it sleeps less than an hour a day, in mid-flight."
+  ]
+ },
+ "harpia_harpyja": {
+  "fr": [
+   "Il n'élève qu'un seul petit tous les deux ou trois ans.",
+   "un botaniste, perché dans un arbre d'Amazonie",
+   "Un visage entouré d'un disque de plumes grises",
+   "Une double huppe qui se dresse sur la tête",
+   "Des serres plus longues que mes doigts",
+   "On raconte que ses griffes sont aussi longues que celles d'un ours.",
+   "v",
+   "Il est reparti avec un singe entre les pattes",
+   ""
+  ],
+  "en": [
+   "It raises only one chick every two or three years.",
+   "a botanist, up a tree in the Amazon",
+   "A face ringed by a disc of grey feathers",
+   "A double crest that rises on its head",
+   "Talons longer than my fingers",
+   "They say its claws are as long as a bear's.",
+   "v",
+   "It flew off with a monkey in its feet",
+   ""
+  ]
+ },
+ "sphenodon_punctatus": {
+  "fr": [
+   "Il a un troisième œil, sur le dessus du crâne.",
+   "une gardienne d'îlot, en Nouvelle-Zélande",
+   "Long comme mon avant-bras, gris-vert",
+   "Il partageait le terrier d'un oiseau de mer",
+   "Une crête d'épines molles sur le dos",
+   "On raconte qu'il est le dernier survivant d'une famille qui vivait au temps des dinosaures.",
+   "v",
+   "On dirait un lézard, mais ce n'en est pas un",
+   ""
+  ],
+  "en": [
+   "It has a third eye, on top of its skull.",
+   "an island warden, in New Zealand",
+   "As long as my forearm, grey-green",
+   "It shared a seabird's burrow",
+   "A crest of soft spines along its back",
+   "They say it is the last survivor of a family that lived alongside the dinosaurs.",
+   "v",
+   "It looks like a lizard, but it is not one",
+   ""
+  ]
+ },
+ "gekko_gecko": {
+  "fr": [
+   "Il n'a pas de paupières : il se nettoie les yeux avec la langue.",
+   "un veilleur de nuit, à Bangkok",
+   "Long comme mon avant-bras",
+   "Il a crié son propre nom toute la nuit",
+   "Gris-bleu, couvert de points orange",
+   "On raconte qu'il marche au plafond sans colle ni ventouses.",
+   "v",
+   "Il courait au plafond, la tête en bas",
+   ""
+  ],
+  "en": [
+   "It has no eyelids: it cleans its eyes with its tongue.",
+   "a night watchman, in Bangkok",
+   "As long as my forearm",
+   "It shouted its own name all night long",
+   "Blue-grey, covered in orange dots",
+   "They say it walks on ceilings with no glue and no suckers.",
+   "v",
+   "It ran across the ceiling, upside down",
+   ""
+  ]
+ },
+ "crocodylus_porosus": {
+  "fr": [
+   "Ses dents repoussent toute sa vie.",
+   "un pêcheur, au nord de l'Australie",
+   "J'ai cru voir un tronc qui flottait",
+   "Seuls les yeux et les narines sortaient de l'eau",
+   "Il nageait loin en mer, là où je n'en attendais pas",
+   "On raconte qu'il voyage sans nager, en se laissant porter par les courants.",
+   "v",
+   "Plus long que ma camionnette, la gueule pleine de dents",
+   ""
+  ],
+  "en": [
+   "Its teeth grow back all its life.",
+   "a fisherman, in northern Australia",
+   "I thought I saw a floating log",
+   "Only its eyes and nostrils were out of the water",
+   "It was far out at sea, where I did not expect one",
+   "They say it travels without swimming, letting the currents carry it.",
+   "v",
+   "Longer than my van, with a mouth full of teeth",
+   ""
+  ]
+ },
+ "eciton_burchellii": {
+  "fr": [
+   "Les soldats ont des mâchoires si grandes qu'ils ne peuvent pas manger seuls.",
+   "un cartographe, en Amazonie",
+   "Tout petit, brun-rouge",
+   "Ils avançaient par centaines de milliers, en colonne",
+   "Tous les insectes fuyaient devant eux",
+   "On raconte qu'ils bâtissent leur maison avec leurs propres corps.",
+   "v",
+   "Les plus gros portaient des mâchoires en crochets",
+   ""
+  ],
+  "en": [
+   "The soldiers' jaws are so big that they cannot feed themselves.",
+   "a mapmaker, in the Amazon",
+   "Tiny, reddish brown",
+   "They marched by the hundred thousand, in a column",
+   "Every insect fled before them",
+   "They say they build their home out of their own bodies.",
+   "v",
+   "The biggest ones carried hooked jaws",
+   ""
+  ]
+ },
+ "mantis_religiosa": {
+  "fr": [
+   "Il n'a qu'une seule oreille, sous la poitrine.",
+   "une jardinière, dans la Drôme",
+   "Long comme mon doigt, vert tendre",
+   "Il se balançait comme une feuille dans le vent",
+   "Une tête en triangle, qui s'est tournée vers moi",
+   "On raconte que des chercheurs lui ont mis des lunettes 3D.",
+   "v",
+   "Les pattes avant repliées, comme pour prier",
+   "Ils voulaient savoir si elle voit en relief. La réponse est oui."
+  ],
+  "en": [
+   "It has a single ear, under its chest.",
+   "a gardener, in the south of France",
+   "As long as my finger, soft green",
+   "It swayed like a leaf in the wind",
+   "A triangular head that turned towards me",
+   "They say researchers fitted it with 3D glasses.",
+   "v",
+   "Front legs folded, as if in prayer",
+   "They wanted to know if it sees depth. The answer is yes."
+  ]
+ },
+ "hyalinobatrachium_valerioi": {
+  "fr": [
+   "Quand il dort, il cache presque tout son sang rouge dans son foie.",
+   "une biologiste, près d'un ruisseau du Costa Rica",
+   "Pas plus grand que mon pouce",
+   "Collé sous une feuille, au-dessus de l'eau",
+   "Vert clair, avec des taches jaunes",
+   "On raconte que le père veille sur les œufs, de jour comme de nuit.",
+   "v",
+   "À travers la peau de son ventre, j'ai vu ses organes",
+   ""
+  ],
+  "en": [
+   "While asleep, it hides almost all its red blood cells in its liver.",
+   "a biologist, by a stream in Costa Rica",
+   "No bigger than my thumb",
+   "Stuck under a leaf, above the water",
+   "Pale green with yellow spots",
+   "They say the father guards the eggs, day and night.",
+   "v",
+   "Through the skin of its belly, I could see its organs",
+   ""
+  ]
+ },
+ "chimaera_monstrosa": {
+  "fr": [
+   "Son squelette n'a pas d'os, seulement du cartilage.",
+   "un marin, au large des îles Féroé",
+   "De grands yeux verts qui brillaient",
+   "Une peau lisse, sans écailles",
+   "Une queue longue et fine comme un fouet",
+   "On raconte que le mâle porte un crochet sur le front, pour s'accoupler.",
+   "v",
+   "Une épine venimeuse dressée sur le dos",
+   ""
+  ],
+  "en": [
+   "Its skeleton has no bone, only cartilage.",
+   "a sailor, off the Faroe Islands",
+   "Big green eyes that glowed",
+   "Smooth skin with no scales",
+   "A tail as long and thin as a whip",
+   "They say the male has a hook on his forehead, used for mating.",
+   "v",
+   "A venomous spine standing on its back",
+   ""
+  ]
+ },
+ "grimpoteuthis": {
+  "fr": [
+   "Il avale ses proies entières.",
+   "une pilote de robot, au-dessus de la fosse de Java",
+   "Pâle et mou comme de la gelée",
+   "Il planait juste au-dessus de la vase",
+   "Des bras réunis par une peau, comme un parapluie",
+   "On raconte qu'on l'a filmé à presque sept kilomètres de profondeur.",
+   "v",
+   "Deux nageoires qui battent comme de grandes oreilles",
+   ""
+  ],
+  "en": [
+   "It swallows its prey whole.",
+   "a robot pilot, above the Java Trench",
+   "Pale and soft as jelly",
+   "It glided just above the mud",
+   "Arms joined by skin, like an umbrella",
+   "They say it was filmed almost seven kilometres down.",
+   "v",
+   "Two fins that flap like big ears",
+   ""
+  ]
+ },
+ "vampyroteuthis_infernalis": {
+  "fr": [
+   "Il ne crache pas d'encre, mais un nuage de lumière.",
+   "un océanographe, dans le Pacifique, devant son écran",
+   "Gros comme un ballon de rugby, rouge sombre",
+   "Des yeux énormes",
+   "Là où il flottait, il n'y a presque pas d'oxygène",
+   "On raconte qu'il se nourrit des miettes qui tombent de la surface.",
+   "v",
+   "Menacé, il s'est retourné dans une cape garnie de pointes",
+   ""
+  ],
+  "en": [
+   "It does not squirt ink, but a cloud of light.",
+   "an oceanographer, in the Pacific, watching a screen",
+   "As big as a rugby ball, dark red",
+   "Enormous eyes",
+   "Where it floated, there is hardly any oxygen",
+   "They say it lives on the crumbs that fall from the surface.",
+   "v",
+   "Threatened, it turned itself inside a cape lined with spikes",
+   ""
+  ]
+ },
+ "phycodurus_eques": {
+  "fr": [
+   "Il n'a ni dents ni estomac.",
+   "une plongeuse, dans le sud de l'Australie",
+   "Long comme mon avant-bras, il dérivait presque sans bouger",
+   "Un museau en forme de paille",
+   "Un corps raide, cerclé d'anneaux osseux",
+   "On raconte que c'est le père qui porte les œufs, collés sous sa queue.",
+   "v",
+   "Je l'ai pris pour une algue, jusqu'à ce qu'il me regarde",
+   ""
+  ],
+  "en": [
+   "It has neither teeth nor a stomach.",
+   "a diver, in southern Australia",
+   "As long as my forearm, it drifted almost without moving",
+   "A snout shaped like a straw",
+   "A stiff body ringed with bony plates",
+   "They say the father carries the eggs, stuck under his tail.",
+   "v",
+   "I took it for seaweed, until it looked at me",
+   ""
+  ]
+ },
+ "salpidae": {
+  "fr": [
+   "Son cœur change de sens : il pompe d'un côté, puis de l'autre.",
+   "une océanographe, dans l'océan Austral",
+   "Transparent, mou comme de la gelée",
+   "On dirait un petit tonneau ouvert aux deux bouts",
+   "Il avançait en recrachant l'eau qu'il avalait",
+   "On raconte qu'il se copie lui-même des dizaines de fois.",
+   "v",
+   "Ils nageaient attachés les uns aux autres, en longue file",
+   ""
+  ],
+  "en": [
+   "Its heart changes direction: it pumps one way, then the other.",
+   "an oceanographer, in the Southern Ocean",
+   "Transparent, soft as jelly",
+   "It looks like a small barrel open at both ends",
+   "It moved by spitting out the water it swallowed",
+   "They say it copies itself dozens of times.",
+   "v",
+   "They swam attached to one another in a long line",
+   ""
+  ]
+ },
+ "anoplogaster_cornuta": {
+  "fr": [
+   "Deux de ses dents sont si longues que sa tête a des poches pour les ranger.",
+   "un technicien, sur un navire au milieu de l'Atlantique",
+   "Petit comme ma main, presque noir",
+   "De tout petits yeux",
+   "Une tête énorme pour son corps",
+   "On raconte que ses petits lui ressemblent si peu qu'on les a pris pour une autre espèce.",
+   "v",
+   "Des crocs de monstre, plantés dans la mâchoire du bas",
+   ""
+  ],
+  "en": [
+   "Two of its teeth are so long that its head has pockets to store them.",
+   "a technician, on a ship in the middle of the Atlantic",
+   "Small as my hand, almost black",
+   "Very small eyes",
+   "A huge head for its body",
+   "They say its young look so different that they were taken for another species.",
+   "v",
+   "Monster fangs rising from the lower jaw",
+   ""
+  ]
+ },
+ "bathypterois_grallator": {
+  "fr": [
+   "Il est mâle et femelle à la fois.",
+   "une géologue, dans un sous-marin de l'Atlantique",
+   "Un corps fin, des yeux minuscules",
+   "Immobile, la tête face au courant",
+   "Deux nageoires tendues en avant, comme des antennes",
+   "On raconte qu'il attend son repas debout, au fond de l'océan.",
+   "v",
+   "Il se tenait debout sur trois longues échasses",
+   ""
+  ],
+  "en": [
+   "It is male and female at the same time.",
+   "a geologist, in a submarine in the Atlantic",
+   "A slender body, tiny eyes",
+   "Motionless, facing the current",
+   "Two fins held forward like antennae",
+   "They say it waits for its meal standing up, at the bottom of the ocean.",
+   "v",
+   "It stood on three long stilts",
+   ""
+  ]
+ },
+ "condylura_cristata": {
+  "fr": [
+   "Il sent les odeurs sous l'eau, en soufflant des bulles.",
+   "une promeneuse, dans un marais du Québec",
+   "Long comme ma main, la fourrure noire",
+   "De grosses pattes de terrassier",
+   "Il nageait sous la glace, en plein hiver",
+   "On raconte qu'aucun mammifère ne mange plus vite que lui.",
+   "v",
+   "Un museau rose garni de vingt-deux petits tentacules",
+   ""
+  ],
+  "en": [
+   "It smells underwater by blowing bubbles.",
+   "a walker, in a marsh in Quebec",
+   "As long as my hand, with black fur",
+   "Big digging paws",
+   "It swam under the ice in midwinter",
+   "They say no mammal eats faster.",
+   "v",
+   "A pink snout fringed with twenty-two little tentacles",
+   ""
+  ]
+ },
+ "argyroneta_aquatica": {
+  "fr": [
+   "Le mâle est plus gros que la femelle. Dans sa famille, c'est presque toujours l'inverse.",
+   "un naturaliste, au bord d'un étang de Berlin",
+   "Tout petit, avec huit pattes",
+   "Il marchait sous l'eau",
+   "Son ventre brillait comme du mercure",
+   "On raconte qu'il vit sous l'eau, dans une maison remplie d'air.",
+   "v",
+   "Il rangeait des bulles d'air dans un filet de soie",
+   ""
+  ],
+  "en": [
+   "The male is bigger than the female. In its family, it is almost always the other way round.",
+   "a naturalist, by a pond in Berlin",
+   "Tiny, with eight legs",
+   "It walked underwater",
+   "Its belly shone like mercury",
+   "They say it lives underwater in a house filled with air.",
+   "v",
+   "It stored air in a net of silk",
+   ""
+  ]
+ },
+ "herpailurus_yagouaroundi": {
+  "fr": [
+   "Il a treize cris différents, dont un gazouillis d'oiseau.",
+   "une productrice de café, au Costa Rica",
+   "Un peu plus grand qu'un chat",
+   "Il chassait en plein jour",
+   "Un corps long et bas, comme une loutre",
+   "On raconte que, dans une même portée, des petits naissent gris et d'autres roux.",
+   "v",
+   "Tout gris, sans une seule tache",
+   ""
+  ],
+  "en": [
+   "It has thirteen different calls, including a bird-like chirp.",
+   "a coffee grower, in Costa Rica",
+   "A little bigger than a house cat",
+   "It hunted in broad daylight",
+   "A long, low body, like an otter's",
+   "They say that in the same litter, some young are born grey and others red.",
+   "v",
+   "All grey, without a single spot",
+   ""
+  ]
+ },
+ "pudu_puda": {
+  "fr": [
+   "À trois mois, il a déjà presque sa taille d'adulte.",
+   "une bûcheronne, au Chili",
+   "Trapu, brun-roux, pas plus haut que mon genou",
+   "Il passait dans un tunnel, sous les fougères",
+   "Des sabots minuscules",
+   "On raconte que, poursuivi, il court en zigzag.",
+   "v",
+   "Un cerf en miniature, avec deux petites pointes sur la tête",
+   ""
+  ],
+  "en": [
+   "At three months, it is already almost full-grown.",
+   "a woodcutter, in Chile",
+   "Stocky, reddish brown, no higher than my knee",
+   "It moved through a tunnel under the ferns",
+   "Tiny hooves",
+   "They say that when chased, it runs in zigzags.",
+   "v",
+   "A deer in miniature, with two little spikes on its head",
+   ""
+  ]
+ },
+ "orycteropus_afer": {
+  "fr": [
+   "Ses dents n'ont pas d'émail : elles sont faites de petits tubes.",
+   "un gardien de nuit, au Rwanda",
+   "Le dos voûté, presque sans poils",
+   "Des oreilles d'âne et un groin",
+   "Une queue épaisse, comme celle d'un kangourou",
+   "On raconte qu'un melon mûrit dans le sol et compte sur lui pour être déterré.",
+   "v",
+   "Il a creusé un trou en quelques minutes et il a disparu dedans",
+   ""
+  ],
+  "en": [
+   "Its teeth have no enamel: they are made of little tubes.",
+   "a night guard, in Rwanda",
+   "A hunched back, almost hairless",
+   "A donkey's ears and a pig-like snout",
+   "A thick tail, like a kangaroo's",
+   "They say a melon ripens underground and relies on it to be dug up.",
+   "v",
+   "It dug a hole in minutes and vanished into it",
+   ""
+  ]
+ },
+ "cuon_alpinus": {
+  "fr": [
+   "Il a deux dents de moins que ses cousins.",
+   "un guide de safari, en Inde",
+   "Roux, grand comme un border collie",
+   "Une queue touffue et noire",
+   "Ils étaient une dizaine à encercler un cerf",
+   "On raconte que, dans son clan, les petits mangent avant les adultes.",
+   "v",
+   "Ils s'appelaient en sifflant",
+   "Autour d'une proie, la meute laisse passer les petits."
+  ],
+  "en": [
+   "It has two teeth fewer than its cousins.",
+   "a safari guide, in India",
+   "Red, as big as a border collie",
+   "A bushy black tail",
+   "There were about ten of them, surrounding a deer",
+   "They say that in its clan, the young eat before the adults.",
+   "v",
+   "They called to one another by whistling",
+   "Around a kill, the pack lets the pups go first."
+  ]
+ },
+ "dolichotis_patagonum": {
+  "fr": [
+   "Il forme un couple pour la vie, ce qui est très rare chez les rongeurs.",
+   "un gaucho, en Argentine",
+   "De loin, j'ai cru voir un lièvre géant",
+   "De longues pattes fines, de grandes oreilles",
+   "Il bondissait sur ses quatre pattes à la fois",
+   "On raconte que plusieurs familles élèvent leurs petits dans la même crèche.",
+   "v",
+   "Une petite jupe blanche sur les fesses",
+   ""
+  ],
+  "en": [
+   "It pairs for life, which is very rare among rodents.",
+   "a gaucho, in Argentina",
+   "From afar, I thought I saw a giant hare",
+   "Long thin legs, big ears",
+   "It bounced on all four feet at once",
+   "They say several families raise their young in the same nursery.",
+   "v",
+   "A little white skirt on its rump",
+   ""
+  ]
+ },
+ "capra_falconeri": {
+  "fr": [
+   "Il grimpe parfois dans les arbres pour manger.",
+   "un porteur, dans les montagnes du Pakistan",
+   "Il tenait debout sur une paroi presque verticale",
+   "Une longue barbe, jusqu'au poitrail",
+   "Plus grand que toutes les bêtes de mon village",
+   "On raconte que c'est la chasse qui l'a sauvé.",
+   "v",
+   "Des cornes en tire-bouchon, longues comme mon bras",
+   "Des villages vendent quelques permis de chasse, très chers. L'argent paie les gardes qui protègent le troupeau."
+  ],
+  "en": [
+   "It sometimes climbs trees to feed.",
+   "a porter, in the mountains of Pakistan",
+   "It stood on an almost vertical cliff",
+   "A long beard, down to its chest",
+   "Bigger than any animal in my village",
+   "They say it was hunting that saved it.",
+   "v",
+   "Corkscrew horns as long as my arm",
+   "Villages sell a few very expensive hunting permits. The money pays the wardens who protect the herd."
+  ]
+ },
+ "speothos_venaticus": {
+  "fr": [
+   "Il a les doigts palmés.",
+   "une infirmière, sur une pirogue en Amazonie",
+   "Court sur pattes, avec une tête d'ourson",
+   "Une toute petite queue",
+   "Toute la bande a plongé derrière un gros rongeur",
+   "On raconte que la femelle fait le poirier pour uriner contre les arbres.",
+   "v",
+   "On dirait un chiot qui nage comme une loutre",
+   "Elle dépose ainsi son odeur plus haut sur le tronc."
+  ],
+  "en": [
+   "Its toes are webbed.",
+   "a nurse, in a canoe in the Amazon",
+   "Short-legged, with a bear cub's head",
+   "A very short tail",
+   "The whole pack dived after a big rodent",
+   "They say the female does a handstand to pee against trees.",
+   "v",
+   "It looks like a puppy that swims like an otter",
+   "This way, she leaves her scent higher on the trunk."
+  ]
+ },
+ "proteus_anguinus": {
+  "fr": [
+   "Il peut rester des années sans manger.",
+   "un spéléologue, en Slovénie",
+   "Rose pâle, presque blanc",
+   "Un corps d'anguille, long comme ma main ouverte",
+   "Je n'ai pas vu ses yeux",
+   "On raconte que c'est un bébé dragon.",
+   "d",
+   "Des plumeaux rouges derrière la tête et quatre toutes petites pattes",
+   "En Slovénie, les crues le faisaient sortir des grottes et on croyait voir les petits d'un dragon. C'est une salamandre."
+  ],
+  "en": [
+   "It can go for years without eating.",
+   "a caver, in Slovenia",
+   "Pale pink, almost white",
+   "An eel-like body, as long as my open hand",
+   "I could not see any eyes",
+   "They say it is a baby dragon.",
+   "d",
+   "Red feathery tufts behind its head and four very small legs",
+   "In Slovenia, floods washed it out of caves and people thought they saw a dragon's young. It is a salamander."
+  ]
+ },
+ "milnesium_tardigradum": {
+  "fr": [
+   "Il n'a ni cœur ni poumons.",
+   "une étudiante, en Suisse, l'œil au microscope",
+   "Presque invisible à l'œil nu",
+   "Il vivait sur de la mousse mouillée",
+   "Un corps dodu, qui marchait lentement",
+   "On raconte qu'il a survécu dans l'espace, sans combinaison.",
+   "v",
+   "Huit petites pattes griffues",
+   ""
+  ],
+  "en": [
+   "It has neither heart nor lungs.",
+   "a student, in Switzerland, at the microscope",
+   "Almost invisible to the naked eye",
+   "It lived in a drop on some moss",
+   "A chubby body that walked slowly",
+   "They say it survived in space without a suit.",
+   "v",
+   "Eight little clawed legs",
+   ""
+  ]
+ },
+ "daubentonia_madagascariensis": {
+  "fr": [
+   "Ses dents de devant poussent toute sa vie.",
+   "une villageoise, à Madagascar, la nuit",
+   "Grand comme un chat, tout ébouriffé",
+   "De grandes oreilles nues",
+   "Il tapotait un tronc, puis il écoutait",
+   "On raconte que le croiser porte malheur.",
+   "d",
+   "Un doigt maigre comme un fil de fer, pour sortir les larves du bois",
+   "C'est une croyance de certains villages malgaches. Il cherche des larves dans le bois, rien de plus."
+  ],
+  "en": [
+   "Its front teeth grow all its life.",
+   "a villager, in Madagascar, at night",
+   "As big as a cat, all scruffy",
+   "Large bare ears",
+   "It tapped on a trunk, then listened",
+   "They say meeting it brings bad luck.",
+   "d",
+   "One finger as thin as wire, to pull grubs out of the wood",
+   "It is a belief in some Malagasy villages. It looks for grubs in wood, nothing more."
+  ]
+ },
+ "heterocephalus_glaber": {
+  "fr": [
+   "Il peut survivre dix-huit minutes sans oxygène.",
+   "un paysan, au Kenya, en bêchant son champ",
+   "Long comme mon doigt, rose et ridé",
+   "Presque aucun poil",
+   "Des yeux minuscules",
+   "On raconte qu'ils obéissent à une reine, comme les abeilles.",
+   "v",
+   "Deux grandes dents qui sortent, même la bouche fermée",
+   ""
+  ],
+  "en": [
+   "It can survive eighteen minutes without oxygen.",
+   "a farmer, in Kenya, digging his field",
+   "As long as my finger, pink and wrinkled",
+   "Hardly any hair",
+   "Tiny eyes",
+   "They say they serve a queen, like bees.",
+   "v",
+   "Two big teeth that stick out even when its mouth is shut",
+   ""
+  ]
+ },
+ "ornithorhynchus_anatinus": {
+  "fr": [
+   "Il n'a pas d'estomac.",
+   "une pêcheuse à la ligne, dans le sud de l'Australie",
+   "Une fourrure brune qui ne se mouille pas",
+   "Des pattes palmées et une queue plate",
+   "Il chassait sous l'eau les yeux fermés",
+   "On raconte que les premiers savants ont cru à une farce.",
+   "v",
+   "Un bec de canard sur un corps de loutre",
+   ""
+  ],
+  "en": [
+   "It has no stomach.",
+   "an angler, in southern Australia",
+   "Brown fur that never gets wet",
+   "Webbed feet and a flat tail",
+   "It hunted underwater with its eyes shut",
+   "They say the first scientists thought it was a hoax.",
+   "v",
+   "A duck's bill on an otter's body",
+   ""
+  ]
+ },
+ "alpheus_pistol": {
+  "fr": [
+   "Une de ses pinces peut mesurer la moitié de son corps.",
+   "un preneur de son, sous l'eau, aux Galápagos",
+   "Quelques centimètres, presque transparent",
+   "Sous l'eau, ça crépitait de partout",
+   "Une toute petite pince et une énorme",
+   "On raconte qu'il fabrique une bulle presque aussi chaude que la surface du Soleil.",
+   "v",
+   "Il a claqué sa pince et sa proie est tombée, sans qu'il la touche",
+   ""
+  ],
+  "en": [
+   "One of its claws can be half as long as its body.",
+   "a sound recordist, underwater, in the Galápagos",
+   "A few centimetres long, almost transparent",
+   "Underwater, there was crackling everywhere",
+   "One tiny claw and one huge one",
+   "They say it makes a bubble almost as hot as the surface of the Sun.",
+   "v",
+   "It snapped its claw and its prey fell, without being touched",
+   ""
+  ]
+ },
+ "brachinus_bombardier": {
+  "fr": [
+   "Son ventre contient deux réservoirs et une chambre où tout se mélange.",
+   "un maçon, en Centrafrique, en soulevant une pierre",
+   "Un centimètre, les pattes orange",
+   "Le dos bleu métal",
+   "Il a pointé le bout de son ventre vers ma main",
+   "On raconte qu'il tire un jet presque bouillant sur ses ennemis.",
+   "v",
+   "Un claquement, un petit nuage, et ça brûlait",
+   ""
+  ],
+  "en": [
+   "Its belly holds two tanks and a chamber where everything mixes.",
+   "a bricklayer, in Central Africa, lifting a stone",
+   "One centimetre long, with orange legs",
+   "A metallic blue back",
+   "It aimed the tip of its belly at my hand",
+   "They say it fires an almost boiling jet at its enemies.",
+   "v",
+   "A pop, a little cloud, and it burned",
+   ""
+  ]
+ },
+ "menura_novaehollandiae": {
+  "fr": [
+   "La queue du mâle est plus longue que son corps.",
+   "une campeuse, dans l'est de l'Australie",
+   "Gros comme un faisan, brun, discret",
+   "Il grattait les feuilles mortes avec ses grandes pattes",
+   "J'ai entendu dix oiseaux différents, mais il était seul",
+   "On raconte qu'il sait imiter le bruit d'un appareil photo.",
+   "v",
+   "Il a rabattu sa queue au-dessus de sa tête, comme un voile d'argent",
+   "Ceux qui le font vivaient en captivité, tout près des visiteurs. Dans la nature, il copie surtout les autres oiseaux."
+  ],
+  "en": [
+   "The male's tail is longer than his body.",
+   "a camper, in eastern Australia",
+   "As big as a pheasant, brown, discreet",
+   "It scratched the dead leaves with its big feet",
+   "I heard ten different birds, but it was alone",
+   "They say it can imitate the sound of a camera.",
+   "v",
+   "It swept its tail over its head like a silver veil",
+   "The ones that do it lived in captivity, close to visitors. In the wild, it mostly copies other birds."
+  ]
+ },
+ "turritopsis_dohrnii": {
+  "fr": [
+   "Il n'a ni cerveau ni cœur.",
+   "un étudiant, dans un port de Sicile",
+   "Plus petit que l'ongle de mon petit doigt",
+   "Transparent comme du verre",
+   "Une cloche qui se gonfle et se dégonfle",
+   "On raconte qu'il peut rajeunir au lieu de mourir.",
+   "v",
+   "Un point rouge au milieu et des dizaines de fils autour",
+   ""
+  ],
+  "en": [
+   "It has neither brain nor heart.",
+   "a student, in a harbour in Sicily",
+   "Smaller than my little fingernail",
+   "Clear as glass",
+   "A bell that opens and closes",
+   "They say it can grow young again instead of dying.",
+   "v",
+   "A red dot in the middle and dozens of threads around it",
+   ""
+  ]
+ },
+ "balaeniceps_rex": {
+  "fr": [
+   "Il arrose ses œufs pour les rafraîchir.",
+   "un piroguier, en Ouganda",
+   "Gris-bleu, haut comme un enfant de huit ans",
+   "Il n'a pas bougé pendant une heure",
+   "Il claquait comme une mitraillette",
+   "On raconte que, dans le nid, l'aîné élimine souvent le plus jeune.",
+   "v",
+   "Une bouche énorme, avec un crochet au bout",
+   ""
+  ],
+  "en": [
+   "It pours water on its eggs to cool them.",
+   "a canoeist, in Uganda",
+   "Blue-grey, as tall as an eight-year-old child",
+   "It did not move for an hour",
+   "It clattered like a machine gun",
+   "They say that in the nest, the elder often gets rid of the younger.",
+   "v",
+   "A huge mouth with a hook at the tip",
+   ""
+  ]
+ },
+ "myxine_glutinosa": {
+  "fr": [
+   "Il a un crâne, mais pas de vraie colonne vertébrale.",
+   "un pêcheur, au large de l'Écosse",
+   "Un corps d'anguille, rosé",
+   "Pas de mâchoires, et des yeux presque invisibles",
+   "Il mangeait une baleine morte, de l'intérieur",
+   "On raconte qu'il fait un nœud avec son propre corps.",
+   "v",
+   "En une seconde, mon seau était plein de glu",
+   ""
+  ],
+  "en": [
+   "It has a skull, but no true backbone.",
+   "a fisherman, off Scotland",
+   "An eel-like body, pinkish",
+   "No jaws, and eyes you can hardly see",
+   "It was eating a dead whale from the inside",
+   "They say it ties itself in a knot.",
+   "v",
+   "In one second, my bucket was full of slime",
+   ""
+  ]
+ },
+ "cymothoa_exigua": {
+  "fr": [
+   "Il naît mâle et peut devenir femelle.",
+   "une poissonnière, au Guatemala",
+   "Blanc, long comme le bout de mon doigt",
+   "Un corps en anneaux, comme un cloporte",
+   "Sept paires de pattes à crochets",
+   "On raconte qu'il mange un organe de son hôte, puis qu'il le remplace.",
+   "v",
+   "Quand j'ai ouvert la bouche du poisson, il me regardait",
+   ""
+  ],
+  "en": [
+   "It is born male and can become female.",
+   "a fishmonger, in Guatemala",
+   "White, as long as my fingertip",
+   "A body in rings, like a woodlouse",
+   "Seven pairs of hooked legs",
+   "They say it devours one of its host's organs, then takes its place.",
+   "v",
+   "When I opened the fish's mouth, it was looking at me",
+   ""
+  ]
+ },
+ "moloch_horridus": {
+  "fr": [
+   "Il boit avec sa peau.",
+   "un géologue, dans un désert d'Australie",
+   "Long comme ma main, ocre et brun",
+   "Il marchait par à-coups, comme un jouet mécanique",
+   "Il mangeait des fourmis, une par une",
+   "On raconte qu'il a une fausse tête, qu'il montre à ses ennemis.",
+   "v",
+   "Couvert d'épines, de la tête à la queue",
+   ""
+  ],
+  "en": [
+   "It drinks through its skin.",
+   "a geologist, in an Australian desert",
+   "As long as my hand, ochre and brown",
+   "It walked in jerks, like a wind-up toy",
+   "It ate ants one by one",
+   "They say it has a false head, which it shows to its enemies.",
+   "v",
+   "Covered in spines from head to tail",
+   ""
+  ]
+ },
+ "somniosus_microcephalus": {
+  "fr": [
+   "Sa chair est toxique quand elle est fraîche.",
+   "un trappeur, sur la banquise, tout au nord",
+   "Énorme et gris, comme un cigare",
+   "Il nageait plus lentement que je ne marche",
+   "De toutes petites nageoires",
+   "On raconte que certains nagent depuis plus de deux cent cinquante ans.",
+   "v",
+   "Une petite bête blanche accrochée à son œil",
+   ""
+  ],
+  "en": [
+   "Its flesh is toxic when fresh.",
+   "a trapper, on the sea ice, far in the north",
+   "Huge and grey, like a cigar",
+   "It swam more slowly than I walk",
+   "Very small fins",
+   "They say some have been swimming for more than two hundred and fifty years.",
+   "v",
+   "A little white creature hanging from its eye",
+   ""
+  ]
+ },
+ "mellivora_capensis": {
+  "fr": [
+   "Sa peau est si lâche qu'il peut se retourner dedans.",
+   "une apicultrice, au Botswana",
+   "Bas sur pattes, toujours pressé",
+   "Le ventre noir, le dos argenté",
+   "Il a défoncé ma ruche et les piqûres ne le gênaient pas",
+   "On raconte qu'il se réveille après une morsure de vipère et finit son repas.",
+   "v",
+   "Un lion l'a vu et a changé de chemin",
+   ""
+  ],
+  "en": [
+   "Its skin is so loose that it can turn around inside it.",
+   "a beekeeper, in Botswana",
+   "Low to the ground, always in a hurry",
+   "A black belly, a silver back",
+   "It smashed my hive and the stings did not bother it",
+   "They say it wakes up after a viper bite and finishes its meal.",
+   "v",
+   "A lion saw it and took another path",
+   ""
+  ]
+ },
+ "uroplatus_leaftail": {
+  "fr": [
+   "Des franges de peau effacent son ombre contre l'écorce.",
+   "un guide de nuit, à Madagascar",
+   "Le corps tout plat, couleur d'écorce",
+   "D'énormes yeux sans paupières",
+   "Il s'est léché l'œil",
+   "On raconte que, si on le dérange, il ouvre une gueule rouge vif et il crie.",
+   "v",
+   "J'ai failli poser la main dessus sans le voir",
+   ""
+  ],
+  "en": [
+   "Fringes of skin erase its shadow against the bark.",
+   "a night guide, in Madagascar",
+   "A flat body, the colour of bark",
+   "Huge eyes with no eyelids",
+   "It licked its own eye",
+   "They say that if you disturb it, it opens a bright red mouth and screams.",
+   "v",
+   "I almost put my hand on it without seeing it",
+   ""
+  ]
+ },
+ "casuarius_casuarius": {
+  "fr": [
+   "C'est le père qui couve et élève les petits, tout seul.",
+   "une missionnaire, en Papouasie-Nouvelle-Guinée",
+   "Aussi grand que moi, avec des plumes comme du crin",
+   "Un cou bleu et rouge",
+   "Il a sauté par-dessus un tronc plus haut que ma taille",
+   "On raconte qu'un seul coup de patte peut tuer un homme.",
+   "v",
+   "À chaque pied, une griffe longue comme un couteau",
+   "C'est arrivé deux fois : en Australie en 1926, et en Floride en 2019."
+  ],
+  "en": [
+   "The father hatches and raises the young, all alone.",
+   "a missionary, in Papua New Guinea",
+   "As tall as I am, with feathers like coarse hair",
+   "A blue and red neck",
+   "It jumped over a trunk higher than my waist",
+   "They say a single kick can kill a man.",
+   "v",
+   "On each foot, a claw as long as a knife",
+   "It has happened twice: in Australia in 1926, and in Florida in 2019."
+  ]
+ },
+ "glaucus_atlanticus": {
+  "fr": [
+   "Il avale une bulle d'air pour flotter.",
+   "un skipper, au large du Mozambique",
+   "Trois centimètres, couleur argent",
+   "Il flottait sur le dos, à la surface",
+   "Des bouquets de petits doigts de chaque côté du corps",
+   "On raconte qu'il vole les armes de ses proies pour s'en servir.",
+   "v",
+   "Il mangeait une bête venimeuse, et c'est lui qui m'a piqué",
+   ""
+  ],
+  "en": [
+   "It swallows an air bubble to stay afloat.",
+   "a skipper, off Mozambique",
+   "Three centimetres long, silver",
+   "It floated on its back, at the surface",
+   "Clusters of little fingers on each side of its body",
+   "They say it steals its prey's weapons and uses them.",
+   "v",
+   "It was eating a venomous creature, and it was the one that stung me",
+   ""
+  ]
+ },
+ "myrmecobius_fasciatus": {
+  "fr": [
+   "Sa langue est presque aussi longue que la moitié de son corps.",
+   "une ornithologue, dans l'ouest de l'Australie",
+   "Grand comme un écureuil",
+   "Une bande noire sur l'œil",
+   "Le dos roux, rayé de blanc",
+   "On raconte qu'il mange vingt mille insectes par jour.",
+   "v",
+   "Il fouillait un tronc creux avec une langue interminable",
+   ""
+  ],
+  "en": [
+   "Its tongue is almost half as long as its body.",
+   "an ornithologist, in Western Australia",
+   "As big as a squirrel",
+   "A black stripe across the eye",
+   "A reddish back with white stripes",
+   "They say it eats twenty thousand insects a day.",
+   "v",
+   "It searched a hollow log with an endless tongue",
+   ""
+  ]
+ },
+ "cryptoprocta_ferox": {
+  "fr": [
+   "Pendant quelque temps, les jeunes femelles ressemblent à des mâles.",
+   "un charbonnier, à Madagascar",
+   "Un corps souple, brun-roux",
+   "On dirait un petit puma",
+   "Une queue aussi longue que lui",
+   "On raconte qu'il descend des arbres la tête la première.",
+   "v",
+   "Il poursuivait un lémurien de branche en branche",
+   ""
+  ],
+  "en": [
+   "For a while, young females look like males.",
+   "a charcoal maker, in Madagascar",
+   "A supple, reddish-brown body",
+   "It looks like a small puma",
+   "A tail as long as its body",
+   "They say it climbs down trees head first.",
+   "v",
+   "It chased a lemur from branch to branch",
+   ""
+  ]
+ },
+ "pseudoryx_nghetinhensis": {
+  "fr": [
+   "Sur chaque joue, il a une glande cachée sous un clapet. Il l'ouvre pour laisser son odeur.",
+   "un chasseur, dans les montagnes du Laos",
+   "Grand comme un petit cerf, brun sombre",
+   "Des marques blanches sur le visage",
+   "Il s'est éloigné le long d'un ruisseau, entre les arbres",
+   "On raconte que presque aucun savant ne l'a vu vivant dans la nature.",
+   "v",
+   "Deux longues cornes droites : de profil, on n'en voit qu'une",
+   ""
+  ],
+  "en": [
+   "On each cheek, it has a gland hidden under a flap. It opens it to leave its scent.",
+   "a hunter, in the mountains of Laos",
+   "As big as a small deer, dark brown",
+   "White marks on its face",
+   "It slipped away along a stream, between the trees",
+   "They say hardly any scientist has ever seen it alive in the wild.",
+   "v",
+   "Two long straight horns: from the side, you see only one",
+   ""
+  ]
+ },
+ "chlamyphorus_truncatus": {
+  "fr": [
+   "Sa cuirasse ne tient à son dos que par une fine membrane.",
+   "une ouvrière agricole, en Argentine",
+   "Il tient dans ma main",
+   "Une fourrure blanche et soyeuse",
+   "Une petite cuirasse posée dessus, comme un manteau",
+   "On raconte qu'il nage dans le sable.",
+   "v",
+   "Des griffes énormes, et le derrière coupé tout droit",
+   ""
+  ],
+  "en": [
+   "Its armour is attached to its back only by a thin membrane.",
+   "a farm worker, in Argentina",
+   "It fits in my hand",
+   "Silky white fur",
+   "A little suit of armour laid on top, like a coat",
+   "They say it swims through sand.",
+   "v",
+   "Huge claws, and a rear end cut off flat",
+   ""
+  ]
+ },
+ "vombatus_ursinus": {
+  "fr": [
+   "Sa poche s'ouvre vers l'arrière, pour ne pas se remplir de terre.",
+   "une fermière, dans le sud de l'Australie",
+   "Trapu, comme un tonneau à pattes",
+   "Des dents de rongeur",
+   "Un terrier si long que mon chien n'en a pas trouvé le bout",
+   "On raconte que ses crottes ont la forme de cubes.",
+   "v",
+   "Il a bouché l'entrée avec son derrière",
+   ""
+  ],
+  "en": [
+   "Its pouch opens backwards, so it does not fill with soil.",
+   "a farmer, in southern Australia",
+   "Stocky, like a barrel on legs",
+   "A rodent's teeth",
+   "A burrow so long that my dog never found the end",
+   "They say its droppings are shaped like cubes.",
+   "v",
+   "It blocked the entrance with its behind",
+   ""
+  ]
+ },
+ "enhydra_lutris": {
+  "fr": [
+   "Un pli de peau sous le bras lui sert de poche.",
+   "un pêcheur de crabes, en Alaska",
+   "Une fourrure si épaisse que l'eau n'y entre pas",
+   "Des pattes arrière palmées",
+   "Il dormait sur le dos, enroulé dans les algues",
+   "On raconte qu'ils se tiennent par la patte pour ne pas dériver en dormant.",
+   "v",
+   "Il cassait un coquillage sur son ventre, avec une pierre",
+   ""
+  ],
+  "en": [
+   "A fold of skin under its arm serves as a pocket.",
+   "a crab fisherman, in Alaska",
+   "Fur so thick that water cannot get in",
+   "Webbed hind feet",
+   "It slept on its back, wrapped in kelp",
+   "They say they hold paws so as not to drift apart while sleeping.",
+   "v",
+   "It cracked a shell on its belly with a stone",
+   ""
+  ]
+ },
+ "hippopotamus_amphibius": {
+  "fr": [
+   "Il fabrique sa propre crème solaire.",
+   "une lavandière, au bord d'un lac de Tanzanie",
+   "Un corps en tonneau, la peau presque nue",
+   "Il marchait au fond de l'eau",
+   "Seuls les yeux, les oreilles et les narines dépassaient",
+   "On raconte qu'il transpire du sang.",
+   "d",
+   "Une gueule qui s'ouvre aussi large que mes deux bras",
+   "Ce liquide rouge n'est ni du sang ni de la sueur. Il protège sa peau du soleil et des microbes."
+  ],
+  "en": [
+   "It makes its own sunscreen.",
+   "a washerwoman, by a lake in Tanzania",
+   "A barrel-shaped body, almost bare skin",
+   "It walked along the bottom",
+   "Only its eyes, ears and nostrils showed above the water",
+   "They say it sweats blood.",
+   "d",
+   "A mouth that opens as wide as my outstretched arms",
+   "That red liquid is neither blood nor sweat. It protects its skin from the sun and from germs."
+  ]
+ },
+ "limosa_lapponica": {
+  "fr": [
+   "Avant un long voyage, ses organes digestifs rétrécissent pour faire de la place.",
+   "une météorologue, en Alaska",
+   "Gros comme un pigeon, sur de longues pattes",
+   "Un long bec un peu retroussé",
+   "Il se gavait de vers dans la vase",
+   "On raconte qu'il vole onze jours d'affilée, sans manger ni se poser.",
+   "v",
+   "Un soir de vent, tout le groupe est parti vers le sud, droit sur l'océan",
+   ""
+  ],
+  "en": [
+   "Before a long journey, its digestive organs shrink to make room.",
+   "a weather observer, in Alaska",
+   "As big as a pigeon, on long legs",
+   "A long, slightly upturned bill",
+   "It stuffed itself with worms in the mud",
+   "They say it flies eleven days in a row without eating or landing.",
+   "v",
+   "One windy evening, the whole flock left for the south, straight over the ocean",
+   ""
+  ]
+ },
+ "opisthocomus_hoazin": {
+  "fr": [
+   "Il digère les feuilles comme une vache.",
+   "une batelière, en Amazonie",
+   "Gros comme un faisan, une crête en bataille",
+   "Une face bleue et un œil rouge",
+   "Il volait très mal",
+   "On raconte que ses petits ont des griffes au bout des ailes.",
+   "v",
+   "Il sentait le fumier",
+   ""
+  ],
+  "en": [
+   "It digests leaves the way a cow does.",
+   "a boatwoman, in the Amazon",
+   "As big as a pheasant, with a messy crest",
+   "A blue face and a red eye",
+   "It flew very badly",
+   "They say its chicks have claws on their wings.",
+   "v",
+   "It smelled of manure",
+   ""
+  ]
+ },
+ "ptilonorhynchus_violaceus": {
+  "fr": [
+   "Le mâle met environ sept ans à prendre sa vraie couleur.",
+   "une institutrice, dans l'est de l'Australie",
+   "Gros comme un petit corbeau, noir aux reflets bleus",
+   "Un œil violet",
+   "Il a construit une allée avec des brindilles",
+   "On raconte qu'il collectionne tout ce qui est bleu.",
+   "v",
+   "Devant, il avait rangé mes pinces à linge bleues",
+   ""
+  ],
+  "en": [
+   "The male takes about seven years to get his true colour.",
+   "a schoolteacher, in eastern Australia",
+   "As big as a small crow, black with a blue sheen",
+   "A violet eye",
+   "It built an avenue out of twigs",
+   "They say it collects everything that is blue.",
+   "v",
+   "In front of it, he had laid out my blue clothes pegs",
+   ""
+  ]
+ },
+ "indicator_indicator": {
+  "fr": [
+   "Il digère la cire, ce que presque aucun animal ne sait faire.",
+   "un chercheur de miel, en Zambie",
+   "Petit, brun-gris, le bec rose",
+   "Il criait pour que je le suive",
+   "Il volait d'arbre en arbre et il m'attendait",
+   "On raconte qu'il conduit les hommes jusqu'au miel.",
+   "v",
+   "Quand j'ai ouvert la ruche, il a mangé la cire",
+   ""
+  ],
+  "en": [
+   "It digests wax, which almost no other animal can do.",
+   "a honey hunter, in Zambia",
+   "Small, grey-brown, with a pink bill",
+   "It called so that I would follow",
+   "It flew from tree to tree and waited for me",
+   "They say it leads people to honey.",
+   "v",
+   "When I opened the hive, it ate the wax",
+   ""
+  ]
+ },
+ "toxotes_jaculatrix": {
+  "fr": [
+   "Une rainure dans son palais lui sert de canon.",
+   "un photographe, dans une mangrove de Singapour",
+   "Long comme ma main, argenté, avec des taches noires",
+   "Les yeux tournés vers le haut",
+   "Il nageait juste sous la surface",
+   "On raconte qu'il touche sa cible à deux mètres, sans se tromper.",
+   "v",
+   "Il a craché un jet d'eau et une mouche est tombée",
+   ""
+  ],
+  "en": [
+   "A groove in the roof of its mouth works like a gun barrel.",
+   "a photographer, in a mangrove in Singapore",
+   "As long as my hand, silver with black patches",
+   "Eyes that look upwards",
+   "It swam just below the surface",
+   "They say it hits its target from two metres away.",
+   "v",
+   "It spat a jet of water and a fly fell",
+   ""
+  ]
+ },
+ "macropinna_microstoma": {
+  "fr": [
+   "Ses yeux sont à l'intérieur de son crâne.",
+   "une vidéaste, devant les images d'un robot, en Californie",
+   "Long comme mon doigt, noir",
+   "Il flottait sans bouger",
+   "Ce que je prenais pour ses yeux, c'étaient ses narines",
+   "On raconte qu'il regarde à travers son propre front.",
+   "v",
+   "Deux tubes verts qui pivotent sous un dôme",
+   ""
+  ],
+  "en": [
+   "Its eyes are inside its skull.",
+   "a video editor, watching a robot's footage, in California",
+   "As long as my finger, black",
+   "It floated without moving",
+   "What I took for its eyes were its nostrils",
+   "They say it looks out through its own forehead.",
+   "v",
+   "Two green tubes that swivel under a dome",
+   ""
+  ]
+ },
+ "labroides_dimidiatus": {
+  "fr": [
+   "Si le mâle disparaît, la plus grosse femelle devient mâle.",
+   "une monitrice de plongée, en Australie",
+   "Fin comme un crayon, long comme mon doigt",
+   "Bleu clair, avec une bande noire du nez à la queue",
+   "Il dansait devant des poissons bien plus gros que lui",
+   "On raconte qu'il se reconnaît dans un miroir.",
+   "v",
+   "Il est entré dans la bouche d'un mérou, puis il en est ressorti",
+   ""
+  ],
+  "en": [
+   "If the male disappears, the biggest female becomes male.",
+   "a diving instructor, in Australia",
+   "Thin as a pencil, as long as my finger",
+   "Light blue with a black stripe from nose to tail",
+   "It danced in front of much bigger fish",
+   "They say it recognises itself in a mirror.",
+   "v",
+   "It went into a grouper's mouth, then came out again",
+   ""
+  ]
+ },
+ "sepia_officinalis": {
+  "fr": [
+   "Il a trois cœurs, et son sang est bleu-vert.",
+   "une apnéiste, près de Toulon",
+   "Un corps ovale, bordé d'une nageoire qui ondule",
+   "Il a pris la couleur du sable, puis celle des algues",
+   "Des pupilles en forme de vague",
+   "On raconte qu'il hypnotise ses proies avec des rayures qui défilent sur sa peau.",
+   "v",
+   "Il a lâché un nuage d'encre brune",
+   ""
+  ],
+  "en": [
+   "It has three hearts, and its blood is blue-green.",
+   "a freediver, near Toulon",
+   "An oval body, edged with a rippling fin",
+   "It took the colour of the sand, then of the seaweed",
+   "Wave-shaped pupils",
+   "They say it hypnotises its prey with stripes moving across its skin.",
+   "v",
+   "It released a cloud of brown ink",
+   ""
+  ]
+ },
+ "pipa_pipa": {
+  "fr": [
+   "Il n'a pas de langue.",
+   "un médecin, au bord d'une mare d'Amazonie",
+   "Plat comme une feuille morte",
+   "Une tête en triangle, de tout petits yeux",
+   "Des doigts terminés par de petites étoiles",
+   "On raconte que ses petits sortent de son dos.",
+   "v",
+   "Son dos était plein de trous, et quelque chose bougeait dedans",
+   ""
+  ],
+  "en": [
+   "It has no tongue.",
+   "a doctor, by a pond in the Amazon",
+   "Flat as a dead leaf",
+   "A triangular head, very small eyes",
+   "Fingers ending in little stars",
+   "They say its young come out of its back.",
+   "v",
+   "Its back was full of holes, and something was moving inside",
+   ""
+  ]
+ },
+ "basiliscus_plumifrons": {
+  "fr": [
+   "Ses longs orteils ont des franges qui s'ouvrent au contact de l'eau.",
+   "un guide de rivière, au Costa Rica",
+   "Couleur de feuille fraîche",
+   "Des crêtes sur le crâne, le dos et la queue",
+   "De longs orteils à l'arrière",
+   "On raconte qu'il marche sur l'eau.",
+   "v",
+   "Il a traversé la rivière en courant, debout sur deux pattes",
+   ""
+  ],
+  "en": [
+   "Its long toes have fringes that open on contact with water.",
+   "a river guide, in Costa Rica",
+   "The colour of a fresh leaf",
+   "Crests on its skull, back and tail",
+   "Long hind toes",
+   "They say it walks on water.",
+   "v",
+   "It ran across the river, upright on two legs",
+   ""
+  ]
+ },
+ "atta_cephalotes": {
+  "fr": [
+   "Ses mâchoires vibrent pour mieux couper.",
+   "une cuisinière, dans un camp d'Amazonie",
+   "Brun-roux, couvert d'épines",
+   "Certains étaient minuscules, d'autres gros comme mon ongle",
+   "Ils marchaient en file, chacun avec un morceau de feuille au-dessus de la tête",
+   "On raconte qu'ils étaient fermiers des millions d'années avant les hommes.",
+   "v",
+   "Ils ne mangeaient pas ces feuilles : ils les rangeaient sous terre",
+   ""
+  ],
+  "en": [
+   "Its jaws vibrate to cut better.",
+   "a cook, in a camp in the Amazon",
+   "Reddish brown, covered in spines",
+   "Some were tiny, others as big as my fingernail",
+   "They marched in line, each holding a piece of leaf above its head",
+   "They say they were farmers millions of years before humans.",
+   "v",
+   "They did not eat those leaves: they stored them underground",
+   ""
+  ]
+ },
+ "danaus_plexippus": {
+  "fr": [
+   "Sa boussole est dans ses antennes.",
+   "un guide de montagne, au Mexique",
+   "Moins lourd qu'un trombone",
+   "Ils étaient des millions, les branches pliaient sous leur poids",
+   "Au retour du soleil, ils se sont tous envolés",
+   "On raconte qu'il retrouve une forêt où il n'est jamais allé.",
+   "v",
+   "Des ailes orange à nervures noires",
+   ""
+  ],
+  "en": [
+   "Its compass is in its antennae.",
+   "a mountain guide, in Mexico",
+   "Lighter than a paper clip",
+   "There were millions of them, the branches bent under their weight",
+   "When the sun came back, they all took off",
+   "They say it finds its way to a forest where it has never been.",
+   "v",
+   "Orange wings with black veins",
+   ""
+  ]
+ },
+ "pharomachrus_mocinno": {
+  "fr": [
+   "Il avale de petits avocats sauvages tout entiers, puis il recrache le noyau.",
+   "une cueilleuse de café, au Guatemala",
+   "Gros comme un pigeon",
+   "Le ventre rouge vif",
+   "Un dos vert qui change avec la lumière",
+   "On raconte que des rois mayas portaient ses plumes sur la tête.",
+   "v",
+   "Deux plumes bien plus longues que lui flottaient derrière",
+   ""
+  ],
+  "en": [
+   "It swallows small wild avocados whole, then spits out the pit.",
+   "a coffee picker, in Guatemala",
+   "As big as a pigeon",
+   "A bright red belly",
+   "A green back that shifts with the light",
+   "They say Maya kings wore its feathers on their heads.",
+   "v",
+   "Two feathers much longer than its body floated behind it",
+   ""
+  ]
+ },
+ "phocoena_sinus": {
+  "fr": [
+   "Il ne vit que dans un seul golfe au monde.",
+   "un patrouilleur, dans le nord-ouest du Mexique",
+   "Gris, plus petit que moi",
+   "Un souffle bref, puis plus rien",
+   "Un rond noir autour de l'œil",
+   "On raconte qu'il n'en reste qu'une dizaine sur Terre.",
+   "v",
+   "Des lèvres noires, comme un sourire",
+   ""
+  ],
+  "en": [
+   "It lives in a single gulf in the whole world.",
+   "a patrol officer, in north-western Mexico",
+   "Grey, smaller than I am",
+   "A short breath, then nothing",
+   "A black ring around the eye",
+   "They say only about ten are left on Earth.",
+   "v",
+   "Black lips, like a smile",
+   ""
+  ]
+ },
+ "vultur_gryphus": {
+  "fr": [
+   "Il n'a pas d'organe pour chanter : il siffle et il grogne.",
+   "une astronome, au Chili",
+   "Noir, avec un col de duvet blanc",
+   "Une tête toute nue",
+   "Il planait sans un seul battement d'ailes",
+   "On raconte qu'il peut faire cent soixante-dix kilomètres sans battre des ailes.",
+   "v",
+   "Les ailes ouvertes, il est presque deux fois plus large que je ne suis grande",
+   ""
+  ],
+  "en": [
+   "It has no organ for singing: it hisses and grunts.",
+   "an astronomer, in Chile",
+   "Black, with a collar of white down",
+   "A completely bare head",
+   "It soared without a single wingbeat",
+   "They say it can cover a hundred and seventy kilometres without flapping.",
+   "v",
+   "With its wings open, it is almost twice as wide as I am tall",
+   ""
+  ]
+ },
+ "panthera_onca": {
+  "fr": [
+   "Il tue en mordant à travers le crâne.",
+   "un récolteur de caoutchouc, en Amazonie",
+   "Trapu, la tête large",
+   "Il a traversé le fleuve à la nage",
+   "Un cri rauque, comme un bruit de scie",
+   "On raconte qu'il va chercher les caïmans jusque dans l'eau.",
+   "v",
+   "Des taches en forme de rosace, avec un point au milieu",
+   ""
+  ],
+  "en": [
+   "It kills by biting through the skull.",
+   "a rubber tapper, in the Amazon",
+   "Stocky, with a broad head",
+   "It swam across the river",
+   "A hoarse call, like a saw",
+   "They say it hunts caimans in the water.",
+   "v",
+   "Rosette-shaped spots with a dot in the middle",
+   ""
+  ]
+ },
+ "phyllobates_terribilis": {
+  "fr": [
+   "Sa toxine vient de ce qu'il mange : en captivité, il devient inoffensif.",
+   "un porteur d'eau, dans une forêt de Colombie",
+   "Pas plus long que mon pouce",
+   "Il se promenait en plein jour, sans se cacher",
+   "Jaune vif, des pieds à la tête",
+   "On raconte que des chasseurs frottaient leurs flèches sur son dos.",
+   "v",
+   "Mon guide m'a interdit de le toucher, même du bout du doigt",
+   ""
+  ],
+  "en": [
+   "Its toxin comes from its food: in captivity, it becomes harmless.",
+   "a water carrier, in a forest in Colombia",
+   "No longer than my thumb",
+   "It strolled about in daylight without hiding",
+   "Bright yellow from head to toe",
+   "They say hunters rubbed their darts on its back.",
+   "v",
+   "My guide forbade me to touch it, even with a fingertip",
+   ""
+  ]
+ },
+ "eunectes_murinus": {
+  "fr": [
+   "Il garde deux petits éperons, restes de ses pattes.",
+   "un éleveur, dans un marais d'Amazonie",
+   "Une peau olive à grandes taches noires",
+   "Seuls les yeux et les narines sortaient de l'eau",
+   "Plus lourd que moi",
+   "On raconte que la femelle est bien plus grosse que le mâle.",
+   "v",
+   "Il serrait un gros rongeur, jusqu'à ce qu'il ne bouge plus",
+   ""
+  ],
+  "en": [
+   "It still has two little spurs, the remains of legs.",
+   "a rancher, in a swamp in the Amazon",
+   "Olive skin with big black patches",
+   "Only its eyes and nostrils were out of the water",
+   "Heavier than I am",
+   "They say the female is far bigger than the male.",
+   "v",
+   "It squeezed a big rodent until it stopped moving",
+   ""
+  ]
+ },
+ "ramphastos_toco": {
+  "fr": [
+   "Pour dormir, il se plie en boule et rabat sa queue sur son dos.",
+   "une peintre, au Brésil",
+   "Noir, avec un plastron blanc",
+   "De la peau orange autour de l'œil",
+   "Il lançait les fruits en l'air pour les avaler",
+   "On raconte que son bec géant est rempli de mousse.",
+   "v",
+   "Un énorme bec orange, avec le bout noir",
+   "Une mousse très légère, tenue par de fines baguettes d'os."
+  ],
+  "en": [
+   "To sleep, it curls into a ball and folds its tail over its back.",
+   "a painter, in Brazil",
+   "Black, with a white bib",
+   "Orange skin around the eye",
+   "It tossed fruit in the air to swallow it",
+   "They say its giant bill is filled with foam.",
+   "v",
+   "A huge orange bill with a black tip",
+   "A very light foam, held up by thin rods of bone."
+  ]
+ },
+ "mellisuga_helenae": {
+  "fr": [
+   "Son cœur bat plus de mille fois par minute.",
+   "une rouleuse de cigares, à Cuba",
+   "Long comme mon pouce",
+   "J'ai cru que c'était un gros bourdon",
+   "Il volait sur place, et même à reculons",
+   "On raconte qu'il pèse moins lourd qu'une pièce de monnaie.",
+   "v",
+   "Il buvait une fleur avec un bec fin comme une aiguille",
+   ""
+  ],
+  "en": [
+   "Its heart beats more than a thousand times a minute.",
+   "a cigar roller, in Cuba",
+   "As long as my thumb",
+   "I thought it was a big bumblebee",
+   "It hovered on the spot, and even flew backwards",
+   "They say it weighs less than a coin.",
+   "v",
+   "It drank from a flower with a needle-thin bill",
+   ""
+  ]
+ },
+ "aptenodytes_forsteri": {
+  "fr": [
+   "Ses os sont pleins, ce qui l'aide à plonger.",
+   "une cuisinière, dans une station de l'Antarctique",
+   "Haut comme un enfant de six ans",
+   "Le dos noir, le ventre blanc",
+   "Ils étaient des milliers, serrés les uns contre les autres",
+   "On raconte que le père reste deux mois sans manger, un œuf posé sur les pieds.",
+   "v",
+   "Un peu de jaune d'or sur les joues",
+   ""
+  ],
+  "en": [
+   "Its bones are solid, which helps it dive.",
+   "a cook, at a station in Antarctica",
+   "As tall as a six-year-old child",
+   "A black back, a white belly",
+   "There were thousands of them, huddled together",
+   "They say the father goes two months without eating, with an egg on his feet.",
+   "v",
+   "A touch of golden yellow on the cheeks",
+   ""
+  ]
+ },
+ "rangifer_tarandus": {
+  "fr": [
+   "Ses yeux changent de couleur : dorés l'été, bleus l'hiver.",
+   "une skieuse, en Laponie",
+   "De larges sabots qui ne s'enfoncent pas dans la neige",
+   "Un nez tout couvert de poils",
+   "Il grattait la neige pour manger du lichen",
+   "On raconte que les femelles portent des bois, elles aussi.",
+   "v",
+   "De grands bois, et des pattes qui claquent à chaque pas",
+   ""
+  ],
+  "en": [
+   "Its eyes change colour: gold in summer, blue in winter.",
+   "a skier, in Lapland",
+   "Wide hooves that do not sink into the snow",
+   "A nose completely covered in fur",
+   "It scraped the snow to eat lichen",
+   "They say the females grow antlers too.",
+   "v",
+   "Big antlers, and legs that click with every step",
+   ""
+  ]
+ },
+ "thaumoctopus_mimicus": {
+  "fr": [
+   "Son corps n'est pas plus gros qu'un doigt, mais ses bras sont plusieurs fois plus longs.",
+   "un instructeur de plongée, en Indonésie",
+   "Rayé de brun et de blanc",
+   "Il vivait dans un trou, sur un fond de sable nu",
+   "J'ai cru voir un serpent, puis un poisson plat",
+   "On raconte qu'il se déguise en serpent, en sole ou en poisson-lion.",
+   "v",
+   "Ses huit bras étaient repliés : il jouait la comédie",
+   ""
+  ],
+  "en": [
+   "Its body is no bigger than a finger, but its arms are several times longer.",
+   "a diving teacher, in Indonesia",
+   "Striped brown and white",
+   "It lived in a hole on a bare sandy bottom",
+   "I thought I saw a snake, then a flatfish",
+   "They say it disguises itself as a snake, a sole or a lionfish.",
+   "v",
+   "Its eight arms were folded: it was play-acting",
+   ""
+  ]
+ },
+ "hapalochlaena_maculosa": {
+  "fr": [
+   "Son venin n'a pas d'antidote.",
+   "un sauveteur, sur une plage de Sydney",
+   "Pas plus gros qu'une balle de golf",
+   "Beige, caché dans un coquillage vide",
+   "Huit petits bras",
+   "On raconte qu'il tient dans la main et qu'il peut tuer plusieurs hommes.",
+   "v",
+   "Quand je l'ai dérangé, des cercles électriques se sont allumés partout sur lui",
+   ""
+  ],
+  "en": [
+   "There is no antidote to its venom.",
+   "a lifeguard, on a beach in Sydney",
+   "No bigger than a golf ball",
+   "Beige, hidden in an empty shell",
+   "Eight little arms",
+   "They say it fits in your hand and can kill several people.",
+   "v",
+   "When I disturbed it, electric circles lit up all over it",
+   ""
+  ]
+ },
+ "dermochelys_coriacea": {
+  "fr": [
+   "Sa gorge est tapissée de longues épines, pour retenir ses proies.",
+   "une skippeuse, au milieu de l'Atlantique",
+   "Long comme un canapé",
+   "Une peau noire et souple, à la place d'une carapace",
+   "Sept crêtes le long du dos",
+   "On raconte qu'il plonge à plus de mille mètres.",
+   "v",
+   "Il mangeait des méduses, l'une après l'autre",
+   ""
+  ],
+  "en": [
+   "Its throat is lined with long spines to hold its prey.",
+   "a skipper, in the middle of the Atlantic",
+   "As long as a sofa",
+   "Soft black skin instead of a hard shell",
+   "Seven ridges along its back",
+   "They say it dives more than a thousand metres down.",
+   "v",
+   "It ate jellyfish, one after another",
+   ""
+  ]
+ },
+ "rhincodon_typus": {
+  "fr": [
+   "Ses yeux sont couverts de minuscules dents.",
+   "un pêcheur de thon, aux Maldives",
+   "Plus long que mon bateau",
+   "Une bouche immense, mais des dents minuscules",
+   "Il filtrait l'eau, tout près de la surface",
+   "On raconte que ses taches sont uniques, comme tes empreintes digitales.",
+   "v",
+   "Un dos gris semé de points blancs",
+   ""
+  ],
+  "en": [
+   "Its eyes are covered in tiny teeth.",
+   "a tuna fisherman, in the Maldives",
+   "Longer than my boat",
+   "A huge mouth, but minute teeth",
+   "It filtered the water, close to the surface",
+   "They say its spots are unique, like your fingerprints.",
+   "v",
+   "A grey back dotted with white",
+   ""
+  ]
+ },
+ "andrias_japonicus": {
+  "fr": [
+   "Il respire par la peau.",
+   "un moine, au bord d'une rivière, près de Kyoto",
+   "Long comme un enfant, brun et marbré",
+   "Une tête plate, des yeux minuscules",
+   "Une peau toute plissée sur les côtés",
+   "On raconte qu'il survit même coupé en deux.",
+   "d",
+   "Caché sous un rocher, il a aspiré un poisson d'un coup",
+   "C'est son vieux surnom japonais qui le raconte. Il guérit bien, mais il n'y survivrait pas."
+  ],
+  "en": [
+   "It breathes through its skin.",
+   "a monk, by a river, near Kyoto",
+   "As long as a child, brown and marbled",
+   "A flat head, tiny eyes",
+   "Skin folded all along its sides",
+   "They say it survives even when cut in half.",
+   "d",
+   "Hidden under a rock, it sucked in a fish in one gulp",
+   "That is what its old Japanese nickname says. It heals well, but it would not survive."
+  ]
+ },
+ "carlito_syrichta": {
+  "fr": [
+   "Ses yeux ne peuvent pas bouger. Il doit tourner toute la tête.",
+   "un chauffeur de bus, sur l'île de Bohol",
+   "Il tient dans ma main",
+   "De longs doigts avec des coussinets au bout",
+   "Il a tourné la tête presque à l'envers pour me regarder",
+   "On raconte qu'il parle avec des sons trop aigus pour toi.",
+   "v",
+   "Des yeux énormes, comme deux billes",
+   ""
+  ],
+  "en": [
+   "Its eyes cannot move. It has to turn its whole head.",
+   "a bus driver, on the island of Bohol",
+   "It fits in my hand",
+   "Long fingers with pads at the tips",
+   "It turned its head almost backwards to look at me",
+   "They say it speaks in sounds too high for you to hear.",
+   "v",
+   "Enormous eyes, like two marbles",
+   ""
+  ]
+ },
+ "macrotermes_bellicosus": {
+  "fr": [
+   "La reine pond des milliers d'œufs par jour.",
+   "un architecte, au Bénin",
+   "Pâle, mou, quelques millimètres",
+   "Il était aveugle et suivait les autres à la trace",
+   "Sa reine est grosse comme un doigt",
+   "On raconte que sa maison respire.",
+   "v",
+   "Leur tour était plus haute que ma maison",
+   ""
+  ],
+  "en": [
+   "The queen lays thousands of eggs a day.",
+   "an architect, in Benin",
+   "Pale, soft, a few millimetres long",
+   "It was blind and followed the others by scent",
+   "Its queen is as big as a finger",
+   "They say its house breathes.",
+   "v",
+   "Their tower was taller than my house",
+   ""
+  ]
+ },
+ "scarus_parrotfish": {
+  "fr": [
+   "Il a un deuxième jeu de dents, au fond de la gorge.",
+   "une garde-côte, sur la Grande Barrière de corail",
+   "Turquoise et rose",
+   "Des dents soudées, comme un bec",
+   "Je l'entendais croquer la pierre",
+   "On raconte que le sable blanc des plages sort de son derrière.",
+   "v",
+   "La nuit, il dormait dans une bulle de bave",
+   ""
+  ],
+  "en": [
+   "It has a second set of teeth at the back of its throat.",
+   "a coastguard, on the Great Barrier Reef",
+   "Turquoise and pink",
+   "Fused teeth, like a beak",
+   "I could hear it crunching stone",
+   "They say the white sand of the beaches comes out of its bottom.",
+   "v",
+   "At night, it slept in a bubble of slime",
+   ""
+  ]
+ },
+ "chironex_fleckeri": {
+  "fr": [
+   "Il a vingt-quatre yeux, mais pas de cerveau.",
+   "une maître-nageuse, au nord de l'Australie",
+   "Presque invisible dans l'eau",
+   "Il nageait droit devant lui, sans se laisser porter",
+   "Un corps en cube, gros comme ma tête",
+   "On raconte qu'il peut tuer un homme en quelques minutes.",
+   "v",
+   "Des dizaines de fils longs de plusieurs mètres",
+   ""
+  ],
+  "en": [
+   "It has twenty-four eyes but no brain.",
+   "a swimming instructor, in northern Australia",
+   "Almost invisible in the water",
+   "It swam straight ahead instead of drifting",
+   "A cube-shaped body, as big as my head",
+   "They say it can kill a person in a few minutes.",
+   "v",
+   "Dozens of threads several metres long",
+   ""
+  ]
+ },
+ "chrysocyon_brachyurus": {
+  "fr": [
+   "Il mange autant de fruits que de viande.",
+   "un vacher, au Brésil",
+   "Un pelage roux et de grandes oreilles",
+   "Il marchait seul dans les hautes herbes",
+   "De longues pattes noires",
+   "On raconte que la police est venue dans un zoo à cause de son odeur de cannabis.",
+   "v",
+   "On dirait un renard monté sur des échasses",
+   ""
+  ],
+  "en": [
+   "It eats as much fruit as meat.",
+   "a cowherd, in Brazil",
+   "A red coat and big ears",
+   "It walked alone in the tall grass",
+   "Long black legs",
+   "They say the police came to a zoo because it smelled of cannabis.",
+   "v",
+   "It looks like a fox on stilts",
+   ""
+  ]
+ },
+ "tapirus_terrestris": {
+  "fr": [
+   "Il a quatre doigts devant et trois derrière.",
+   "une institutrice, sur un bateau-école en Amazonie",
+   "Grand comme un petit poney, trapu",
+   "Il marchait sous l'eau, le nez en tuba",
+   "Une crinière courte et raide",
+   "On raconte qu'il plante la forêt avec ses crottes.",
+   "v",
+   "Un nez en petite trompe, qui attrape les feuilles",
+   ""
+  ],
+  "en": [
+   "It has four toes in front and three behind.",
+   "a teacher, on a school boat in the Amazon",
+   "As big as a small pony, stocky",
+   "It walked underwater, using its nose as a snorkel",
+   "A short stiff mane",
+   "They say it plants the forest with its droppings.",
+   "v",
+   "A nose like a small trunk that grabs leaves",
+   ""
+  ]
+ },
+ "hydrochoerus_hydrochaeris": {
+  "fr": [
+   "Il mange ses propres crottes pour mieux digérer l'herbe.",
+   "un batelier du Pantanal, au Brésil",
+   "Un pelage brun et rêche, pas de queue",
+   "Aussi lourd que moi",
+   "Il somnolait dans l'eau, le nez dehors",
+   "On raconte que des oiseaux viennent se percher sur lui pour manger.",
+   "v",
+   "On dirait un cochon d'Inde géant",
+   "Ils mangent les parasites de sa peau et les insectes qu'il fait lever en marchant."
+  ],
+  "en": [
+   "It eats its own droppings to get more out of the grass.",
+   "a Pantanal boatman, in Brazil",
+   "A rough brown coat, no tail",
+   "As heavy as I am",
+   "It dozed in the water with its nose out",
+   "They say birds perch on it to feed.",
+   "v",
+   "It looks like a giant guinea pig",
+   "They eat parasites on its skin and the insects it stirs up as it walks."
+  ]
+ },
+ "desmodus_rotundus": {
+  "fr": [
+   "Son nez sent la chaleur du sang sous la peau.",
+   "un éleveur de chèvres, au Brésil, la nuit",
+   "Tout petit, le nez en forme de feuille",
+   "Il marchait par terre, sur ses ailes repliées",
+   "Des dents comme des lames de rasoir",
+   "On raconte qu'il donne une partie de son repas aux voisins qui ont faim.",
+   "v",
+   "Il a léché la patte de ma chèvre, et le sang ne s'arrêtait plus de couler",
+   ""
+  ],
+  "en": [
+   "Its nose senses the heat of blood under the skin.",
+   "a goat farmer, in Brazil, at night",
+   "Very small, with a leaf-shaped nose",
+   "It walked on the ground on its folded wings",
+   "Teeth like razor blades",
+   "They say it gives part of its meal to hungry neighbours.",
+   "v",
+   "It licked my goat's leg, and the blood would not stop flowing",
+   ""
+  ]
+ },
+ "gulo_gulo": {
+  "fr": [
+   "Ses mâchoires broient des os gelés.",
+   "une éleveuse, dans le nord de la Suède",
+   "Brun foncé, une bande claire sur les flancs",
+   "Des pattes larges comme des raquettes",
+   "Il traînait une carcasse bien plus lourde que lui",
+   "On raconte qu'il ne recule pas devant un ours.",
+   "v",
+   "On dirait un petit ours, avec une queue touffue",
+   ""
+  ],
+  "en": [
+   "Its jaws crush frozen bones.",
+   "a herder, in northern Sweden",
+   "Dark brown, with a pale band along its sides",
+   "Paws as wide as snowshoes",
+   "It dragged a carcass far heavier than itself",
+   "They say it does not back down from a bear.",
+   "v",
+   "It looks like a small bear with a bushy tail",
+   ""
+  ]
+ },
+ "arctictis_binturong": {
+  "fr": [
+   "Sa queue s'accroche aux branches comme une cinquième main.",
+   "une grimpeuse d'arbres, à Bornéo",
+   "Un long poil sombre, tout ébouriffé",
+   "Des moustaches blanches et des oreilles à pinceaux",
+   "Il mangeait des figues, tout en haut de l'arbre",
+   "On raconte qu'il sent le pop-corn chaud.",
+   "v",
+   "On dirait un petit ours avec une queue de singe",
+   ""
+  ],
+  "en": [
+   "Its tail grips branches like a fifth hand.",
+   "a tree climber, in Borneo",
+   "Long dark shaggy fur",
+   "White whiskers and tufted ears",
+   "It ate figs at the very top of the tree",
+   "They say it smells of hot popcorn.",
+   "v",
+   "It looks like a small bear with a monkey's tail",
+   ""
+  ]
+ },
+ "sarcophilus_harrisii": {
+  "fr": [
+   "Il garde ses réserves de graisse dans sa queue.",
+   "un campeur, sur une grande île du sud de l'Australie",
+   "Trapu, grand comme un petit bouledogue",
+   "Une bande blanche en travers de la poitrine",
+   "Ses oreilles rougissaient quand il s'énervait",
+   "On raconte qu'une de ses maladies s'attrape par les morsures.",
+   "v",
+   "Il hurlait dans la nuit et il croquait même les os",
+   ""
+  ],
+  "en": [
+   "It stores its fat in its tail.",
+   "a camper, on a big island south of Australia",
+   "Stocky, as big as a small bulldog",
+   "A white band across its chest",
+   "Its ears turned red when it got angry",
+   "They say one of its diseases is caught through bites.",
+   "v",
+   "It screamed in the night and even crunched the bones",
+   ""
+  ]
+ },
+ "setonix_brachyurus": {
+  "fr": [
+   "Il grimpe dans les buissons pour atteindre les feuilles.",
+   "un loueur de vélos, sur une île d'Australie",
+   "Gros comme un chat, brun, les oreilles rondes",
+   "Une petite queue presque nue",
+   "Il est venu vers moi sans aucune peur",
+   "On raconte que la mère peut lâcher son petit pour échapper à un prédateur.",
+   "v",
+   "Il sautait, et il avait l'air de sourire",
+   "Le petit tombe et fait du bruit. Pendant que le prédateur va voir, la mère s'enfuit."
+  ],
+  "en": [
+   "It climbs bushes to reach the leaves.",
+   "a bike rental owner, on an Australian island",
+   "As big as a cat, brown, with round ears",
+   "A small, almost bare tail",
+   "It came up to me without any fear",
+   "They say a mother can drop her baby to escape a predator.",
+   "v",
+   "It hopped, and it seemed to smile",
+   "The baby falls and makes noise. While the predator goes to look, the mother gets away."
+  ]
+ },
+ "balaenoptera_musculus": {
+  "fr": [
+   "Son cœur pèse autant que deux hommes.",
+   "une navigatrice, au milieu de l'Atlantique sud",
+   "Un dos gris clair qui n'en finissait pas",
+   "Une nageoire minuscule, tout au bout du dos",
+   "Son souffle montait plus haut qu'une maison",
+   "On raconte qu'aucun animal connu, même un dinosaure, n'a jamais pesé plus lourd.",
+   "v",
+   "Il était plus long que deux autobus",
+   ""
+  ],
+  "en": [
+   "Its heart weighs as much as two men.",
+   "a sailor, in the middle of the South Atlantic",
+   "A light grey back that never seemed to end",
+   "A tiny fin, at the very end of its back",
+   "Its blow rose higher than a house",
+   "They say no known animal, not even a dinosaur, has ever weighed more.",
+   "v",
+   "It was longer than two buses",
+   ""
+  ]
+ },
+ "physeter_macrocephalus": {
+  "fr": [
+   "Il a le plus gros cerveau du monde.",
+   "un photographe sous-marin, au large d'Hawaï",
+   "Ils dormaient debout, à la verticale, sans bouger",
+   "Une peau ridée, couleur ardoise",
+   "Il a disparu dans le noir pendant près d'une heure",
+   "On raconte qu'il fait plus de bruit que n'importe quel autre animal.",
+   "v",
+   "Une tête carrée, qui prend un tiers du corps",
+   ""
+  ],
+  "en": [
+   "It has the biggest brain in the world.",
+   "an underwater photographer, off Hawaii",
+   "They slept upright, vertical, without moving",
+   "Wrinkled, slate-coloured skin",
+   "It vanished into the dark for almost an hour",
+   "They say it is louder than any other animal.",
+   "v",
+   "A square head that takes up a third of its body",
+   ""
+  ]
+ },
+ "suricata_suricatta": {
+  "fr": [
+   "Il ferme ses oreilles pour creuser.",
+   "un astronome amateur, dans le désert du Kalahari",
+   "Petit, mince, couleur sable",
+   "Des bandeaux noirs autour des yeux",
+   "Pendant que les autres creusaient, l'un d'eux montait la garde",
+   "On raconte que les petits vont à l'école du scorpion.",
+   "v",
+   "Au moindre bruit, toute la bande s'est dressée sur deux pattes",
+   ""
+  ],
+  "en": [
+   "It closes its ears to dig.",
+   "an amateur astronomer, in the Kalahari Desert",
+   "Small, slim, sand-coloured",
+   "Black patches around the eyes",
+   "While the others dug, one of them kept watch",
+   "They say the young go to scorpion school.",
+   "v",
+   "At the slightest sound, the whole group stood up on two legs",
+   ""
+  ]
+ },
+ "tachyglossus_aculeatus": {
+  "fr": [
+   "Il n'a pas de dents, et ses petits boivent du lait.",
+   "une artiste, dans le centre de l'Australie",
+   "Gros comme un ballon",
+   "Un museau en forme de paille",
+   "Il fouillait une fourmilière avec sa langue",
+   "On raconte que ses petits naissent dans des œufs.",
+   "v",
+   "On dirait un hérisson, mais avec une petite trompe",
+   ""
+  ],
+  "en": [
+   "It has no teeth, and its babies drink milk.",
+   "an artist, in central Australia",
+   "As big as a football",
+   "A snout shaped like a straw",
+   "It searched an ants' nest with its tongue",
+   "They say its young hatch from eggs.",
+   "v",
+   "It looks like a hedgehog, but with a long nose",
+   ""
+  ]
+ },
+ "solenodon_paradoxus": {
+  "fr": [
+   "Son nez tourne sur un petit os rond.",
+   "un instituteur, en République dominicaine, la nuit",
+   "Gros comme un rat",
+   "De longues griffes et de tout petits yeux",
+   "Il marchait en zigzag, d'un pas maladroit",
+   "On raconte que sa morsure est venimeuse.",
+   "v",
+   "Un très long nez souple, qui fouillait partout",
+   ""
+  ],
+  "en": [
+   "Its nose turns on a small round bone.",
+   "a schoolteacher, in the Dominican Republic, at night",
+   "As big as a rat",
+   "Long claws and very small eyes",
+   "It zigzagged along, walking clumsily",
+   "They say its bite is venomous.",
+   "v",
+   "A very long, flexible nose that poked everywhere",
+   ""
+  ]
+ },
+ "diomedea_exulans": {
+  "fr": [
+   "Un tendon bloque ses ailes ouvertes : planer ne le fatigue presque pas.",
+   "une navigatrice en solitaire, dans l'Atlantique sud",
+   "Blanc, le bout des ailes noir",
+   "Un gros bec rosé",
+   "Il a suivi mon bateau pendant trois jours",
+   "On raconte qu'il garde le même partenaire toute sa vie.",
+   "v",
+   "Les ailes ouvertes, il est plus large que mon voilier",
+   ""
+  ],
+  "en": [
+   "A tendon locks its wings open: gliding hardly tires it.",
+   "a solo sailor, in the South Atlantic",
+   "White, with black wingtips",
+   "A big pinkish bill",
+   "It followed my boat for three days",
+   "They say it keeps the same partner all its life.",
+   "v",
+   "With its wings open, it is wider than my sailing boat",
+   ""
+  ]
+ },
+ "sterna_paradisaea": {
+  "fr": [
+   "Il pèse moins lourd qu'une pomme.",
+   "une capitaine de brise-glace, au Groenland",
+   "Blanc et gris, avec une calotte noire",
+   "Un bec et des pattes rouge sang",
+   "Une longue queue en fourche",
+   "On raconte qu'il va d'un bout de la Terre à l'autre chaque année.",
+   "v",
+   "Il plongeait sur ma tête pour défendre son nid",
+   ""
+  ],
+  "en": [
+   "It weighs less than an apple.",
+   "an icebreaker captain, in Greenland",
+   "White and grey, with a black cap",
+   "A blood-red bill and feet",
+   "A long forked tail",
+   "They say it goes from one end of the Earth to the other every year.",
+   "v",
+   "It dived at my head to defend its nest",
+   ""
+  ]
+ },
+ "buceros_bicornis": {
+  "fr": [
+   "Le mâle a l'œil rouge, la femelle a l'œil blanc.",
+   "un moine, en Birmanie",
+   "Noir et blanc, long comme un enfant",
+   "Ses ailes faisaient un bruit de train à vapeur",
+   "Il glissait des fruits dans une fente du tronc",
+   "On raconte que la femelle s'enferme dans un arbre pour couver.",
+   "v",
+   "Un bec énorme, avec un casque jaune posé dessus",
+   ""
+  ],
+  "en": [
+   "The male has red eyes, the female has white eyes.",
+   "a monk, in Myanmar",
+   "Black and white, as long as a child",
+   "Its wings sounded like a steam train",
+   "It slipped fruit into a slit in the trunk",
+   "They say the female shuts herself inside a tree to hatch her eggs.",
+   "v",
+   "A huge bill with a yellow helmet on top",
+   ""
+  ]
+ },
+ "phoenicopterus_roseus": {
+  "fr": [
+   "Ses genoux ne se plient pas à l'envers : ce que tu vois, ce sont ses chevilles.",
+   "un ramasseur de sel, au bord d'une lagune d'Afrique",
+   "Plus haut qu'une table",
+   "Un cou en forme de S",
+   "Il mangeait la tête en bas, le bec à l'envers",
+   "On raconte qu'il naît gris et que sa couleur vient de son assiette.",
+   "v",
+   "Il dormait debout, sur une seule patte",
+   ""
+  ],
+  "en": [
+   "Its knees do not bend backwards: what you see are its ankles.",
+   "a salt gatherer, by a lagoon in Africa",
+   "Taller than a table",
+   "A neck shaped like an S",
+   "It ate with its head down and its bill upside down",
+   "They say it is born grey and that its colour comes from its food.",
+   "v",
+   "It slept standing on one leg",
+   ""
+  ]
+ },
+ "strigops_habroptilus": {
+  "fr": [
+   "Ses ailes sont trop petites pour le porter.",
+   "une bénévole, sur une île de Nouvelle-Zélande",
+   "Vert mousse, rond comme un ballon",
+   "Il grimpait aux arbres et sautait en écartant les ailes, sans voler",
+   "Une tête de hibou",
+   "On raconte que le mâle creuse un trou pour chanter plus fort.",
+   "v",
+   "Il sentait le miel",
+   ""
+  ],
+  "en": [
+   "Its wings are too small to carry it.",
+   "a volunteer, on an island in New Zealand",
+   "Moss green, round as a ball",
+   "It climbed trees and jumped with its wings spread, without flying",
+   "An owl's face",
+   "They say the male digs a bowl in the ground to sing louder.",
+   "v",
+   "It smelled of honey",
+   ""
+  ]
+ },
+ "bubo_scandiacus": {
+  "fr": [
+   "Ses pattes ont des plumes jusqu'aux griffes.",
+   "une chasseuse, dans le Grand Nord canadien",
+   "Je l'ai pris pour un tas de glace",
+   "Des yeux jaunes",
+   "Il chassait en plein jour",
+   "On raconte qu'il pond plus d'œufs quand les lemmings sont nombreux.",
+   "v",
+   "Il a tourné la tête presque tout autour, sans bouger le corps",
+   ""
+  ],
+  "en": [
+   "Its feet are feathered down to the claws.",
+   "a hunter, in the Canadian High North",
+   "I took it for a heap of ice",
+   "Yellow eyes",
+   "It hunted in broad daylight",
+   "They say it lays more eggs when lemmings are plentiful.",
+   "v",
+   "It turned its head almost all the way round without moving its body",
+   ""
+  ]
+ },
+ "alcedo_atthis": {
+  "fr": [
+   "Son dos paraît bleu, mais ses plumes ne contiennent aucun pigment bleu.",
+   "un péniche-hôtelier, sur un canal de Bourgogne",
+   "Gros comme un moineau",
+   "Le ventre orange",
+   "Il a filé au ras de l'eau, comme une flèche turquoise",
+   "On raconte qu'un train japonais lui doit la forme de son nez.",
+   "v",
+   "Il est ressorti avec un poisson dans un bec trop long pour lui",
+   ""
+  ],
+  "en": [
+   "Its back looks blue, but there is no blue pigment in its feathers.",
+   "a barge owner, on a canal in Burgundy",
+   "As big as a sparrow",
+   "An orange belly",
+   "It shot just above the water like a turquoise arrow",
+   "They say a Japanese train owes it the shape of its nose.",
+   "v",
+   "It came back up with a fish in a bill too long for it",
+   ""
+  ]
+ },
+ "upupa_epops": {
+  "fr": [
+   "La femelle enduit ses œufs d'un liquide qui les protège des microbes.",
+   "une vigneronne, en Espagne",
+   "Couleur pêche",
+   "Des ailes rayées noir et blanc",
+   "Un long bec courbé, qu'il plantait dans la terre",
+   "On raconte que ses petits visent les intrus avec leur derrière.",
+   "v",
+   "Une crête de plumes qu'il ouvre comme un éventail",
+   ""
+  ],
+  "en": [
+   "The female coats her eggs with a liquid that protects them from germs.",
+   "a winegrower, in Spain",
+   "Peach-coloured",
+   "Black and white striped wings",
+   "A long curved bill that it pushed into the soil",
+   "They say its chicks aim their behinds at intruders.",
+   "v",
+   "A crest of feathers that opens like a fan",
+   ""
+  ]
+ },
+ "paradisaea_raggiana": {
+  "fr": [
+   "Les mâles se réunissent dans un même arbre pour se montrer aux femelles.",
+   "un pilote de brousse, en Papouasie-Nouvelle-Guinée",
+   "Une tête jaune, une gorge verte",
+   "Ils étaient plusieurs à danser sur la même branche",
+   "Il criait en battant des ailes",
+   "On raconte qu'il est dessiné sur le drapeau de son pays.",
+   "v",
+   "Il s'est penché, et une cascade de plumes orange a jailli de ses flancs",
+   "Il est sur le drapeau de la Papouasie-Nouvelle-Guinée depuis 1971."
+  ],
+  "en": [
+   "The males gather in one tree to show off to the females.",
+   "a bush pilot, in Papua New Guinea",
+   "A yellow head, a green throat",
+   "Several of them danced on the same branch",
+   "It called while beating its wings",
+   "They say it is drawn on its country's flag.",
+   "v",
+   "It leaned forward, and a cascade of orange plumes burst from its sides",
+   "It has been on the flag of Papua New Guinea since 1971."
+  ]
+ },
+ "amphiprion_ocellaris": {
+  "fr": [
+   "Dans son groupe, seuls les deux plus gros font des petits.",
+   "une plongeuse, en Indonésie",
+   "Pas plus long que mon doigt",
+   "Il ventilait ses œufs avec ses nageoires",
+   "Orange, trois bandes blanches, couché dans des tentacules qui piquent",
+   "On raconte que, si la mère meurt, le père devient la mère.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "In its group, only the two biggest have young.",
+   "a diver, in Indonesia",
+   "No longer than my finger",
+   "It fanned its eggs with its fins",
+   "Orange, three white bands, lying among stinging tentacles",
+   "They say that if the mother dies, the father becomes the mother.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "mobula_birostris": {
+  "fr": [
+   "Il a le plus gros cerveau de tous les poissons.",
+   "un moniteur de plongée, aux Galápagos",
+   "Noir dessus, clair dessous",
+   "Un losange plus large que ma camionnette",
+   "Deux cornes souples, de chaque côté de la bouche",
+   "On raconte qu'il va se faire laver par de petits poissons.",
+   "v",
+   "Il volait sous l'eau, puis il a bondi hors de la mer",
+   ""
+  ],
+  "en": [
+   "It has the biggest brain of any fish.",
+   "a diving instructor, in the Galápagos",
+   "Black on top, pale underneath",
+   "A diamond wider than my van",
+   "Two soft horns on either side of its mouth",
+   "They say it goes to be washed by little fish.",
+   "v",
+   "It flew underwater, then leapt out of the sea",
+   ""
+  ]
+ },
+ "architeuthis_dux": {
+  "fr": [
+   "Sa nourriture passe à travers son cerveau pour aller à l'estomac.",
+   "un marin-pêcheur, dans l'Atlantique nord",
+   "Des yeux grands comme des assiettes",
+   "Un bec de perroquet au milieu des bras",
+   "Huit bras, et deux autres bien plus longs",
+   "On raconte que personne ne l'avait filmé vivant avant le vingt et unième siècle.",
+   "v",
+   "Mort à la surface, il était plus long que mon canot",
+   ""
+  ],
+  "en": [
+   "Its food passes through its brain on the way to the stomach.",
+   "a fisherman, in the North Atlantic",
+   "Eyes as big as plates",
+   "A parrot's beak in the middle of its arms",
+   "Eight arms, and two more that are far longer",
+   "They say nobody had filmed it alive before the twenty-first century.",
+   "v",
+   "Dead at the surface, it was longer than my dinghy",
+   ""
+  ]
+ },
+ "nautilus_pompilius": {
+  "fr": [
+   "Son œil n'a pas de lentille : c'est un simple trou rempli d'eau de mer.",
+   "un ramasseur de coquillages, en Papouasie-Nouvelle-Guinée",
+   "Blanc, rayé de roux",
+   "Il avançait à reculons, par petits jets d'eau",
+   "Des dizaines de bras fins, sans ventouses",
+   "On raconte qu'il monte et descend comme un sous-marin.",
+   "v",
+   "Une coquille enroulée en spirale, dont il ne sort jamais",
+   ""
+  ],
+  "en": [
+   "Its eye has no lens: it is a simple hole filled with sea water.",
+   "a shell collector, in Papua New Guinea",
+   "White with reddish stripes",
+   "It moved backwards in little jets of water",
+   "Dozens of thin arms, with no suckers",
+   "They say it rises and sinks like a submarine.",
+   "v",
+   "A shell coiled in a spiral, which it never leaves",
+   ""
+  ]
+ },
+ "limulus_polyphemus": {
+  "fr": [
+   "Il a une dizaine d'yeux, dont certains sous le ventre et sur la queue.",
+   "une joggeuse, sur une plage du Delaware",
+   "Un casque brun, sans tête visible",
+   "Une longue queue raide comme une épée",
+   "Retourné sur le dos, il agitait des pattes d'araignée",
+   "On raconte que son sang bleu a aidé à protéger tes vaccins.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It has about ten eyes, some of them on its belly and its tail.",
+   "a jogger, on a beach in Delaware",
+   "A brown helmet with no visible head",
+   "A long tail, stiff as a sword",
+   "Flipped on its back, it waved spidery legs",
+   "They say its blue blood helped keep your vaccines safe.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "cetorhinus_maximus": {
+  "fr": [
+   "Son foie peut peser un quart de son poids et l'aide à flotter.",
+   "une kayakiste, au large de l'Écosse",
+   "Aussi long qu'un petit autobus",
+   "Un aileron mou qui dépassait de l'eau",
+   "Des fentes qui font presque le tour du cou",
+   "On raconte que ce géant ne mange que des bêtes minuscules.",
+   "v",
+   "Il nageait la gueule grande ouverte, sans rien mordre",
+   ""
+  ],
+  "en": [
+   "Its liver can make up a quarter of its weight and helps it float.",
+   "a kayaker, off Scotland",
+   "As long as a small bus",
+   "A floppy fin sticking out of the water",
+   "Slits that go almost all the way round its neck",
+   "They say this giant eats only tiny creatures.",
+   "v",
+   "It swam with its mouth wide open, biting nothing",
+   ""
+  ]
+ },
+ "electrophorus_electricus": {
+  "fr": [
+   "Il doit remonter à la surface pour respirer.",
+   "un pêcheur, dans une rivière d'Amazonie",
+   "Brun, long comme moi, sans écailles",
+   "Une seule nageoire ondulait sous son ventre",
+   "Il avait l'air d'un serpent, avec une tête plate",
+   "On raconte qu'il a inspiré la première pile.",
+   "v",
+   "Mon bras est resté engourdi longtemps après l'avoir touché",
+   "En 1800, Volta a comparé sa pile aux organes électriques de ces poissons."
+  ],
+  "en": [
+   "It has to come up to the surface to breathe.",
+   "a fisherman, in a river in the Amazon",
+   "Brown, as long as I am, with no scales",
+   "A single fin rippled under its belly",
+   "It looked like a snake with a flat head",
+   "They say it inspired the first battery.",
+   "v",
+   "My arm stayed numb long after I touched it",
+   "In 1800, Volta compared his battery to the electric organs of these fish."
+  ]
+ },
+ "synanceia_verrucosa": {
+  "fr": [
+   "Il peut survivre plusieurs heures hors de l'eau.",
+   "une infirmière en vacances, en Australie",
+   "Je croyais marcher sur un caillou",
+   "Couvert de verrues et d'algues",
+   "Une bouche tournée vers le ciel",
+   "On raconte que c'est le poisson le plus venimeux du monde.",
+   "v",
+   "Il ne bougeait pas, mais des épines se sont dressées sur son dos",
+   ""
+  ],
+  "en": [
+   "It can survive for hours out of the water.",
+   "a nurse on holiday, in Australia",
+   "I thought I was stepping on a rock",
+   "Covered in warts and algae",
+   "A mouth turned towards the sky",
+   "They say it is the most venomous fish in the world.",
+   "v",
+   "It did not move, but spines rose on its back",
+   ""
+  ]
+ },
+ "birgus_latro": {
+  "fr": [
+   "Adulte, il se noie s'il reste sous l'eau.",
+   "une randonneuse, sur l'île Christmas",
+   "Il avait la taille d'une poubelle",
+   "Il est descendu d'un arbre, à reculons",
+   "Dix pattes, et des pinces grosses comme ma main",
+   "On raconte qu'il ouvre des noix avec ses pinces.",
+   "v",
+   "Il a volé ma casserole pendant la nuit",
+   ""
+  ],
+  "en": [
+   "As an adult, it drowns if it stays underwater.",
+   "a hiker, on Christmas Island",
+   "It was the size of a dustbin",
+   "It came down from a tree, backwards",
+   "Ten legs, and claws as big as my hand",
+   "They say it cracks nuts open with its claws.",
+   "v",
+   "It stole my saucepan during the night",
+   ""
+  ]
+ },
+ "tridacna_gigas": {
+  "fr": [
+   "Il pompe l'eau par un trou et la recrache par un autre.",
+   "un plongeur, sur la Grande Barrière de corail",
+   "Il ne bougeait pas, posé au fond",
+   "Plus lourd que deux hommes",
+   "Une peau bleue et verte, pleine de petits points brillants",
+   "On raconte qu'il cultive des algues dans sa propre chair.",
+   "v",
+   "Mon ombre est passée et il s'est refermé, lentement",
+   ""
+  ],
+  "en": [
+   "It pumps water in through one hole and out through another.",
+   "a diver, on the Great Barrier Reef",
+   "It did not move, sitting on the bottom",
+   "Heavier than two men",
+   "Blue and green skin full of little shiny dots",
+   "They say it grows algae in its own flesh.",
+   "v",
+   "My shadow passed over it and it closed, slowly",
+   ""
+  ]
+ },
+ "varanus_komodoensis": {
+  "fr": [
+   "Le bord de ses dents est recouvert de fer.",
+   "un pêcheur, sur une île d'Indonésie",
+   "Gris, plus long que moi",
+   "Une langue fourchue qui goûtait l'air",
+   "Il marchait en balançant la tête, la queue traînant derrière",
+   "On raconte que la femelle peut faire des petits sans mâle.",
+   "v",
+   "Il a suivi un cerf mordu, sans se presser",
+   ""
+  ],
+  "en": [
+   "The edges of its teeth are coated with iron.",
+   "a fisherman, on an island in Indonesia",
+   "Grey, longer than I am",
+   "A forked tongue that tasted the air",
+   "It walked with its head swinging and its tail dragging",
+   "They say the female can have young without a male.",
+   "v",
+   "It followed a bitten deer without hurrying",
+   ""
+  ]
+ },
+ "furcifer_pardalis": {
+  "fr": [
+   "Ses doigts sont soudés en deux pinces.",
+   "une vendeuse de vanille, à Madagascar",
+   "Il avançait en se balançant, comme une feuille",
+   "Une queue enroulée comme un ressort",
+   "Chaque œil regardait de son côté",
+   "On raconte qu'il change de couleur pour se cacher.",
+   "d",
+   "Il a craché une langue plus longue que lui pour attraper un criquet",
+   "Il change surtout de couleur pour montrer son humeur, et pour se faire remarquer."
+  ],
+  "en": [
+   "Its toes are fused into two pincers.",
+   "a vanilla seller, in Madagascar",
+   "It rocked as it walked, like a leaf",
+   "A tail coiled like a spring",
+   "Each eye looked its own way",
+   "They say it changes colour to hide.",
+   "d",
+   "It shot out a tongue longer than its body to catch a cricket",
+   "It mostly changes colour to show its mood, and to be noticed."
+  ]
+ },
+ "ophiophagus_hannah": {
+  "fr": [
+   "Il mange surtout ses semblables.",
+   "une cueilleuse de thé, en Thaïlande",
+   "Plus long que ma voiture",
+   "Il grognait comme un chien",
+   "Il gardait un tas de feuilles, avec ses œufs dedans",
+   "On raconte qu'une seule morsure peut tuer un éléphant.",
+   "v",
+   "Dressé, le cou élargi, il me regardait presque dans les yeux",
+   ""
+  ],
+  "en": [
+   "It mostly eats its own kind.",
+   "a tea picker, in Thailand",
+   "Longer than my car",
+   "It growled like a dog",
+   "It guarded a pile of leaves with its eggs inside",
+   "They say a single bite can kill an elephant.",
+   "v",
+   "Reared up, with its neck spread wide, it almost looked me in the eye",
+   ""
+  ]
+ },
+ "amblyrhynchus_cristatus": {
+  "fr": [
+   "Il éternue du sel.",
+   "une géologue, aux Galápagos",
+   "Noir, le museau écrasé, une crête d'épines sur le dos",
+   "Ils étaient des centaines, entassés au soleil",
+   "Des griffes puissantes, accrochées à la lave",
+   "On raconte qu'il raccourcit quand la nourriture manque.",
+   "v",
+   "Il a plongé dans les vagues pour brouter des algues",
+   ""
+  ],
+  "en": [
+   "It sneezes salt.",
+   "a geologist, in the Galápagos",
+   "Black, with a flattened snout and a crest of spines on its back",
+   "There were hundreds, piled up in the sun",
+   "Powerful claws gripping the lava",
+   "They say it gets shorter when food runs out.",
+   "v",
+   "It dived into the waves to graze on algae",
+   ""
+  ]
+ },
+ "conraua_goliath": {
+  "fr": [
+   "Il n'a pas de sac vocal : il siffle, la bouche ouverte.",
+   "un pêcheur, dans une rivière du Cameroun",
+   "Une peau brun-vert, un peu rugueuse",
+   "Assis sur un rocher, à côté d'une chute d'eau",
+   "Aussi lourd qu'un chat",
+   "On raconte qu'il déplace de grosses pierres pour protéger ses petits.",
+   "v",
+   "Il a sauté dans les remous en étendant de longues pattes",
+   ""
+  ],
+  "en": [
+   "It has no vocal sac: it whistles with its mouth open.",
+   "a fisherman, in a river in Cameroon",
+   "Greenish-brown, slightly rough skin",
+   "Sitting on a rock beside a waterfall",
+   "As heavy as a cat",
+   "They say it moves big stones to protect its young.",
+   "v",
+   "It leapt into the rapids, stretching long legs",
+   ""
+  ]
+ },
+ "gavialis_gangeticus": {
+  "fr": [
+   "Ses pattes sont trop faibles pour porter son corps hors de l'eau.",
+   "un passeur, sur un fleuve du Népal",
+   "Plus long que ma barque",
+   "Il se chauffait sur le sable et glissait sur le ventre",
+   "Un museau aussi mince qu'un bâton, plein de dents",
+   "On raconte que le père garde une foule de petits sur son dos.",
+   "v",
+   "Une boule au bout du nez",
+   "En Inde, un mâle a été photographié avec plus de cent petits."
+  ],
+  "en": [
+   "Its legs are too weak to lift its body out of the water.",
+   "a ferryman, on a river in Nepal",
+   "Longer than my boat",
+   "It basked on the sand and slid on its belly",
+   "A snout as thin as a stick, full of teeth",
+   "They say the father looks after a crowd of young on his back.",
+   "v",
+   "A lump on the end of its nose",
+   "In India, a male was photographed with more than a hundred young."
+  ]
+ },
+ "macrochelys_temminckii": {
+  "fr": [
+   "Il peut rester près de cinquante minutes sous l'eau.",
+   "un pêcheur, dans un bayou de Louisiane",
+   "J'ai cru voir un rocher couvert d'algues",
+   "Trois rangées de pics sur le dos",
+   "Un bec crochu",
+   "On raconte que ce ver est un piège.",
+   "v",
+   "Il restait la gueule ouverte, et un petit ver rose remuait dedans",
+   ""
+  ],
+  "en": [
+   "It can stay underwater for almost fifty minutes.",
+   "a fisherman, in a Louisiana bayou",
+   "I thought I saw a rock covered in algae",
+   "Three rows of spikes on its back",
+   "A hooked beak",
+   "They say that worm is a trap.",
+   "v",
+   "It kept its mouth open, and a little pink worm wriggled inside",
+   ""
+  ]
+ },
+ "siphonops_annulatus": {
+  "fr": [
+   "Il a deux petits tentacules, entre l'œil et le nez.",
+   "un planteur de cacao, au Brésil",
+   "Brillant, bleu-noir, long comme mon avant-bras",
+   "Des cercles clairs tout le long du corps",
+   "Pas de pattes, et des yeux presque inutiles",
+   "On raconte que les petits mangent la peau de leur mère.",
+   "v",
+   "On dirait un ver de terre géant, mais il a des mâchoires",
+   ""
+  ],
+  "en": [
+   "It has two little tentacles between the eye and the nose.",
+   "a cocoa planter, in Brazil",
+   "Shiny, blue-black, as long as my forearm",
+   "Pale rings all along its body",
+   "No legs, and almost useless eyes",
+   "They say the young eat their mother's skin.",
+   "v",
+   "It looks like a giant earthworm, but it has jaws",
+   ""
+  ]
+ },
+ "apis_mellifera": {
+  "fr": [
+   "Il a des poils jusque sur les yeux.",
+   "une arboricultrice, dans le Limousin",
+   "Petit, brun et doré, velu",
+   "Il avait deux boules jaunes collées aux pattes arrière",
+   "Il a laissé son dard dans ma peau",
+   "On raconte que, sans lui, l'humanité disparaîtrait en quatre ans.",
+   "d",
+   "Il a dansé en huit, et les autres sont partis dans la bonne direction",
+   "On prête cette phrase à Einstein, sans aucune preuve. Le blé, le riz et le maïs poussent sans elle."
+  ],
+  "en": [
+   "It has hairs even on its eyes.",
+   "a fruit grower, in central France",
+   "Small, brown and gold, hairy",
+   "It had two yellow balls stuck to its hind legs",
+   "It left its stinger in my skin",
+   "They say that without it, humanity would vanish in four years.",
+   "d",
+   "It danced a figure of eight, and the others flew off in the right direction",
+   "The line is credited to Einstein, without any evidence. Wheat, rice and maize grow without it."
+  ]
+ },
+ "magicicada_septendecim": {
+  "fr": [
+   "Il a cinq yeux.",
+   "un facteur, dans l'Ohio",
+   "Un corps noir, des yeux rouges",
+   "Des ailes transparentes, aux nervures orange",
+   "Ils étaient des milliers à sortir de la terre, le même soir",
+   "On raconte qu'il reste dix-sept ans sous terre avant de voir le soleil.",
+   "v",
+   "Le lendemain, je ne m'entendais plus parler",
+   ""
+  ],
+  "en": [
+   "It has five eyes.",
+   "a postman, in Ohio",
+   "A black body, red eyes",
+   "Clear wings with orange veins",
+   "Thousands of them came out of the ground on the same evening",
+   "They say it spends seventeen years underground before seeing the sun.",
+   "v",
+   "The next day, I could not hear myself speak",
+   ""
+  ]
+ },
+ "scarabaeus_sacer": {
+  "fr": [
+   "Ses pattes avant n'ont pas de pied au bout.",
+   "une archéologue, en Égypte",
+   "Noir, trapu, long comme une phalange",
+   "Une tête dentelée comme un râteau",
+   "Il marchait à reculons, la tête en bas",
+   "On raconte que les Égyptiens voyaient en lui le dieu qui fait rouler le Soleil.",
+   "v",
+   "Il poussait une boule plus grosse que lui",
+   "Ce dieu s'appelait Khépri. On le dessinait avec un scarabée à la place de la tête."
+  ],
+  "en": [
+   "Its front legs have no feet at the end.",
+   "an archaeologist, in Egypt",
+   "Black, stocky, as long as a finger joint",
+   "A head notched like a rake",
+   "It walked backwards, head down",
+   "They say the Egyptians saw in it the god who rolls the Sun.",
+   "v",
+   "It pushed a ball bigger than itself",
+   "This god was called Khepri. He was drawn with a scarab for a head."
+  ]
+ },
+ "conus_geographus": {
+  "fr": [
+   "Il endort ses proies avec de l'insuline.",
+   "une collectionneuse, sur une plage de Papouasie-Nouvelle-Guinée",
+   "Long comme ma main, très lent",
+   "Une jolie coquille crème et brune",
+   "Un petit tube sortait et flairait l'eau",
+   "On raconte qu'il tue des poissons avec un harpon.",
+   "v",
+   "Il a avalé un poisson entier",
+   ""
+  ],
+  "en": [
+   "It drugs its prey with insulin.",
+   "a collector, on a beach in Papua New Guinea",
+   "As long as my hand, very slow",
+   "A pretty cream and brown shell",
+   "A little tube came out and sniffed the water",
+   "They say it kills fish with a harpoon.",
+   "v",
+   "It swallowed a whole fish",
+   ""
+  ]
+ },
+ "euphausia_superba": {
+  "fr": [
+   "Il a des lampes sous le ventre.",
+   "un plongeur scientifique, sous la glace, près du pôle Sud",
+   "Long comme mon petit doigt, transparent",
+   "De gros yeux noirs",
+   "Ils étaient si nombreux que l'eau était rouge",
+   "On raconte que le plus gros animal du monde se nourrit de lui.",
+   "v",
+   "Une petite crevette qui grattait la glace pour manger des algues",
+   ""
+  ],
+  "en": [
+   "It has lamps under its belly.",
+   "a research diver, under the ice, near the South Pole",
+   "As long as my little finger, transparent",
+   "Big black eyes",
+   "There were so many that the water turned red",
+   "They say the biggest animal in the world feeds on it.",
+   "v",
+   "A little shrimp that scraped the ice to eat algae",
+   ""
+  ]
+ },
+ "selene_vomer": {
+  "fr": [
+   "Sa peau contient de minuscules miroirs.",
+   "une garde de parc marin, dans les Keys de Floride",
+   "Couleur argent",
+   "Une bouche très basse et des yeux très hauts",
+   "Un front presque vertical",
+   "On raconte qu'il disparaît en pleine eau.",
+   "v",
+   "Vu de côté, une assiette ; vu de face, plus rien",
+   ""
+  ],
+  "en": [
+   "Its skin holds tiny mirrors.",
+   "a marine park ranger, in the Florida Keys",
+   "Silver",
+   "A very low mouth and very high eyes",
+   "An almost vertical forehead",
+   "They say it vanishes in open water.",
+   "v",
+   "From the side, a dinner plate; from the front, nothing at all",
+   ""
+  ]
+ },
+ "breviceps_macrops": {
+  "fr": [
+   "Ses petits sortent de l'œuf déjà formés, sans jamais avoir nagé.",
+   "un gardien de phare, à la frontière de la Namibie et de l'Afrique du Sud",
+   "Rond comme une balle de golf",
+   "Couleur sable, avec des yeux globuleux",
+   "Des pattes si courtes qu'il marche au lieu de sauter",
+   "On raconte qu'on peut voir ses organes à travers son ventre.",
+   "v",
+   "Il s'est gonflé et il a couiné comme un jouet pour chien",
+   ""
+  ],
+  "en": [
+   "Its young leave the egg fully formed, without ever having swum.",
+   "a lighthouse keeper, on the border of Namibia and South Africa",
+   "Round as a golf ball",
+   "Sand-coloured, with bulging eyes",
+   "Legs so short that it walks instead of jumping",
+   "They say you can see its organs through its belly.",
+   "v",
+   "It puffed up and squeaked like a dog toy",
+   ""
+  ]
+ },
+ "trichobatrachus_robustus": {
+  "fr": [
+   "À la saison des œufs, le mâle respire aussi avec ses flancs.",
+   "une cuisinière, au bord d'un torrent du Cameroun",
+   "Long comme ma main, la peau humide",
+   "Il gardait des œufs, sous l'eau",
+   "Des franges de peau sur les flancs, comme un pelage",
+   "On raconte qu'il se casse les os pour se défendre.",
+   "v",
+   "Je l'ai attrapé et des griffes sont sorties de ses doigts",
+   ""
+  ],
+  "en": [
+   "In the egg season, the male also breathes through his flanks.",
+   "a cook, by a mountain stream in Cameroon",
+   "As long as my hand, with damp skin",
+   "It guarded eggs underwater",
+   "Fringes of skin on its sides, like fur",
+   "They say it breaks its own bones to defend itself.",
+   "v",
+   "I grabbed it and claws came out of its fingers",
+   ""
+  ]
+ },
+ "elysia_marginata": {
+  "fr": [
+   "Il garde les parties vertes des algues qu'il mange, et elles continuent de capter la lumière.",
+   "une aquariophile, à Okinawa",
+   "Quelques centimètres, vert, bordé d'orange",
+   "Deux petites cornes sur la tête",
+   "Des replis en forme d'ailes, comme une feuille",
+   "On raconte qu'il se fabrique un corps tout neuf.",
+   "v",
+   "J'ai vu la tête partir d'un côté et le corps rester de l'autre",
+   ""
+  ],
+  "en": [
+   "It keeps the green parts of the algae it eats, and they go on catching light.",
+   "an aquarium keeper, in Okinawa",
+   "A few centimetres long, green, edged with orange",
+   "Two small horns on its head",
+   "Folds shaped like wings, like a leaf",
+   "They say it can build itself a brand new body.",
+   "v",
+   "I saw the head go one way and the body stay behind",
+   ""
+  ]
+ },
+ "ampulex_compressa": {
+  "fr": [
+   "Il se sert de capteurs au bout de son dard comme de doigts.",
+   "un tailleur, à Bangalore, dans sa cuisine",
+   "Deux centimètres, vert brillant",
+   "Des cuisses rouges et une taille très fine",
+   "Il a piqué un cafard bien plus gros que lui",
+   "On raconte qu'il transforme sa proie en zombie.",
+   "v",
+   "Il l'a ensuite tiré par l'antenne, et le cafard a suivi",
+   ""
+  ],
+  "en": [
+   "It uses sensors at the tip of its sting like fingers.",
+   "a tailor, in Bangalore, in his kitchen",
+   "Two centimetres long, shiny green",
+   "Red thighs and a very thin waist",
+   "It stung a kitchen bug much bigger than itself",
+   "They say it turns its prey into a zombie.",
+   "v",
+   "Then it pulled its victim by the antenna, and the victim followed",
+   ""
+  ]
+ },
+ "chrysomallon_squamiferum": {
+  "fr": [
+   "Des bactéries installées dans une glande le nourrissent.",
+   "un pilote de robot sous-marin, dans l'océan Indien",
+   "Il vivait contre une cheminée d'eau brûlante",
+   "À peine quatre centimètres",
+   "Une coquille noire, enroulée",
+   "On raconte qu'il porte une armure en fer.",
+   "v",
+   "Sous la coquille, une chair molle couverte de plaques, comme un toit d'ardoises",
+   ""
+  ],
+  "en": [
+   "Bacteria living inside a gland feed it.",
+   "an underwater robot pilot, in the Indian Ocean",
+   "It lived against a chimney of scalding water",
+   "Barely four centimetres",
+   "A black coiled shell",
+   "They say it wears armour made of iron.",
+   "v",
+   "Under the shell, soft flesh covered in plates, like a slate roof",
+   ""
+  ]
+ },
+ "lophiomys_imhausi": {
+  "fr": [
+   "Certains de ses poils sont creux et boivent les liquides comme une éponge.",
+   "un éleveur, au Kenya",
+   "Gros comme un cochon d'Inde, long pelage gris",
+   "Il mâchait l'écorce d'un arbre, puis se léchait les flancs",
+   "Mon chien l'a mordu et il en est tombé malade",
+   "On raconte que ses poils peuvent tuer un chien.",
+   "v",
+   "Il a ouvert sa fourrure et montré une bande noire et blanche",
+   ""
+  ],
+  "en": [
+   "Some of its hairs are hollow and soak up liquid like a sponge.",
+   "a herder, in Kenya",
+   "As big as a guinea pig, with long grey fur",
+   "It chewed the bark of a tree, then licked its sides",
+   "My dog bit it and fell ill",
+   "They say its hair can kill a dog.",
+   "v",
+   "It parted its fur and showed a black and white band",
+   ""
+  ]
+ },
+ "pitohui_dichrous": {
+  "fr": [
+   "De petits insectes qu'il mange contiennent le même poison que lui.",
+   "une étudiante, en Papouasie-Nouvelle-Guinée",
+   "Gros comme un merle",
+   "Un œil rouge",
+   "Un corps orange, une tête et des ailes noires",
+   "On raconte que ses plumes sont empoisonnées.",
+   "v",
+   "Je l'ai décroché du filet, et mes doigts se sont engourdis",
+   ""
+  ],
+  "en": [
+   "Small insects it eats contain the same poison as it does.",
+   "a student, in Papua New Guinea",
+   "As big as a blackbird",
+   "A red eye",
+   "An orange body, a black head and black wings",
+   "They say its feathers are poisonous.",
+   "v",
+   "I took it out of the net, and my fingers went numb",
+   ""
+  ]
+ },
+ "ramisyllis_multicaudata": {
+  "fr": [
+   "Son intestin a presque toujours été trouvé vide.",
+   "un plongeur, dans le port de Darwin, en Australie",
+   "Fin comme un fil, blanc",
+   "Il vivait caché à l'intérieur d'une éponge",
+   "De petits bouts dépassaient par les trous et bougeaient",
+   "On raconte qu'il a une seule tête et des centaines de derrières.",
+   "v",
+   "Une seule tête, puis le corps se partage en branches, comme un arbre",
+   ""
+  ],
+  "en": [
+   "Its gut has almost always been found empty.",
+   "a diver, in Darwin Harbour, in Australia",
+   "Thin as a thread, white",
+   "It lived hidden inside a sponge",
+   "Little tips stuck out of the holes and moved",
+   "They say it has one head and hundreds of bottoms.",
+   "v",
+   "A single head, then the body splits into branches, like a tree",
+   ""
+  ]
+ },
+ "bipes_biporus": {
+  "fr": [
+   "Si on le poursuit, il abandonne sa queue. Elle ne repoussera jamais.",
+   "une cactologue, en Basse-Californie",
+   "Rose, long comme un crayon",
+   "Il filait sous le sable",
+   "Un corps en anneaux, comme un ver de terre",
+   "On raconte qu'il entend avec sa peau.",
+   "v",
+   "Deux petites mains griffues, juste derrière la tête",
+   "Ses oreilles sont cachées sous la peau, et c'est la peau qui leur transmet les vibrations du sol."
+  ],
+  "en": [
+   "If chased, it drops its tail. It never grows back.",
+   "a cactus expert, in Baja California",
+   "Pink, as long as a pencil",
+   "It slid away under the sand",
+   "A body in rings, like an earthworm",
+   "They say it hears with its skin.",
+   "v",
+   "Two little clawed hands, just behind its head",
+   "Its ears are hidden under the skin, and the skin passes ground vibrations on to them."
+  ]
+ },
+ "adineta_vaga": {
+  "fr": [
+   "Il peut sécher complètement, puis revivre avec une goutte d'eau.",
+   "une chercheuse, en Sibérie, l'œil au microscope",
+   "Invisible sans microscope",
+   "Il avançait comme une chenille, en se pliant",
+   "Sur la tête, deux roues qui avaient l'air de tourner",
+   "On raconte que certains se sont réveillés après vingt-quatre mille ans dans la glace.",
+   "v",
+   "Je n'ai trouvé que des femelles",
+   ""
+  ],
+  "en": [
+   "It can dry out completely, then come back to life with a drop of water.",
+   "a researcher, in Siberia, at the microscope",
+   "Invisible without a microscope",
+   "It moved like a caterpillar, folding up as it went",
+   "On its head, two wheels that seemed to spin",
+   "They say some of them woke up after twenty-four thousand years in ice.",
+   "v",
+   "I found only females",
+   ""
+  ]
+ },
+ "lithobates_sylvaticus": {
+  "fr": [
+   "Son foie fabrique son propre antigel, avec du sucre.",
+   "une bûcheronne, en Alaska, à la fin de l'hiver",
+   "Long comme mon pouce",
+   "Brun, avec un masque sombre sur l'œil",
+   "Je l'ai trouvé sous les feuilles, dur comme un caillou",
+   "On raconte que son cœur s'arrête tout l'hiver.",
+   "v",
+   "Au dégel, il s'est mis à respirer, puis il a sauté",
+   ""
+  ],
+  "en": [
+   "Its liver makes its own antifreeze, out of sugar.",
+   "a woodcutter, in Alaska, at winter's end",
+   "As long as my thumb",
+   "Brown, with a dark mask across its eye",
+   "I found it under the leaves, hard as a pebble",
+   "They say its heart stops all winter long.",
+   "v",
+   "When it thawed, it started breathing, then it jumped",
+   ""
+  ]
+ },
+ "apus_apus": {
+  "fr": [
+   "Ses pattes sont si courtes qu'elles lui servent surtout à s'accrocher aux murs.",
+   "un couvreur, en Suisse",
+   "Brun foncé, avec des ailes en forme de faux",
+   "Ils passaient entre les toits en criant",
+   "Tombé au sol, il n'arrivait presque pas à marcher",
+   "On raconte qu'il peut voler dix mois sans se poser.",
+   "v",
+   "Je ne l'ai jamais vu se poser sur une branche",
+   ""
+  ],
+  "en": [
+   "Its legs are so short that it uses them mostly to cling to walls.",
+   "a roofer, in Switzerland",
+   "Dark brown, with sickle-shaped wings",
+   "They raced between the rooftops, screaming",
+   "On the ground, it could hardly walk",
+   "They say it can fly for ten months without landing.",
+   "v",
+   "I never saw it land on a branch",
+   ""
+  ]
+ },
+ "euplectella_aspergillum": {
+  "fr": [
+   "Il n'a ni cerveau ni muscles.",
+   "un marchand de souvenirs, aux Philippines",
+   "Blanc, haut comme deux mains",
+   "Il ne bougeait pas, planté dans le fond",
+   "On dirait un vase tricoté en fil de verre",
+   "On raconte qu'on l'offrait aux jeunes mariés.",
+   "v",
+   "Deux crevettes étaient enfermées à l'intérieur",
+   ""
+  ],
+  "en": [
+   "It has neither brain nor muscles.",
+   "a souvenir seller, in the Philippines",
+   "White, as tall as two hands",
+   "It did not move, planted in the bottom",
+   "It looks like a vase knitted from glass thread",
+   "They say it was given to newlyweds.",
+   "v",
+   "Two shrimps were locked up inside",
+   ""
+  ]
+ },
+ "mastophora_bolas": {
+  "fr": [
+   "Le mâle est minuscule à côté de la femelle.",
+   "une jardinière, en Floride",
+   "J'ai cru voir une fiente sur une feuille",
+   "Rond comme un petit pois, avec huit pattes",
+   "Il a sorti un fil avec une goutte collante au bout",
+   "On raconte qu'il attire ses proies avec un faux parfum.",
+   "v",
+   "Il faisait tourner son fil et un papillon est venu s'y coller",
+   ""
+  ],
+  "en": [
+   "The male is tiny next to the female.",
+   "a gardener, in Florida",
+   "I thought I saw a bird dropping on a leaf",
+   "Round as a pea, with eight legs",
+   "It let out a thread with a sticky drop at the end",
+   "They say it lures its prey with fake perfume.",
+   "v",
+   "It swung its thread and a moth came and stuck to it",
+   ""
+  ]
+ },
+ "nestor_notabilis": {
+  "fr": [
+   "On le surnomme le clown des montagnes.",
+   "un randonneur, dans les Alpes de Nouvelle-Zélande",
+   "Vert olive, gros comme une poule",
+   "De l'orange vif sous les ailes",
+   "Un long bec courbé, qui sert de levier",
+   "On raconte que son rire est contagieux.",
+   "v",
+   "Il a arraché le joint de mon pare-brise, puis il a fait des roulades",
+   ""
+  ],
+  "en": [
+   "Its nickname is the clown of the mountains.",
+   "a hiker, in New Zealand's Southern Alps",
+   "Olive green, as big as a hen",
+   "Bright orange under the wings",
+   "A long curved bill, used as a lever",
+   "They say its laugh is contagious.",
+   "v",
+   "It ripped the seal off my windscreen, then did somersaults",
+   ""
+  ]
+ },
+ "macroscelides_proboscideus": {
+  "fr": [
+   "Il balaie ses propres chemins, brindille par brindille.",
+   "une institutrice, en Namibie",
+   "À peine plus gros qu'une souris",
+   "De grandes oreilles et de longues pattes arrière",
+   "Il filait toujours par les mêmes petits sentiers",
+   "On raconte qu'il est cousin de l'éléphant.",
+   "v",
+   "Un nez long et mobile, qui remuait sans arrêt",
+   ""
+  ],
+  "en": [
+   "It sweeps its own paths, twig by twig.",
+   "a schoolteacher, in Namibia",
+   "Hardly bigger than a mouse",
+   "Big ears and long hind legs",
+   "It always dashed along the same little trails",
+   "They say it is a cousin of the elephant.",
+   "v",
+   "A long bendy nose that never stopped twitching",
+   ""
+  ]
+ },
+ "cystophora_cristata": {
+  "fr": [
+   "Son lait est fait de graisse à plus de la moitié.",
+   "un chasseur d'épaves, sur la banquise du Labrador",
+   "Gris argent, avec des taches sombres",
+   "Les plus gros pèsent autant que cinq hommes",
+   "Il a gonflé une bosse sur son front",
+   "On raconte que le petit ne tète que quatre jours.",
+   "v",
+   "Par une narine, il a fait sortir un ballon rouge",
+   ""
+  ],
+  "en": [
+   "Its milk is more than half fat.",
+   "a wreck hunter, on the sea ice off Labrador",
+   "Silver grey, with dark patches",
+   "The biggest weigh as much as five men",
+   "It blew up a bump on its forehead",
+   "They say the pup drinks milk for only four days.",
+   "v",
+   "Out of one nostril, it pushed a red balloon",
+   ""
+  ]
+ },
+ "bathynomus_giganteus": {
+  "fr": [
+   "Ses yeux brillent dans le noir, comme ceux d'un chat.",
+   "un technicien de plateforme, dans le golfe du Mexique",
+   "Lilas pâle, long comme mon avant-bras",
+   "Sept paires de pattes",
+   "Il mangeait un poisson mort, tout au fond",
+   "On raconte que l'un d'eux n'a rien mangé pendant cinq ans.",
+   "v",
+   "On dirait un cloporte, mais gros comme un chat",
+   ""
+  ],
+  "en": [
+   "Its eyes shine in the dark, like a cat's.",
+   "a rig technician, in the Gulf of Mexico",
+   "Pale lilac, as long as my forearm",
+   "Seven pairs of legs",
+   "It was eating a dead fish, right at the bottom",
+   "They say one of them ate nothing for five years.",
+   "v",
+   "It looks like a woodlouse, but as big as a cat",
+   ""
+  ]
+ },
+ "urocitellus_parryii": {
+  "fr": [
+   "Toutes les deux ou trois semaines, il frissonne pendant des heures pour se réchauffer.",
+   "une ingénieure, dans le nord de l'Alaska",
+   "Roux et gris, avec des points blancs",
+   "Gros comme un petit lapin",
+   "Debout devant son trou, il criait pour prévenir les autres",
+   "On raconte que son corps descend sous zéro sans geler.",
+   "v",
+   "En hiver, je l'ai trouvé roulé en boule, froid comme de la glace",
+   ""
+  ],
+  "en": [
+   "Every two or three weeks, it shivers for hours to warm itself up.",
+   "an engineer, in northern Alaska",
+   "Red and grey, with white dots",
+   "As big as a small rabbit",
+   "Standing by its hole, it called to warn the others",
+   "They say its body drops below freezing without turning to ice.",
+   "v",
+   "In winter, I found it curled in a ball, cold as ice",
+   ""
+  ]
+ },
+ "gyps_rueppelli": {
+  "fr": [
+   "Son sang capte l'oxygène même quand il n'y en a presque plus.",
+   "une pilote de ligne, au-dessus du Niger",
+   "Des plumes brunes bordées de crème",
+   "Un long cou presque nu",
+   "Il planait à la hauteur de mon avion",
+   "On raconte qu'il vole plus haut que l'Everest.",
+   "v",
+   "Au sol, ils étaient trente autour d'une carcasse",
+   ""
+  ],
+  "en": [
+   "Its blood picks up oxygen even when there is hardly any left.",
+   "an airline pilot, over Niger",
+   "Brown feathers edged with cream",
+   "A long, almost bare neck",
+   "It soared at the same height as my plane",
+   "They say it flies higher than Everest.",
+   "v",
+   "On the ground, thirty of them stood around a carcass",
+   ""
+  ]
+ },
+ "phrynosoma_cornutum": {
+  "fr": [
+   "Il mange presque uniquement des fourmis.",
+   "un cow-boy, dans le sud des États-Unis",
+   "Plat et rond comme un biscuit, couleur sable",
+   "Une ligne claire au milieu du dos",
+   "Une couronne de pointes derrière la tête",
+   "On raconte qu'il pleure du sang sur ses ennemis.",
+   "v",
+   "Un coyote l'a mordu, puis l'a lâché en secouant la gueule, pleine de sang",
+   ""
+  ],
+  "en": [
+   "It eats almost nothing but ants.",
+   "a cowboy, in the southern United States",
+   "Flat and round as a biscuit, sand-coloured",
+   "A pale line down the middle of its back",
+   "A crown of spikes behind its head",
+   "They say it weeps blood on its enemies.",
+   "v",
+   "A coyote bit it, then dropped it, shaking a mouth full of blood",
+   ""
+  ]
+ },
+ "chaenocephalus_aceratus": {
+  "fr": [
+   "Son cœur est bien plus gros que celui de ses voisins de la même taille.",
+   "un cuisinier de bord, près de la Géorgie du Sud",
+   "Pâle, long comme mon bras",
+   "Pas une écaille",
+   "Un museau de crocodile",
+   "On raconte que son sang est transparent.",
+   "v",
+   "Quand je l'ai ouvert, ses branchies étaient blanches",
+   ""
+  ],
+  "en": [
+   "Its heart is much bigger than that of its neighbours of the same size.",
+   "a ship's cook, near South Georgia",
+   "Pale, as long as my arm",
+   "Not a single scale",
+   "A crocodile's snout",
+   "They say its blood is transparent.",
+   "v",
+   "When I cut it open, its gills were white",
+   ""
+  ]
+ },
+ "malurus_cyaneus": {
+  "fr": [
+   "Il pèse moins lourd que deux pièces de monnaie.",
+   "une retraitée, dans son jardin de Melbourne",
+   "Minuscule, il sautillait dans l'herbe",
+   "Une longue queue toujours dressée",
+   "Le mâle a la tête bleue, la femelle est brune",
+   "On raconte que la mère apprend un mot de passe à ses œufs.",
+   "v",
+   "Il portait un pétale jaune dans le bec, pour séduire",
+   ""
+  ],
+  "en": [
+   "It weighs less than two coins.",
+   "a retired woman, in her garden in Melbourne",
+   "Tiny, it hopped about in the grass",
+   "A long tail, always held up",
+   "The male has a blue head, the female is brown",
+   "They say the mother teaches her eggs a password.",
+   "v",
+   "It carried a yellow petal in its bill, to charm a female",
+   ""
+  ]
+ },
+ "suncus_etruscus": {
+  "fr": [
+   "Son cœur bat jusqu'à vingt-cinq fois par seconde.",
+   "un maçon, en Sardaigne, en réparant un muret",
+   "J'ai cru voir une souris, mais bien plus petite",
+   "Il courait sans jamais s'arrêter",
+   "Un long museau pointu et de grandes oreilles",
+   "On raconte qu'il mange son propre poids chaque jour.",
+   "v",
+   "Il pesait moins qu'une feuille de papier",
+   ""
+  ],
+  "en": [
+   "Its heart beats up to twenty-five times a second.",
+   "a bricklayer, in Sardinia, mending a wall",
+   "I thought I saw a mouse, but far smaller",
+   "It ran without ever stopping",
+   "A long pointed snout and big ears",
+   "They say it eats its own weight every day.",
+   "v",
+   "It weighed less than a sheet of paper",
+   ""
+  ]
+ },
+ "ectophylla_alba": {
+  "fr": [
+   "Il ne mange presque qu'une seule sorte de figue.",
+   "une botaniste, au Costa Rica",
+   "Une boule de coton, grosse comme une noix",
+   "Un nez et des oreilles jaune orangé",
+   "Ils dormaient serrés, la tête en bas",
+   "On raconte que le soleil le rend vert.",
+   "v",
+   "Il avait coupé une feuille pour en faire une tente",
+   ""
+  ],
+  "en": [
+   "It eats almost only one kind of fig.",
+   "a botanist, in Costa Rica",
+   "A ball of cotton, as big as a walnut",
+   "A yellow-orange nose and ears",
+   "They slept huddled together, upside down",
+   "They say sunlight turns it green.",
+   "v",
+   "It had cut a leaf to make a tent",
+   ""
+  ]
+ },
+ "gorilla_gorilla": {
+  "fr": [
+   "Son nez est aussi unique que tes empreintes digitales.",
+   "une vétérinaire, dans une forêt du Congo",
+   "Deux fois plus lourd que moi",
+   "Il marchait sur ses poings fermés",
+   "Il s'est frappé la poitrine, les mains ouvertes",
+   "On raconte qu'il chantonne en mangeant.",
+   "v",
+   "Un crâne roux, et le dos gris argent",
+   ""
+  ],
+  "en": [
+   "Its nose is as unique as your fingerprints.",
+   "a vet, in a forest in Congo",
+   "Twice as heavy as I am",
+   "It walked on closed fists",
+   "It beat its chest with open hands",
+   "They say it hums while eating.",
+   "v",
+   "A reddish crown and a silver-grey back",
+   ""
+  ]
+ },
+ "equus_quagga": {
+  "fr": [
+   "Sous son pelage, il a la peau noire.",
+   "une photographe, dans le Serengeti, en Tanzanie",
+   "Grand comme un poney, une crinière en brosse",
+   "Il montrait les dents et il ruait",
+   "Son cri ressemblait à un aboiement",
+   "On raconte que son motif gêne les mouches.",
+   "v",
+   "Ils galopaient tous ensemble et je n'arrivais plus à en suivre un seul des yeux",
+   ""
+  ],
+  "en": [
+   "Under its coat, its skin is black.",
+   "a photographer, in the Serengeti, in Tanzania",
+   "As big as a pony, with a brush-like mane",
+   "It bared its teeth and kicked",
+   "Its call sounded like a bark",
+   "They say its pattern confuses flies.",
+   "v",
+   "They all galloped together, and I could not follow any single one",
+   ""
+  ]
+ },
+ "pan_troglodytes": {
+  "fr": [
+   "Il a des pouces aux pieds.",
+   "un planteur de palmiers, en Guinée",
+   "Un visage nu, un corps couvert de poils noirs",
+   "Pas de queue, des bras plus longs que ses jambes",
+   "Il cassait des noix avec une pierre",
+   "On raconte que deux de leurs clans se sont fait la guerre pendant quatre ans.",
+   "v",
+   "Il a bu mon vin de palme avec une éponge de feuilles",
+   ""
+  ],
+  "en": [
+   "It has thumbs on its feet.",
+   "a palm grower, in Guinea",
+   "A bare face, a body covered in black hair",
+   "No tail, and arms longer than its legs",
+   "It cracked nuts with a stone",
+   "They say two of their clans were at war for four years.",
+   "v",
+   "It drank my palm wine with a sponge made of leaves",
+   ""
+  ]
+ },
+ "ursus_maritimus": {
+  "fr": [
+   "Sous son pelage, sa peau est noire.",
+   "une météorologue, dans l'Arctique canadien",
+   "Ma caméra thermique ne montrait que son souffle et son museau",
+   "Il attendait, immobile, devant un trou dans la glace",
+   "Il nageait en pleine mer, loin de tout",
+   "On raconte qu'il cache son nez avec sa patte quand il chasse.",
+   "d",
+   "Énorme, couleur de neige, sauf la truffe",
+   "Des chasseurs l'ont raconté, mais aucun scientifique ne l'a jamais observé."
+  ],
+  "en": [
+   "Under its fur, its skin is black.",
+   "a weather observer, in the Canadian Arctic",
+   "My thermal camera showed only its breath and its muzzle",
+   "It waited, motionless, by a hole in the ice",
+   "It swam in the open sea, far from anything",
+   "They say it hides its nose with its paw when it hunts.",
+   "d",
+   "Huge, snow-coloured, except for its nose",
+   "Hunters have told the story, but no scientist has ever observed it."
+  ]
+ },
+ "canis_lupus": {
+  "fr": [
+   "Sa mâchoire peut casser un os d'orignal.",
+   "un pêcheur de saumons, sur la côte ouest du Canada",
+   "De longues pattes, des yeux ambrés",
+   "Il a nagé d'une île à l'autre",
+   "Ils étaient six à trottiner sur la plage, en file",
+   "On raconte que certains vivent de la mer et mangent du saumon.",
+   "v",
+   "On dirait un grand chien, mais il a hurlé et toute la forêt a répondu",
+   ""
+  ],
+  "en": [
+   "Its jaws can break a moose bone.",
+   "a salmon fisherman, on Canada's west coast",
+   "Long legs, amber eyes",
+   "It swam from one island to another",
+   "Six of them trotted along the beach in single file",
+   "They say some live off the sea and eat salmon.",
+   "v",
+   "It looks like a big dog, but it howled and the whole forest answered",
+   ""
+  ]
+ },
+ "acinonyx_jubatus": {
+  "fr": [
+   "Ses griffes ne rentrent pas complètement.",
+   "une fermière, en Namibie",
+   "Mince comme un lévrier, une petite tête",
+   "Il ronronnait et il pépiait comme un oiseau",
+   "Deux lignes sombres, de l'œil jusqu'à la bouche",
+   "On raconte qu'on peut greffer la peau de l'un sur l'autre.",
+   "v",
+   "Il a rattrapé une gazelle en quelques secondes, puis il s'est couché, à bout de souffle",
+   ""
+  ],
+  "en": [
+   "Its claws do not fully retract.",
+   "a farmer, in Namibia",
+   "Slim as a greyhound, with a small head",
+   "It purred and chirped like a bird",
+   "Two dark lines from the eye to the mouth",
+   "They say skin can be grafted from one to another.",
+   "v",
+   "It caught a gazelle in seconds, then lay down, out of breath",
+   ""
+  ]
+ },
+ "camelus_dromedarius": {
+  "fr": [
+   "Ses globules rouges sont ovales, alors que les tiens sont ronds.",
+   "un marchand de sel, au Sahara",
+   "Deux rangées de cils, des narines qui se ferment",
+   "Il marchait en balançant les deux pattes du même côté",
+   "Il a bu pendant dix minutes sans lever la tête",
+   "On raconte qu'il survit à une soif qui tuerait n'importe quel homme.",
+   "v",
+   "Une seule bosse",
+   ""
+  ],
+  "en": [
+   "Its red blood cells are oval, while yours are round.",
+   "a salt trader, in the Sahara",
+   "Two rows of lashes, nostrils that close",
+   "It walked by swinging both legs on the same side",
+   "It drank for ten minutes without lifting its head",
+   "They say it survives a thirst that would kill any human.",
+   "v",
+   "A single hump",
+   ""
+  ]
+ },
+ "osphranter_rufus": {
+  "fr": [
+   "La mère peut donner deux laits différents en même temps.",
+   "un conducteur de camion, dans le centre de l'Australie",
+   "Aussi grand que moi, debout",
+   "Il se léchait les bras pour se rafraîchir",
+   "Il s'appuyait sur sa queue comme sur une cinquième patte",
+   "On raconte que la mère peut mettre une naissance en pause.",
+   "v",
+   "Il est parti en bondissant, plus haut que mon capot",
+   "Tant qu'un petit occupe la poche, l'embryon suivant arrête de grandir et attend son tour."
+  ],
+  "en": [
+   "The mother can give two different kinds of milk at the same time.",
+   "a lorry driver, in central Australia",
+   "As tall as I am when standing",
+   "It licked its arms to cool down",
+   "It leaned on its tail like a fifth leg",
+   "They say the mother can put a birth on hold.",
+   "v",
+   "It bounded away, higher than my bonnet",
+   "As long as a joey is in the pouch, the next embryo stops growing and waits its turn."
+  ]
+ },
+ "zalophus_californianus": {
+  "fr": [
+   "Il ramène ses pattes arrière sous lui pour marcher.",
+   "une vendeuse de glaces, sur le port de Santa Cruz",
+   "Brun, le corps en fuseau",
+   "De petites oreilles qui dépassent",
+   "Il aboyait comme un chien",
+   "On raconte que l'une d'elles sait danser en rythme.",
+   "v",
+   "Il a traversé le ponton à quatre pattes, puis il a plongé",
+   ""
+  ],
+  "en": [
+   "It tucks its hind limbs under itself to walk.",
+   "an ice cream seller, at Santa Cruz harbour",
+   "Brown, with a streamlined body",
+   "Small ears that stick out",
+   "It barked like a dog",
+   "They say one of them can dance in time to music.",
+   "v",
+   "It crossed the pier on all fours, then dived in",
+   ""
+  ]
+ },
+ "falco_peregrinus": {
+  "fr": [
+   "Il a une troisième paupière, qui essuie son œil pendant qu'il fonce.",
+   "un laveur de vitres, dans une tour près de Paris",
+   "Gros comme une corneille, le dos gris ardoise",
+   "Le ventre rayé",
+   "Deux grosses moustaches noires",
+   "On raconte qu'aucun animal ne va plus vite que lui.",
+   "v",
+   "Il a replié ses ailes et il est tombé comme une pierre sur un pigeon",
+   ""
+  ],
+  "en": [
+   "It has a third eyelid that wipes its eye while it dives.",
+   "a window cleaner, on a tower near Paris",
+   "As big as a crow, with a slate-grey back",
+   "A barred belly",
+   "Two thick black moustaches",
+   "They say no animal is faster.",
+   "v",
+   "It folded its wings and dropped like a stone onto a pigeon",
+   ""
+  ]
+ },
+ "pavo_cristatus": {
+  "fr": [
+   "En secouant ses plumes, il fait des sons trop graves pour ton oreille.",
+   "un jardinier de palais, en Inde",
+   "Une petite couronne de plumes sur la tête",
+   "Il poussait des cris perçants avant la pluie",
+   "Il a dormi tout en haut d'un arbre",
+   "On raconte que ses plus belles plumes ne sont pas sa queue.",
+   "v",
+   "Il a ouvert un éventail plus grand que lui, plein d'yeux",
+   "Sa traîne est faite de longues plumes qui recouvrent la queue. La vraie queue est dessous, courte et brune."
+  ],
+  "en": [
+   "By shaking its feathers, it makes sounds too deep for your ears.",
+   "a palace gardener, in India",
+   "A small crown of feathers on its head",
+   "It gave piercing calls before the rain",
+   "It slept at the very top of a tree",
+   "They say its finest feathers are not its tail.",
+   "v",
+   "It opened a fan bigger than itself, full of eyes",
+   "Its train is made of long feathers that cover the tail. The real tail is underneath, short and brown."
+  ]
+ },
+ "musca_domestica": {
+  "fr": [
+   "Il goûte avec ses pattes.",
+   "un boulanger, à Montréal",
+   "Petit et gris, avec quatre rayures sombres sur le dos",
+   "De gros yeux rouges",
+   "Il marchait au plafond",
+   "On raconte qu'il ne vit qu'un seul jour.",
+   "d",
+   "Il se frottait les pattes au-dessus de mon sucre",
+   "Adulte, elle vit plutôt de deux à quatre semaines."
+  ],
+  "en": [
+   "It tastes with its feet.",
+   "a baker, in Montreal",
+   "Small and grey, with four dark stripes on its back",
+   "Big red eyes",
+   "It walked on the ceiling",
+   "They say it lives for only one day.",
+   "d",
+   "It rubbed its legs together above my sugar",
+   "As an adult, it lives more like two to four weeks."
+  ]
+ },
+ "lampyris_noctiluca": {
+  "fr": [
+   "Il liquéfie les escargots avant de les avaler.",
+   "une campeuse, dans le centre de la France",
+   "Deux centimètres, brun, sans ailes",
+   "Un corps en anneaux et six pattes",
+   "Il grimpait sur un brin d'herbe, à la tombée du jour",
+   "On raconte que la femelle ne mange plus rien une fois adulte.",
+   "v",
+   "Le bout de son ventre s'est allumé en vert",
+   "Elle vit sur les réserves qu'elle a faites quand elle était larve."
+  ],
+  "en": [
+   "It turns snails to liquid before swallowing them.",
+   "a camper, in central France",
+   "Two centimetres long, brown, wingless",
+   "A body in rings, and six legs",
+   "It climbed a blade of grass at nightfall",
+   "They say the female eats nothing at all once she is an adult.",
+   "v",
+   "The tip of its belly lit up green",
+   "She lives on the reserves she built up as a larva."
+  ]
+ },
+ "enteroctopus_dofleini": {
+  "fr": [
+   "La mère cesse de manger pour garder ses œufs, puis elle meurt.",
+   "une soigneuse d'aquarium, à Seattle",
+   "Rouge brique, la peau toute plissée",
+   "Des centaines de ventouses",
+   "Il s'est glissé dans un trou grand comme une orange",
+   "On raconte qu'il reconnaît les gens, même en uniforme.",
+   "v",
+   "Ses bras, étalés, étaient plus larges que ma voiture",
+   ""
+  ],
+  "en": [
+   "The mother stops eating to guard her eggs, then she dies.",
+   "an aquarium keeper, in Seattle",
+   "Brick red, with folded skin",
+   "Hundreds of suckers",
+   "It slipped into a hole the size of an orange",
+   "They say it recognises people, even in uniform.",
+   "v",
+   "Its arms, spread out, were wider than my car",
+   ""
+  ]
+ },
+ "monodon_monoceros": {
+  "fr": [
+   "Dans sa bouche, presque aucune dent. Il aspire ses proies.",
+   "une glaciologue, au Groenland",
+   "Un dos gris moucheté, sans aileron",
+   "Ils respiraient chacun leur tour dans une fissure de la glace",
+   "Une lance en spirale, plus longue que moi, sortait de l'eau",
+   "On raconte que des rois buvaient dans sa dent pour échapper au poison.",
+   "v",
+   "",
+   "Ils la prenaient pour une corne de licorne. C'était bien une dent, et elle ne protège d'aucun poison."
+  ],
+  "en": [
+   "Hardly any teeth in its mouth. It sucks up its prey.",
+   "a glacier scientist, in Greenland",
+   "A speckled grey back with no fin",
+   "They took turns breathing at a crack in the ice",
+   "A spiral lance, longer than I am, rose from the water",
+   "They say kings drank from its tooth to escape poison.",
+   "v",
+   "",
+   "They took it for a unicorn's horn. It was a tooth, and it protects against no poison."
+  ]
+ },
+ "vulpes_zerda": {
+  "fr": [
+   "Il tire presque toute son eau de ce qu'il mange.",
+   "un chamelier, en Algérie, la nuit",
+   "Plus petit qu'un chat, couleur sable",
+   "Du poil jusque sous les pattes",
+   "Des oreilles beaucoup trop grandes pour lui",
+   "On raconte qu'il entend ses proies marcher sous le sable.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It gets almost all its water from what it eats.",
+   "a camel driver, in Algeria, at night",
+   "Smaller than a cat, sand-coloured",
+   "Fur even under its paws",
+   "Ears far too big for its body",
+   "They say it hears its prey walking under the sand.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "myrmecophaga_tridactyla": {
+  "fr": [
+   "Son corps tourne à 33 °C. Chez toi, ce serait une urgence.",
+   "une cavalière, au Brésil",
+   "Un museau en tube et une queue en balai",
+   "Il marchait sur les poings",
+   "Il plongeait dans une termitière une langue plus longue que mon avant-bras",
+   "On raconte qu'il peut tenir tête à un jaguar.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its body runs at 33 °C. For you, that would be an emergency.",
+   "a rider, in Brazil",
+   "A tube-shaped snout and a tail like a broom",
+   "It walked on its knuckles",
+   "It pushed a tongue longer than my forearm into a termite mound",
+   "They say it can stand up to a jaguar.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "ambystoma_mexicanum": {
+  "fr": [
+   "Son code génétique est environ dix fois plus long que le tien.",
+   "un batelier, sur un canal de Mexico",
+   "Long comme ma main, sans paupières",
+   "Il avait l'air de sourire",
+   "Trois plumeaux de chaque côté de la tête",
+   "On raconte que c'est un dieu qui s'est transformé pour échapper à la mort.",
+   "d",
+   "",
+   "C'est Xolotl, un dieu aztèque, qui lui a donné son nom. L'animal, lui, meurt comme les autres."
+  ],
+  "en": [
+   "Its genetic code is about ten times longer than yours.",
+   "a boatman, on a canal in Mexico City",
+   "As long as my hand, with no eyelids",
+   "It seemed to smile",
+   "Three feathery tufts on each side of its head",
+   "They say it is a god who changed shape to escape death.",
+   "d",
+   "",
+   "The Aztec god Xolotl gave it its name. The animal itself dies like any other."
+  ]
+ },
+ "plecoglossus_altivelis": {
+  "fr": [
+   "Ses dents bougent : elles tiennent à la mâchoire par des ligaments.",
+   "un pêcheur, dans une rivière du Japon",
+   "Long comme ma main, une tache jaune derrière la tête",
+   "Il raclait les galets avec ses dents",
+   "Une fois sorti de l'eau, il sentait le concombre",
+   "On raconte que la plupart naissent et meurent la même année.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its teeth move: they are held to the jaw by ligaments.",
+   "a fisherman, in a river in Japan",
+   "As long as my hand, with a yellow spot behind the head",
+   "It scraped the pebbles with its teeth",
+   "Out of the water, it smelled of cucumber",
+   "They say most of them are born and die in the same year.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "crocodylus_niloticus": {
+  "fr": [
+   "Il ne peut pas tirer la langue : elle est attachée au plancher de sa bouche.",
+   "une pêcheuse, au bord du lac Victoria",
+   "Seuls ses yeux et ses narines dépassaient de l'eau",
+   "Même la gueule fermée, on voyait ses dents",
+   "Plus long que ma barque",
+   "On raconte que l'un d'eux a été trouvé devant une maison de Floride, à un océan de chez lui.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It cannot stick out its tongue: it is attached to the floor of its mouth.",
+   "a fisherwoman, on the shore of Lake Victoria",
+   "Only its eyes and nostrils showed above the water",
+   "Even with its mouth shut, you could see its teeth",
+   "Longer than my boat",
+   "They say one was found outside a house in Florida, an ocean away from home.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "smutsia_temminckii": {
+  "fr": [
+   "Il mâche avec son estomac, grâce aux cailloux qu'il avale.",
+   "un garde de réserve, en Afrique du Sud, la nuit",
+   "Il marchait sur ses pattes arrière",
+   "Couvert d'écailles jusqu'au bout de la queue",
+   "Quand je me suis approché, il s'est roulé en boule",
+   "On raconte que ce qu'il porte sur le dos soigne les malades.",
+   "d",
+   "",
+   "Ses écailles sont en kératine, comme tes ongles. Elles ne soignent rien."
+  ],
+  "en": [
+   "It chews with its stomach, using the stones it swallows.",
+   "a reserve ranger, in South Africa, at night",
+   "It walked on its hind legs",
+   "Covered in scales to the tip of its tail",
+   "When I came closer, it rolled up into a ball",
+   "They say what it wears on its back heals the sick.",
+   "d",
+   "",
+   "Its scales are made of keratin, like your nails. They cure nothing."
+  ]
+ },
+ "saiga_tatarica": {
+  "fr": [
+   "Aucun animal à sabots n'investit autant dans sa grossesse : la portée peut peser plus du tiers de la mère.",
+   "un berger, dans la steppe du Kazakhstan",
+   "De la taille d'un mouton, avec des pattes fines",
+   "Tout le troupeau est parti d'un coup",
+   "Un nez énorme et mou, comme une petite trompe",
+   "On raconte que deux cent mille d'entre eux sont morts en trois semaines.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "No hoofed animal invests as much in pregnancy: the litter can weigh more than a third of its mother.",
+   "a shepherd, on the steppe in Kazakhstan",
+   "The size of a sheep, with thin legs",
+   "The whole herd took off at once",
+   "A huge soft nose, like a small trunk",
+   "They say two hundred thousand of them died in three weeks.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "acipenser_nudiventris": {
+  "fr": [
+   "Son squelette est presque entièrement en cartilage.",
+   "un pêcheur, au bord de la mer Caspienne",
+   "Quatre moustaches sous le museau",
+   "Il aspirait la vase avec une bouche en tuyau",
+   "Cinq rangées de plaques osseuses le long du corps",
+   "On raconte qu'un ver parasite a aidé à le faire disparaître de toute une mer.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its skeleton is almost entirely cartilage.",
+   "a fisherman, by the Caspian Sea",
+   "Four whiskers under its snout",
+   "It sucked up mud with a tube-shaped mouth",
+   "Five rows of bony plates along its body",
+   "They say a parasitic worm helped wipe it out of an entire sea.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "anser_caerulescens": {
+  "fr": [
+   "Son repas ressort en une heure ou deux. Jusqu'à quinze crottes à l'heure.",
+   "une agricultrice, au Québec, un matin d'octobre",
+   "Ils étaient des milliers dans mon champ, et quel vacarme",
+   "Tout blancs, sauf le bout des ailes, noir",
+   "Un bec rose qui a l'air de sourire",
+   "On raconte qu'on a longtemps pris les bleus et les blancs pour deux espèces.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its meal comes back out within an hour or two. Up to fifteen droppings an hour.",
+   "a farmer, in Quebec, one October morning",
+   "There were thousands in my field, and what a racket",
+   "All white, except for the black wingtips",
+   "A pink bill that seems to smile",
+   "They say the blue ones and the white ones were long thought to be two species.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "mola_mola": {
+  "fr": [
+   "Aucun poisson n'a une colonne vertébrale aussi courte pour sa taille.",
+   "une navigatrice, au large des Açores",
+   "De loin, j'ai cru voir l'aileron d'un requin",
+   "Il flottait à la surface, couché sur le côté",
+   "Un disque gris plus haut que large, sans queue",
+   "On raconte qu'une seule femelle peut pondre trois cents millions d'œufs.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "No fish has such a short backbone for its size.",
+   "a sailor, off the Azores",
+   "From afar, I thought I saw a shark's fin",
+   "It floated at the surface, lying on its side",
+   "A grey disc, taller than it is long, with no tail",
+   "They say a single female can lay three hundred million eggs.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "thunnus_thynnus": {
+  "fr": [
+   "S'il s'arrête de nager, il étouffe.",
+   "un marin, au milieu de l'océan",
+   "Plus long que moi, le dos bleu métal, le ventre argenté",
+   "Une rangée de petites nageoires jaunes avant la queue",
+   "Il a foncé dans un banc de poissons sans ralentir",
+   "On raconte que ce poisson fabrique sa propre chaleur.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "If it stops swimming, it suffocates.",
+   "a sailor, in the middle of the ocean",
+   "Longer than I am, metallic blue back, silver belly",
+   "A row of small yellow fins before the tail",
+   "It charged into a shoal of fish without slowing down",
+   "They say this fish makes its own heat.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "loxodonta_africana": {
+  "fr": [
+   "Ses molaires se remplacent six fois. Quand la dernière est usée, il n'en a plus.",
+   "un instituteur, en Tanzanie, par la fenêtre de l'école",
+   "Il pèse des tonnes, et je ne l'ai pas entendu arriver",
+   "Des oreilles grandes comme des draps",
+   "Il a ramassé un fruit avec son nez",
+   "On raconte qu'il entend avec ses pieds.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its molars are replaced six times over. When the last one is worn out, there are no more.",
+   "a schoolteacher, in Tanzania, through the classroom window",
+   "It weighs tonnes, and I never heard it coming",
+   "Ears as big as bed sheets",
+   "It picked up a fruit with its nose",
+   "They say it hears with its feet.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "melanocetus_johnsonii": {
+  "fr": [
+   "Elle peut avaler plus gros qu'elle.",
+   "une pilote de sous-marin, au fond de l'Atlantique",
+   "Toute noire, grosse comme un pamplemousse",
+   "Une bouche presque aussi large que son corps",
+   "Une petite lampe au bout d'une tige",
+   "On raconte que la lumière qu'elle porte est vivante.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It can swallow prey bigger than itself.",
+   "a submarine pilot, at the bottom of the Atlantic",
+   "All black, as big as a grapefruit",
+   "A mouth almost as wide as its body",
+   "A small lamp at the end of a rod",
+   "They say the light it carries is alive.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "opisthoteuthis": {
+  "fr": [
+   "Une petite coquille molle, cachée à l'intérieur, lui soutient le corps.",
+   "un biologiste, au large de la Californie, devant l'écran de son robot sous-marin",
+   "Orange, et plate comme une galette",
+   "Deux petites nageoires qui battent comme des oreilles",
+   "Des bras reliés par une peau, comme une jupe",
+   "On raconte que sa cousine de cinéma apparaît dans « Le Monde de Nemo ».",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "A small soft shell hidden inside supports its body.",
+   "a biologist, off California, watching her underwater robot's screen",
+   "Orange, and flat as a pizza",
+   "Two little fins that flap like ears",
+   "Arms joined by skin, like a skirt",
+   "They say its film star cousin appears in \"Finding Nemo\".",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "pongo_abelii": {
+  "fr": [
+   "Le petit peut téter jusqu'à huit ans. C'est le record des mammifères sauvages.",
+   "une botaniste, dans une forêt d'Indonésie",
+   "Il s'était fait un lit de branches, tout en haut d'un arbre",
+   "Des bras qui descendent jusqu'aux chevilles",
+   "De longs poils roux",
+   "On raconte que l'un d'eux s'est soigné tout seul, avec un pansement de plantes.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "The young may suckle until the age of eight. That is the record among wild mammals.",
+   "a botanist, in a forest in Indonesia",
+   "It had made itself a bed of branches at the very top of a tree",
+   "Arms that reach down to its ankles",
+   "Long red hair",
+   "They say one of them healed itself with a plant dressing.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "canis_simensis": {
+  "fr": [
+   "Il vit en meute, mais chacun part chasser seul, parce qu'il mange de petits rongeurs.",
+   "une bergère, dans les montagnes d'Éthiopie",
+   "On dirait un renard, mais il est aussi grand que mon chien",
+   "Roux, avec la gorge blanche et de longues pattes",
+   "Il léchait des fleurs, et il est reparti le museau couvert de pollen",
+   "On raconte qu'il lèche les fleurs, comme une abeille.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It lives in a pack, but each one hunts alone, because it eats small rodents.",
+   "a shepherdess, in the mountains of Ethiopia",
+   "It looks like a fox, but it is as tall as my dog",
+   "Red, with a white throat and long legs",
+   "It came back from the flowers with its muzzle covered in pollen",
+   "They say it licks flowers, like a bee.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "rhinoceros_unicornis": {
+  "fr": [
+   "Il se bat surtout avec ses dents du bas.",
+   "un cueilleur de thé, dans le nord-est de l'Inde",
+   "Il pèse près de deux tonnes, et il a traversé la rivière à la nage",
+   "Une peau en plaques, comme une armure",
+   "Une seule corne",
+   "On raconte qu'il n'en restait que deux cents, puis qu'ils sont revenus.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It fights mostly with its lower teeth.",
+   "a tea picker, in north-east India",
+   "It weighs nearly two tonnes, and it swam across the river",
+   "Skin in plates, like armour",
+   "A single horn",
+   "They say only two hundred were left, and then they came back.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "panthera_tigris": {
+  "fr": [
+   "Aucun félin vivant n'a d'aussi longues canines.",
+   "un garde forestier, dans le centre de l'Inde",
+   "Les singes ont crié bien avant que je le voie",
+   "Deux taches blanches derrière les oreilles",
+   "Des rayures noires sur un pelage orange",
+   "On raconte que son territoire sent le riz parfumé.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "No living cat has canines as long.",
+   "a forest ranger, in central India",
+   "The monkeys screamed long before I saw it",
+   "Two white spots behind its ears",
+   "Black stripes on an orange coat",
+   "They say its territory smells of fragrant rice.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "ursus_arctos": {
+  "fr": [
+   "Des mois couché sans manger, et ses muscles restent presque intacts.",
+   "une gardienne de parc, en Alaska",
+   "Une bosse entre les épaules",
+   "Dans la boue, des traces de griffes longues comme mes doigts",
+   "Debout dans la cascade, il attendait que les saumons sautent",
+   "On raconte qu'un concours récompense chaque année le plus gras.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Months lying down without eating, and its muscles stay almost intact.",
+   "a park ranger, in Alaska",
+   "A hump between the shoulders",
+   "In the mud, tracks of claws as long as my fingers",
+   "Standing in the waterfall, it waited for the salmon to jump",
+   "They say a contest crowns the fattest one every year.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "struthio_camelus": {
+  "fr": [
+   "C'est le seul oiseau qui urine à part.",
+   "un camionneur, au Kenya",
+   "Un long cou presque nu et des plumes noires",
+   "Il courait aussi vite que mon camion",
+   "Il a laissé des traces à deux doigts",
+   "On raconte qu'aucun animal terrestre n'a d'aussi gros yeux.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It is the only bird that passes urine separately.",
+   "a lorry driver, in Kenya",
+   "A long, almost bare neck and black feathers",
+   "It ran as fast as my lorry",
+   "It left two-toed tracks",
+   "They say no land animal has bigger eyes.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "megaptera_novaeangliae": {
+  "fr": [
+   "Sa voix vient d'un coussin de graisse, dans sa gorge.",
+   "une kayakiste, aux îles Cook",
+   "Un souffle, puis un dos long comme un autobus",
+   "De grosses verrues sur toute la tête",
+   "Il a sauté hors de l'eau, avec deux nageoires immenses",
+   "On raconte qu'ils chantent tous la même chanson, et qu'elle change comme une mode.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its voice comes from a cushion of fat in its throat.",
+   "a kayaker, in the Cook Islands",
+   "A breath, then a back as long as a bus",
+   "Bumps all over its head",
+   "It leapt out of the water, with two immense fins",
+   "They say they all sing the same song, and that it changes like a fashion.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "tursiops_truncatus": {
+  "fr": [
+   "Il ne sent aucune odeur.",
+   "un plaisancier, en Floride",
+   "Gris, avec un trou pour respirer sur le dessus de la tête",
+   "Il jouait dans les vagues de mon bateau",
+   "Il sifflait sans ouvrir la bouche",
+   "On raconte que chacun d'eux a un prénom.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It cannot smell anything.",
+   "a boater, in Florida",
+   "Grey, with a breathing hole on top of its head",
+   "It played in the waves of my boat",
+   "It whistled without opening its mouth",
+   "They say each one has a name of its own.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "procyon_lotor": {
+  "fr": [
+   "Ses pattes arrière se retournent vers l'arrière : il descend des arbres la tête la première.",
+   "un concierge de Montréal, à trois heures du matin",
+   "Des empreintes comme de petites mains",
+   "Une queue à anneaux",
+   "Il portait un masque noir et il a ouvert ma poubelle",
+   "On raconte qu'il ouvre des serrures, et qu'il n'oublie pas une astuce avant trois ans.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its hind feet turn backwards: it climbs down trees head first.",
+   "a caretaker in Montreal, at three in the morning",
+   "Tracks like tiny hands",
+   "A ringed tail",
+   "It wore a black mask and it opened my dustbin",
+   "They say it opens locks, and does not forget a trick for three years.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "odontodactylus_scyllarus": {
+  "fr": [
+   "Un seul de ses yeux suffit pour voir en relief.",
+   "un plongeur, en Australie",
+   "Long comme ma main, vert, bleu et rouge",
+   "Des yeux sur des tiges, chacun regarde où il veut",
+   "Il a cassé la coquille d'un crabe d'un seul coup de poing",
+   "On raconte que son coup de poing accélère comme une balle de fusil.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "A single eye is enough for it to see depth.",
+   "a diver, in Australia",
+   "As long as my hand, green, blue and red",
+   "Eyes on stalks, each looking where it wants",
+   "It broke a crab's shell with a single punch",
+   "They say its punch accelerates like a bullet.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "salmo_salar": {
+  "fr": [
+   "En passant de la rivière à la mer, ses branchies se mettent à travailler à l'envers.",
+   "un pêcheur, en Gaspésie, au pied d'une chute",
+   "Argenté, avec des points noirs",
+   "Il sautait contre la chute, encore et encore",
+   "La mâchoire du bas recourbée en crochet",
+   "On raconte qu'il retrouve sa maison à l'odeur.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "When it moves from the river to the sea, its gills start working in reverse.",
+   "a fisherman, in Gaspésie, Quebec, at the foot of a waterfall",
+   "Silver, with black spots",
+   "It jumped at the waterfall, again and again",
+   "A lower jaw curved into a hook",
+   "They say it finds its way home by smell.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "sphyrna_mokarran": {
+  "fr": [
+   "Il nage souvent couché sur le côté : ça le fatigue moins.",
+   "un photographe sous-marin, dans les Caraïbes",
+   "Un aileron immense, en forme de faux",
+   "Il balayait le sable avec sa tête, comme un détecteur de métaux",
+   "Un œil à chaque bout de la tête",
+   "On raconte qu'il voit tout autour de lui, sans bouger.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It often swims lying on its side: it is less tiring.",
+   "an underwater photographer, in the Caribbean",
+   "A huge, sickle-shaped fin",
+   "It swept the sand with its head, like a metal detector",
+   "An eye at each end of its head",
+   "They say it sees all around itself without moving.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "ceratotherium_simum": {
+  "fr": [
+   "Il laisse ses messages dans un tas de crottes que tout le monde partage.",
+   "une vétérinaire, au Kenya",
+   "Plus de deux tonnes, avec une bosse sur la nuque",
+   "Une bouche large et droite : il broutait comme une tondeuse",
+   "Deux cornes sur le nez",
+   "On raconte que, d'une partie de sa famille, il ne reste que deux femelles.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It leaves its messages in a pile of dung that everyone shares.",
+   "a vet, in Kenya",
+   "More than two tonnes, with a hump on the back of its neck",
+   "A wide, straight mouth: it grazed like a lawnmower",
+   "Two horns on its nose",
+   "They say that of one branch of its family, only two females remain.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "panthera_leo": {
+  "fr": [
+   "Ses cordes vocales sont carrées. Chez la plupart des animaux, elles sont triangulaires.",
+   "un chauffeur en panne, en Tanzanie",
+   "Couché à l'ombre, il n'a pas bougé de la journée",
+   "Un pelage couleur d'herbe sèche, une touffe noire au bout de la queue",
+   "La nuit, je l'ai entendu à des kilomètres",
+   "On raconte que les femelles choisissent leur compagnon à la couleur de ses cheveux. Plus c'est sombre, mieux c'est.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its vocal cords are square. In most animals they are triangular.",
+   "a driver whose truck broke down, in Tanzania",
+   "It lay in the shade and did not move all day",
+   "A coat the colour of dry grass, a black tuft at the tip of the tail",
+   "At night I heard it from kilometres away",
+   "They say the females pick their mate by the colour of his hair. The darker, the better.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "giraffa_camelopardalis": {
+  "fr": [
+   "Sa tension artérielle est plus de deux fois celle de la plupart des mammifères. Chez lui, c'est normal.",
+   "une photographe, au Kenya, sur le toit de son camion",
+   "Il mange des branches pleines d'épines sans broncher",
+   "Une langue sombre, longue comme mon avant-bras",
+   "Même debout sur le toit, je devais lever la tête pour voir la sienne",
+   "On raconte qu'il croque des os, alors qu'il ne vit que de feuilles.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Its blood pressure is more than twice that of most mammals. For this animal, that is normal.",
+   "a photographer, in Kenya, on the roof of her truck",
+   "It eats branches full of thorns without flinching",
+   "A dark tongue, as long as my forearm",
+   "Even standing on the roof, I had to look up to see its head",
+   "They say it chews on bones, though it lives on leaves.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "octopus_vulgaris": {
+  "fr": [
+   "Chaque bouchée traverse son cerveau : il a la forme d'un anneau, et l'œsophage passe au milieu.",
+   "un plongeur, près de Marseille, la nuit",
+   "Il s'est glissé dans une fente où je n'aurais pas passé le poing",
+   "Il a changé de couleur en me voyant",
+   "Huit bras, presque aussi longs que les miens",
+   "On raconte qu'un animal d'aquarium a trouvé le gagnant de huit matchs de suite, pendant la Coupe du monde de football de 2010.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Every mouthful passes through its brain, which is ring-shaped with the gullet running through the middle.",
+   "a diver, near Marseille, at night",
+   "It slipped into a crack too narrow for my fist",
+   "It changed colour when it saw me",
+   "Eight arms, almost as long as mine",
+   "They say an aquarium animal picked the winner of eight matches in a row during the 2010 football World Cup.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "homarus_americanus": {
+  "fr": [
+   "Ses dents sont dans son estomac.",
+   "une plongeuse, en Nouvelle-Écosse",
+   "Il marchait lentement sur le fond, en pleine nuit",
+   "Deux longues antennes, jamais au repos",
+   "Quand je me suis approchée, il a filé à reculons d'un coup de queue",
+   "On raconte que, pour se parler, ils s'urinent au visage.",
+   "v",
+   "Deux grosses pinces différentes : l'une écrase, l'autre coupe",
+   ""
+  ],
+  "en": [
+   "Its teeth are in its stomach.",
+   "a diver, in Nova Scotia",
+   "It walked slowly along the bottom in the dead of night",
+   "Two long antennae, never still",
+   "When I came close, it shot off backwards with a flick of its tail",
+   "They say that to talk to each other, they pee in each other's faces.",
+   "v",
+   "Two big claws that do not match: one crushes, the other cuts",
+   ""
+  ]
+ },
+ "hippocampus_hippocampus": {
+  "fr": [
+   "Coupe sa queue en tranches : elles sont carrées. Une queue ronde s'écraserait plus facilement.",
+   "une biologiste, aux îles Baléares, avec un masque et un tuba",
+   "Plus petit que ma main, accroché à un brin d'herbe",
+   "Ses yeux bougent chacun de leur côté",
+   "Il nage debout, le menton rentré",
+   "On raconte que, dans cette famille, c'est le père qui accouche.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "Slice its tail and the slices are square. A round tail would crush more easily.",
+   "a biologist, in the Balearic Islands, with a mask and snorkel",
+   "Smaller than my hand, holding on to a blade of grass",
+   "Its eyes move independently",
+   "It swims upright, chin tucked in",
+   "They say that in this family, it is the father who gives birth.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "orcinus_orca": {
+  "fr": [
+   "Il a cinq doigts à chaque main. Personne ne les voit jamais.",
+   "un gardien de phare, en Alaska",
+   "Un dos noir, un ventre blanc",
+   "Un ovale blanc derrière l'œil",
+   "Un aileron plus haut que moi",
+   "On raconte que chaque clan a son dialecte, et que les grands-mères savent où aller quand la nourriture manque.",
+   "v",
+   "",
+   ""
+  ],
+  "en": [
+   "It has five fingers on each hand. Nobody ever sees them.",
+   "a lighthouse keeper, in Alaska",
+   "A black back, a white belly",
+   "A white oval behind the eye",
+   "A fin taller than I am",
+   "They say every clan has its own dialect, and that the grandmothers know where to go when food runs short.",
+   "v",
+   "",
+   ""
+  ]
+ },
+ "bradypus_variegatus": {
+  "fr": [
+   "Il a jusqu'à dix vertèbres au cou. Presque tous les mammifères en ont sept, toi compris.",
+   "un guide, dans une forêt du Panama",
+   "De loin, je l'ai pris pour un paquet de feuilles",
+   "En une semaine, je ne l'ai vu descendre de son arbre qu'une seule fois",
+   "Un masque sombre autour des yeux, du vert dans les poils",
+   "On raconte qu'un jardin pousse sur son dos, et que des papillons y habitent.",
+   "v",
+   "Pendu par les griffes, il a tourné la tête presque jusqu'à voir derrière lui",
+   ""
+  ],
+  "en": [
+   "It has up to ten neck bones. Almost every mammal has seven, you included.",
+   "a guide, in a forest in Panama",
+   "From afar, I took it for a clump of leaves",
+   "In a whole week, I saw it come down from its tree only once",
+   "A dark mask around the eyes, some green in its fur",
+   "They say a garden grows on its back, and that moths live in it.",
+   "v",
+   "Hanging by its claws, it turned its head almost all the way round to look behind it",
+   ""
+  ]
+ },
+ "dryocopus_martius": {
+  "fr": [
+   "Les os de sa langue sont si longs qu'ils font le tour de son crâne.",
+   "une randonneuse, dans une forêt de Lituanie",
+   "Gros comme une corneille, d'une seule couleur",
+   "Il avait creusé une grande entrée ovale dans un vieux hêtre",
+   "Du rouge sur la tête",
+   "On raconte que son crâne amortit les chocs, comme un casque.",
+   "d",
+   "Il tapait si fort sur l'arbre que je l'ai entendu avant de le voir",
+   "Des vidéos au ralenti ont montré le contraire en 2022 : sa tête frappe comme un marteau, sans rien amortir."
+  ],
+  "en": [
+   "The bones of its tongue are so long that they wrap around its skull.",
+   "a hiker, in a forest in Lithuania",
+   "As big as a crow, a single colour",
+   "It had dug a big oval entrance in an old tree",
+   "Red on its head",
+   "They say its skull absorbs shocks, like a helmet.",
+   "d",
+   "It hammered the tree so hard that I heard it before I saw it",
+   "Slow-motion footage showed the opposite in 2022: its head strikes like a hammer and absorbs nothing."
+  ]
+ },
+ "carapus_bermudensis": {
+  "fr": [
+   "Son anus se trouve juste derrière sa tête.",
+   "une plongeuse, en Sicile, au petit matin",
+   "Il ondulait comme une petite anguille",
+   "Long comme ma main, presque transparent",
+   "Pas d'écailles, pas de nageoire au bout : son corps finit en pointe",
+   "On raconte qu'il passe ses journées dans le derrière d'un autre animal.",
+   "v",
+   "Il est entré à reculons dans un autre animal",
+   ""
+  ],
+  "en": [
+   "Its anus sits just behind its head.",
+   "a diver, in Sicily, early in the morning",
+   "It rippled along like a tiny eel",
+   "As long as my hand, almost transparent",
+   "No scales, no fin at the end: its body tapers to a point",
+   "They say it spends its days inside another animal's backside.",
+   "v",
+   "It backed into another animal",
+   ""
+  ]
+ },
+ "euperipatoides_velvet": {
+  "fr": [
+   "Ses pattes n'ont ni os ni articulation. Elles sont creuses et tiennent grâce à la pression d'un liquide.",
+   "un forestier, en Australie, en soulevant une souche",
+   "Deux petites antennes, une peau bleu-noir",
+   "Long comme mon doigt, une trentaine de pattes molles",
+   "Sec et doux au toucher, alors que tout était humide autour",
+   "On raconte que sa famille marchait déjà au fond des mers, bien avant les dinosaures.",
+   "v",
+   "Il a craché deux jets de colle sur un insecte",
+   ""
+  ],
+  "en": [
+   "Its legs have no bones and no joints. They are hollow and held firm by fluid pressure.",
+   "a forester, in Australia, lifting a stump",
+   "Two small antennae, blue-black skin",
+   "As long as my finger, about thirty soft legs",
+   "Dry and soft to the touch, though everything around it was damp",
+   "They say its family was already walking the sea floor, long before the dinosaurs.",
+   "v",
+   "It fired two jets of glue at an insect",
+   ""
+  ]
+ }
+}
