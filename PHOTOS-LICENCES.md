@@ -82,6 +82,15 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Bernard-l'ermite terrestre : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
 - Carpe commune : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
 - Grand pic : « Pileated Woodpecker » par Innovation Studio, CC BY 4.0, https://sketchfab.com/3d-models/pileated-woodpecker-4474051b2496481fa9e59d89531f3cbc
+- Casoar à casque : « Blue-headed Cassowary » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/blue-headed-cassowary-0fdc2af316ad4303b959a3440b5d01ad
+- Capybara : « Capybara » par artoire, CC BY 4.0, https://sketchfab.com/3d-models/capybara-56845a31b9ec41f6b4124b9a7ecb64b8
+- Oryctérope (cochon de terre) : « Aardvark » par soniarocha29702, CC BY 4.0, https://sketchfab.com/3d-models/aardvark-a28e13903b104689b913a58234b37f2f
+- Lycaon : « African wild dog (Lycaon pictus) Dog 3d model » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/african-wild-dog-lycaon-pictus-dog-3d-model-3a60f5bc707246cb9a3d6bab97d0b47e
+- Tatou à neuf bandes : « Armadillo » par RISD Nature Lab, CC BY 4.0, https://sketchfab.com/3d-models/armadillo-1d86c64b646048d38e8a74fc18fa7e4d
+- Dromadaire : « Camel » par local.yany, CC BY 4.0, https://sketchfab.com/3d-models/camel-4431e22e592c4cf1a126c11c3771a811
+- Castor du Canada : « Realistic Beaver (Castor) » par HAND0MEfock, CC BY 4.0, https://sketchfab.com/3d-models/realistic-beaver--castor-3d-model-22a9c6ddffae447fb3886d61df1a522c
+- Hyène tachetée : « Realistic Spotted Hyena - Sloping Back » par Pigcraft, CC BY 4.0, https://sketchfab.com/3d-models/realistic-spotted-hyena-sloping-back-54ac4a16d0e74ccbafc960f216996fc9
+- Gorille des plaines de l'Ouest : « Silverback Gorilla Figurine » par Tyler Jackson, CC BY 4.0, https://sketchfab.com/3d-models/silverback-gorilla-figurine-926e2a5d9b7a4ff883f8957b3d5b3dc4
 - Toucan toco (modes holographiques) : « Toco Toucan Bird 3D Model Free » par iRahulRajput, CC BY 4.0
 - Crabe des cocotiers (modes holographiques) : « Coconut Crab Birgus latro » par le Western Australian Museum, CC BY 4.0
 
@@ -103,11 +112,11 @@ Bruitage de l'hologramme (Pixabay, licence de contenu Pixabay) :
 
 Sons de nature (extraits découpés, adoucis et mis en boucle) :
 - `assets/sfx/nature-foret.mp3` : tiré de « ambient-forest-soundscape » (source à compléter).
-- `assets/sfx/nature-oiseaux.mp3` : tiré de « SOUND-birds » n° 457856 (source à compléter).
-- `assets/sfx/nature-insectes.mp3` : tiré de « insect_sound » n° 206330 (source à compléter).
+- `assets/sfx/nature-oiseaux.mp3` : tiré de « SOUND-birds », Pixabay (n° 457856), auteur à compléter.
+- `assets/sfx/nature-insectes.mp3` : tiré de « insect_sound », Pixabay (n° 206330), auteur à compléter.
 - `assets/sfx/nature-mer.mp3` : tiré de « underwster-sounds-ambient » (source à compléter).
-- `assets/sfx/nature-vagues.mp3` : tiré de « ocean-waves » n° 372489 (source à compléter).
-- `assets/sfx/nature-vent.mp3` : tiré de « wind » n° 402331 (source à compléter).
-- `assets/sfx/nature-riviere.mp3` : tiré de « sound-of-flowing-river » n° 346329 (source à compléter).
+- `assets/sfx/nature-vagues.mp3` : « Soothing Ocean Waves » par DRAGON-STUDIO, Pixabay (n° 372489), licence de contenu Pixabay. https://pixabay.com/fr/sound-effects/nature-soothing-ocean-waves-372489/
+- `assets/sfx/nature-vent.mp3` : tiré de « wind », Pixabay (n° 402331), auteur à compléter.
+- `assets/sfx/nature-riviere.mp3` : tiré de « sound-of-flowing-river », Pixabay (n° 346329), auteur à compléter.
 
 Tous les autres sons (cloches, éclats, projecteur, balayage, ambiance, bougie) sont synthétisés dans le navigateur par le code de l'Atlas.

@@ -4481,5 +4481,599 @@
     "w": "Some ducks nest in trees and cannot dig a hole themselves."
    }
   }
+ },
+ "casuarius_casuarius": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays vit-il, en plus de la Papouasie-Nouvelle-Guinée ?",
+    "o": [
+     "En Australie",
+     "En Nouvelle-Zélande",
+     "À Madagascar",
+     "Au Sri Lanka"
+    ],
+    "w": "On le croise dans les forêts tropicales du nord du Queensland."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is it found in, besides Papua New Guinea?",
+    "o": [
+     "Australia",
+     "New Zealand",
+     "Madagascar",
+     "Sri Lanka"
+    ],
+    "w": "It lives in the tropical forests of northern Queensland."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quelle couleur sont ses œufs ?",
+    "o": [
+     "Verts",
+     "Rouges",
+     "Noirs",
+     "Dorés"
+    ],
+    "w": "Posés sur un lit de feuilles, ils se remarquent à peine."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What colour are its eggs?",
+    "o": [
+     "Green",
+     "Red",
+     "Black",
+     "Golden"
+    ],
+    "w": "Laid on a bed of leaves, they are hard to spot."
+   }
+  }
+ },
+ "hydrochoerus_hydrochaeris": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "Pourquoi ses yeux et ses narines sont-ils placés si haut sur sa tête ?",
+    "o": [
+     "Pour voir et respirer, le corps caché sous l'eau",
+     "Pour sentir les fruits dans les arbres",
+     "Pour se protéger du sable en courant",
+     "Pour mieux entendre ses petits la nuit"
+    ],
+    "w": "Il se cache dans l'eau en ne laissant dépasser que le haut de la tête."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "Why are its eyes and nostrils set so high on its head?",
+    "o": [
+     "To see and breathe while its body hides underwater",
+     "To smell the fruit hanging in trees",
+     "To keep sand out while it runs",
+     "To hear its young better at night"
+    ],
+    "w": "It hides in the water with only the top of its head showing."
+   }
+  },
+  "final": {
+   "a": 1,
+   "fixed": true,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien de temps peut-il tenir sous l'eau sans respirer ?",
+    "o": [
+     "Dix secondes",
+     "Cinq minutes",
+     "Une demi-heure",
+     "Deux heures"
+    ],
+    "w": "C'est assez pour échapper à un jaguar resté sur la rive."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How long can it stay underwater without breathing?",
+    "o": [
+     "Ten seconds",
+     "Five minutes",
+     "Half an hour",
+     "Two hours"
+    ],
+    "w": "That is enough to escape a jaguar waiting on the bank."
+   }
+  }
+ },
+ "orycteropus_afer": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Continent",
+    "q": "Sur quel continent vit-il ?",
+    "o": [
+     "En Afrique",
+     "En Asie",
+     "En Australie",
+     "En Amérique du Sud"
+    ],
+    "w": "On le trouve au sud du Sahara, dans les savanes et les forêts claires."
+   },
+   "en": {
+    "t": "Continent",
+    "q": "Which continent does it live on?",
+    "o": [
+     "Africa",
+     "Asia",
+     "Australia",
+     "South America"
+    ],
+    "w": "It lives south of the Sahara, in savannas and open woodland."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que deviennent ses vieux terriers ?",
+    "o": [
+     "D'autres animaux s'y installent",
+     "Ils se remplissent de miel",
+     "Il y enterre ses provisions",
+     "Il les rebouche chaque matin"
+    ],
+    "w": "Des hyènes, des chouettes, des lièvres et même des pythons y trouvent un abri."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What happens to its old burrows?",
+    "o": [
+     "Other animals move in",
+     "They fill up with honey",
+     "It buries its food there",
+     "It fills them in every morning"
+    ],
+    "w": "Hyenas, owls, hares and even pythons find shelter in them."
+   }
+  }
+ },
+ "lycaon_pictus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Après la chasse, qui mange en premier ?",
+    "o": [
+     "Les petits",
+     "Le couple dominant",
+     "Les meilleurs coureurs",
+     "Les plus âgés"
+    ],
+    "w": "Dès qu'ils mangent de la viande, ils passent même avant le couple dominant."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "After a hunt, who eats first?",
+    "o": [
+     "The pups",
+     "The dominant pair",
+     "The best runners",
+     "The oldest"
+    ],
+    "w": "Once they can eat meat, they even go before the dominant pair."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quel record détient-il parmi les chiens sauvages, les loups et les renards ?",
+    "o": [
+     "Les plus grandes portées",
+     "Les plus longues dents",
+     "La plus longue vie",
+     "La plus petite taille"
+    ],
+    "w": "Une femelle a dix petits en moyenne, et parfois seize."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which record does it hold among wild dogs, wolves and foxes?",
+    "o": [
+     "The largest litters",
+     "The longest teeth",
+     "The longest life",
+     "The smallest size"
+    ],
+    "w": "A female has ten pups on average, and sometimes sixteen."
+   }
+  }
+ },
+ "dasypus_novemcinctus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Comment peut-il traverser une rivière ?",
+    "o": [
+     "En marchant au fond",
+     "En sautant d'arbre en arbre",
+     "En creusant un tunnel dessous",
+     "Sur le dos d'un autre animal"
+    ],
+    "w": "Il retient son souffle jusqu'à six minutes. Il sait aussi avaler de l'air pour flotter."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "How can it cross a river?",
+    "o": [
+     "By walking along the bottom",
+     "By jumping from tree to tree",
+     "By digging a tunnel under it",
+     "On another animal's back"
+    ],
+    "w": "It holds its breath for up to six minutes. It can also swallow air to float."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quelle maladie humaine attrape-t-il, comme très peu d'autres animaux ?",
+    "o": [
+     "La lèpre",
+     "La varicelle",
+     "La rougeole",
+     "La coqueluche"
+    ],
+    "w": "Il aide les chercheurs à étudier cette maladie très ancienne."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which human disease can it catch, like very few other animals?",
+    "o": [
+     "Leprosy",
+     "Chickenpox",
+     "Measles",
+     "Whooping cough"
+    ],
+    "w": "It helps researchers study this very old disease."
+   }
+  }
+ },
+ "camelus_dromedarius": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "Que contient sa bosse ?",
+    "o": [
+     "De la graisse",
+     "De l'eau",
+     "De l'air",
+     "Du muscle"
+    ],
+    "w": "C'est une réserve d'énergie pour les jours sans nourriture. Il n'y stocke pas d'eau."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What is inside its hump?",
+    "o": [
+     "Fat",
+     "Water",
+     "Air",
+     "Muscle"
+    ],
+    "w": "It is an energy store for days without food. It does not keep water there."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Dans quel pays vit-il en liberté, sans maître, depuis le XIXe siècle ?",
+    "o": [
+     "En Australie",
+     "Au Mexique",
+     "En Espagne",
+     "En Afrique du Sud"
+    ],
+    "w": "On l'y avait amené pour traverser le désert. Des troupeaux entiers sont retournés à la vie sauvage."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "In which country has it lived free, with no owner, since the 19th century?",
+    "o": [
+     "Australia",
+     "Mexico",
+     "Spain",
+     "South Africa"
+    ],
+    "w": "It was brought there to cross the desert. Whole herds went back to living wild."
+   }
+  }
+ },
+ "castor_canadensis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Pourquoi construit-il un barrage ?",
+    "o": [
+     "Pour créer un étang autour de sa hutte",
+     "Pour attraper des poissons",
+     "Pour ralentir les bateaux",
+     "Pour faire sécher son bois"
+    ],
+    "w": "L'eau profonde garde les prédateurs à distance et cache l'entrée de sa maison."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "Why does it build a dam?",
+    "o": [
+     "To make a pond around its lodge",
+     "To catch fish",
+     "To slow down boats",
+     "To dry its wood"
+    ],
+    "w": "Deep water keeps predators away and hides the entrance to its home."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que réveille un simple bruit d'eau qui coule chez lui ?",
+    "o": [
+     "L'envie de boucher la fuite",
+     "L'envie de dormir",
+     "Une grande peur",
+     "L'appel de ses petits"
+    ],
+    "w": "Des chercheurs ont passé un enregistrement près d'un étang : il est venu couvrir le son de branches et de boue."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does the mere sound of running water trigger in it?",
+    "o": [
+     "The urge to plug the leak",
+     "The urge to sleep",
+     "Great fear",
+     "A call to its young"
+    ],
+    "w": "Researchers played a recording near a pond: it came and covered the sound with branches and mud."
+   }
+  }
+ },
+ "crocuta_crocuta": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Qui commande le plus souvent dans le clan ?",
+    "o": [
+     "Les femelles",
+     "Les jeunes mâles",
+     "Le mâle le plus gros",
+     "Personne"
+    ],
+    "w": "Une fille de haut rang prend la place de sa mère, avec l'appui du reste du clan."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "Who usually rules the clan?",
+    "o": [
+     "The females",
+     "The young males",
+     "The biggest male",
+     "Nobody"
+    ],
+    "w": "A high-ranking daughter takes her mother's place, with the clan's support."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quel animal est-elle la plus proche parente ?",
+    "o": [
+     "La mangouste",
+     "Le loup",
+     "Le renard",
+     "L'ours"
+    ],
+    "w": "Elle ressemble à un chien, mais elle appartient à la même branche que les chats et les mangoustes."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which animal is its closest relative?",
+    "o": [
+     "The mongoose",
+     "The wolf",
+     "The fox",
+     "The bear"
+    ],
+    "w": "It looks like a dog, but it belongs to the same branch as cats and mongooses."
+   }
+  }
+ },
+ "gorilla_gorilla": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Repas",
+    "q": "Que mange-t-il surtout ?",
+    "o": [
+     "Des feuilles, des tiges et des fruits",
+     "Des singes plus petits",
+     "Des poissons de rivière",
+     "Du miel et des œufs"
+    ],
+    "w": "Il ajoute parfois des fourmis ou des termites au menu."
+   },
+   "en": {
+    "t": "Diet",
+    "q": "What does it mostly eat?",
+    "o": [
+     "Leaves, stems and fruit",
+     "Smaller monkeys",
+     "River fish",
+     "Honey and eggs"
+    ],
+    "w": "It sometimes adds ants or termites to the menu."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Où dort-il ?",
+    "o": [
+     "Dans un nid qu'il refait chaque soir",
+     "Dans une grotte, toujours la même",
+     "Debout contre un tronc",
+     "Dans un terrier qu'il creuse"
+    ],
+    "w": "Il plie des branches et des feuilles, au sol ou dans un arbre, puis s'installe au milieu."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Where does it sleep?",
+    "o": [
+     "In a nest it makes again every evening",
+     "In a cave, always the same one",
+     "Standing against a trunk",
+     "In a burrow it digs"
+    ],
+    "w": "It bends branches and leaves, on the ground or in a tree, then settles in the middle."
+   }
+  }
+ },
+ "ramphastos_toco": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Où pond-il ses œufs ?",
+    "o": [
+     "Dans un trou d'arbre",
+     "Sur le sable d'une rivière",
+     "Dans un nid flottant",
+     "Au fond d'une grotte"
+    ],
+    "w": "Il s'installe souvent dans une cavité déjà creusée, puis l'agrandit."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "Where does it lay its eggs?",
+    "o": [
+     "In a tree hole",
+     "On river sand",
+     "In a floating nest",
+     "At the back of a cave"
+    ],
+    "w": "It often moves into a hole that is already there, then makes it bigger."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment ses doigts sont-ils placés ?",
+    "o": [
+     "Deux devant, deux derrière",
+     "Trois devant, un derrière",
+     "Quatre devant",
+     "Un devant, trois derrière"
+    ],
+    "w": "Les pics et les perroquets ont les mêmes pieds. C'est parfait pour serrer une branche."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How are its toes arranged?",
+    "o": [
+     "Two in front, two behind",
+     "Three in front, one behind",
+     "Four in front",
+     "One in front, three behind"
+    ],
+    "w": "Woodpeckers and parrots have the same feet. They are perfect for gripping a branch."
+   }
+  }
+ },
+ "birgus_latro": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Comportement",
+    "q": "Où ses petits passent-ils le tout début de leur vie ?",
+    "o": [
+     "Dans la mer",
+     "Dans un cocotier",
+     "Dans une rivière",
+     "Sous le sable sec"
+    ],
+    "w": "Les larves flottent quelques semaines dans l'océan, puis gagnent la terre ferme."
+   },
+   "en": {
+    "t": "Behaviour",
+    "q": "Where do its young spend the very start of their life?",
+    "o": [
+     "In the sea",
+     "In a coconut palm",
+     "In a river",
+     "Under dry sand"
+    ],
+    "w": "The larvae drift in the ocean for a few weeks, then move onto land."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De qui est-il un très proche parent ?",
+    "o": [
+     "Du bernard-l'ermite",
+     "Du homard",
+     "Du scorpion",
+     "De la crevette"
+    ],
+    "w": "Jeune, il porte lui aussi une coquille vide sur le dos. Il s'en passe en grandissant."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which animal is it closely related to?",
+    "o": [
+     "The hermit crab",
+     "The lobster",
+     "The scorpion",
+     "The shrimp"
+    ],
+    "w": "When young, it also carries an empty shell on its back. It does without one as it grows."
+   }
+  }
  }
 }

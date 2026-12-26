@@ -702,5 +702,147 @@
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/3d-models/pileated-woodpecker-4474051b2496481fa9e59d89531f3cbc",
   "yaw": 0.79
+ },
+ "casuarius_casuarius": {
+  "file": "models/casuarius_casuarius.glb",
+  "title": "Blue-headed Cassowary",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/blue-headed-cassowary-0fdc2af316ad4303b959a3440b5d01ad",
+  "yaw": 0.6,
+  "roue": {
+   "m": "land",
+   "size": 0.85,
+   "yw": 34,
+   "walk": 1
+  }
+ },
+ "hydrochoerus_hydrochaeris": {
+  "file": "models/hydrochoerus_hydrochaeris.glb",
+  "title": "Capybara",
+  "author": "artoire",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/capybara-56845a31b9ec41f6b4124b9a7ecb64b8",
+  "yaw": 0.6,
+  "roue": {
+   "m": "land",
+   "size": 0.6,
+   "yw": 34,
+   "walk": 1
+  }
+ },
+ "orycteropus_afer": {
+  "file": "models/orycteropus_afer.glb",
+  "title": "Aardvark",
+  "author": "soniarocha29702",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/aardvark-a28e13903b104689b913a58234b37f2f",
+  "yaw": 0.95,
+  "roue": {
+   "m": "land",
+   "size": 0.7,
+   "yw": 34,
+   "walk": 1
+  }
+ },
+ "lycaon_pictus": {
+  "file": "models/lycaon_pictus.glb",
+  "title": "African wild dog (Lycaon pictus) Dog 3d model",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/african-wild-dog-lycaon-pictus-dog-3d-model-3a60f5bc707246cb9a3d6bab97d0b47e",
+  "yaw": -0.45,
+  "roue": {
+   "m": "land",
+   "size": 0.62,
+   "yw": -26,
+   "walk": 1
+  }
+ },
+ "dasypus_novemcinctus": {
+  "file": "models/dasypus_novemcinctus.glb",
+  "title": "Armadillo",
+  "author": "RISD Nature Lab",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/armadillo-1d86c64b646048d38e8a74fc18fa7e4d",
+  "yaw": 3.75,
+  "roue": {
+   "m": "land",
+   "size": 0.36,
+   "yw": 255,
+   "walk": 1
+  }
+ },
+ "camelus_dromedarius": {
+  "file": "models/camelus_dromedarius.glb",
+  "title": "Camel",
+  "author": "local.yany",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/camel-4431e22e592c4cf1a126c11c3771a811",
+  "yaw": 0.6,
+  "roue": {
+   "m": "land",
+   "size": 1.15,
+   "yw": 34,
+   "walk": 1
+  }
+ },
+ "castor_canadensis": {
+  "file": "models/castor_canadensis.glb",
+  "title": "Realistic Beaver (Castor)",
+  "author": "HAND0MEfock",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/realistic-beaver--castor-3d-model-22a9c6ddffae447fb3886d61df1a522c",
+  "yaw": 0.7,
+  "roue": {
+   "m": "land",
+   "size": 0.45,
+   "yw": 40,
+   "walk": 1
+  }
+ },
+ "crocuta_crocuta": {
+  "file": "models/crocuta_crocuta.glb",
+  "title": "Realistic Spotted Hyena - Sloping Back",
+  "author": "Pigcraft",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/realistic-spotted-hyena-sloping-back-54ac4a16d0e74ccbafc960f216996fc9",
+  "yaw": 1.0,
+  "roue": {
+   "m": "land",
+   "size": 0.75,
+   "yw": 34,
+   "walk": 1
+  }
+ },
+ "gorilla_gorilla": {
+  "file": "models/gorilla_gorilla.glb",
+  "title": "Silverback Gorilla Figurine",
+  "author": "Tyler Jackson",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/silverback-gorilla-figurine-926e2a5d9b7a4ff883f8957b3d5b3dc4",
+  "yaw": 0.8,
+  "roue": {
+   "m": "land",
+   "size": 0.8,
+   "yw": 26,
+   "walk": 1
+  }
+ },
+ "ramphastos_toco": {
+  "file": "models/ramphastos_toco.glb",
+  "title": "Toco Toucan Bird 3D Model Free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/toco-toucan-bird-3d-model-free-384e7f893a1d4148b2ced5cb184956b3",
+  "yaw": 0.9
+ },
+ "birgus_latro": {
+  "file": "models/birgus_latro.glb",
+  "title": "Coconut Crab Birgus latro",
+  "author": "Western Australian Museum",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/coconut-crab-birgus-latro-b6cabd256a294816a1591a5936e78dbe",
+  "yaw": 3.1
  }
 }

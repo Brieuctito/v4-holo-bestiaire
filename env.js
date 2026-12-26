@@ -17,6 +17,8 @@ export const HABITATS={
   megaptera_novaeangliae:['large',10.5,0],physeter_macrocephalus:['large',15,0],rhincodon_typus:['large',9,0],mola_mola:['large',2.4,0],thunnus_thynnus:['large',2.4,0],tursiops_truncatus:['large',2.2,0],
   sphyrna_mokarran:['recif',3.2,0],odontodactylus_scyllarus:['recif',.14,1],amphiprion_ocellaris:['anemones',.08,0],octopus_vulgaris:['rochers',.8,1],hippocampus_hippocampus:['herbier',.11,0],
   melanocetus_johnsonii:['nuit',.13,0],opisthoteuthis:['abysses',.3,0],salmo_salar:['riviere',.65,0],plecoglossus_altivelis:['riviere',.2,0],acipenser_nudiventris:['riviere',1.6,0],ornithorhynchus_anatinus:['riviere',.35,0],ambystoma_mexicanum:['canal',.23,0],
+  ramphastos_toco:['canopee',.95,0],birgus_latro:['plage',.9,1],
+  casuarius_casuarius:['jungle',1.75,1],hydrochoerus_hydrochaeris:['berge',1.2,1],orycteropus_afer:['savane',1.75,1],lycaon_pictus:['savane',1.2,1],dasypus_novemcinctus:['jardin',.6,1],camelus_dromedarius:['desert',2.9,1],castor_canadensis:['berge',1.1,1],crocuta_crocuta:['savane',1.5,1],gorilla_gorilla:['jungle',1.5,1],
   felis_catus:['ville',.62,1],canis_familiaris:['jardin',1.2,1],capra_hircus:['jardin',1.25,1],equus_caballus:['steppe',2.3,1],phascolarctos_cinereus:['eucalyptus',.68,0],mus_musculus:['jardin',.17,1],
   cynomys_gunnisoni:['desert',.33,1],elephas_maximus:['jungle',3.2,1],rattus_norvegicus:['ville',.27,1],alces_alces:['foret',2.7,1],cervus_elaphus:['foret',2.1,1],antilocapra_americana:['steppe',1.4,1],lynx_lynx:['foret',1.1,1],
   gallus_gallus:['jardin',.6,1],erithacus_rubecula:['jardin',.21,0],haliaeetus_leucocephalus:['foret',2.1,0],columba_livia:['ville',.33,1],passer_domesticus:['ville',.16,1],anas_platyrhynchos:['berge',.56,1],dryocopus_pileatus:['foret',.62,1],
