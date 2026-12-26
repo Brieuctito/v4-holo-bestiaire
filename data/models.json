@@ -100,12 +100,11 @@
  },
  "limulus_polyphemus": {
   "file": "models/limulus_polyphemus.glb",
-  "title": "Limulus Polyphemus",
-  "author": "APEX UniLaSalle",
-  "license": "CC BY-NC-SA 4.0",
-  "nc": true,
-  "source": "https://sketchfab.com/apex.unilasalle",
-  "yaw": 0
+  "title": "Horseshoe crab: Limulus polyphemus (PRI)",
+  "author": "Digital Atlas of Ancient Life",
+  "license": "CC0",
+  "source": "https://sketchfab.com/3d-models/horseshoe-crab-limulus-polyphemus-pri-1e425587f84e4b66913dec45850bbdb3",
+  "yaw": 0.6
  },
  "orcinus_orca": {
   "file": "models/orcinus_orca.glb",
@@ -282,5 +281,189 @@
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/rt699448",
   "yaw": 1.57
+ },
+ "suricata_suricatta": {
+  "file": "models/suricata_suricatta.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0.0
+ },
+ "hippopotamus_amphibius": {
+  "file": "models/hippopotamus_amphibius.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0.52
+ },
+ "osphranter_rufus": {
+  "file": "models/osphranter_rufus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 1.57
+ },
+ "varanus_komodoensis": {
+  "file": "models/varanus_komodoensis.glb",
+  "title": "Komodo Dragon",
+  "author": "nathaniel",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/komodo-dragon-0b8679521991420a8b48a6e63018f52c",
+  "yaw": 0.0
+ },
+ "canis_lupus": {
+  "file": "models/canis_lupus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 3.93
+ },
+ "gulo_gulo": {
+  "file": "models/gulo_gulo.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0.52
+ },
+ "phoenicopterus_roseus": {
+  "file": "models/phoenicopterus_roseus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 1.57
+ },
+ "bradypus_variegatus": {
+  "file": "models/bradypus_variegatus.glb",
+  "title": "Sloth with Arms Raised",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/sloth-with-arms-raised-3ee1b60007f741139a98c751fe5ce150",
+  "yaw": 0.0
+ },
+ "pan_troglodytes": {
+  "file": "models/pan_troglodytes.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 1.05
+ },
+ "acinonyx_jubatus": {
+  "file": "models/acinonyx_jubatus.glb",
+  "title": "Cheetah",
+  "author": "planeta-elefante",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/cheetah-8d3ba32a2ff34acc9b5c590bc06cb561",
+  "yaw": 1.57
+ },
+ "equus_quagga": {
+  "file": "models/equus_quagga.glb",
+  "title": "Zebra",
+  "author": "Direct Dimensions",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/zebra-bd7258ee007b4e0fb521abb74bfa99d0",
+  "yaw": 1.57
+ },
+ "okapia_johnstoni": {
+  "file": "models/okapia_johnstoni.glb",
+  "title": "Okapi (Okapia johnstoni)",
+  "author": "Museo [UV] Historia Natural",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/okapi-okapia-johnstoni-26a3c4a9bfdf4c8ca915d61a7f5a941e",
+  "yaw": 0.52
+ },
+ "ornithorhynchus_anatinus": {
+  "file": "models/ornithorhynchus_anatinus.glb",
+  "title": "Monotrème Ornithorynque",
+  "author": "dpaliss",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/monotreme-ornithorynque-d6dfbe84f2874212bc3ddecc4967083c",
+  "yaw": -1.05
+ },
+ "panthera_onca": {
+  "file": "models/panthera_onca.glb",
+  "title": "jaguar",
+  "author": "Ear.Rodriguez",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/jaguar-91c61c329d2a4668816f81f08dfcd492",
+  "yaw": 0.0
+ },
+ "physeter_macrocephalus": {
+  "file": "models/physeter_macrocephalus.glb",
+  "title": "Animated Sperm Whale",
+  "author": "Anees Animates",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animated-sperm-whale-3076676b30294c119ec2065c3bf3dc47",
+  "yaw": 1.57
+ },
+ "rhincodon_typus": {
+  "file": "models/rhincodon_typus.glb",
+  "title": "Whale Shark Game Ready",
+  "author": "kenchoo",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/whale-shark-game-ready-e32a1b2715384935a7f23d1498463339",
+  "yaw": 0.0
+ },
+ "ursus_maritimus": {
+  "file": "models/ursus_maritimus.glb",
+  "title": "Polar Bear",
+  "author": "kenchoo",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/polar-bear-deeb7f4add9f4c36abaacdb73ce3e553",
+  "yaw": 1.57
+ },
+ "harpia_harpyja": {
+  "file": "models/harpia_harpyja.glb",
+  "title": "Harpy Eagle",
+  "author": "G-Box",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/harpy-eagle-3ced481e50d24b38a87406708cb7a2c4",
+  "yaw": 1.2
+ },
+ "danaus_plexippus": {
+  "file": "models/danaus_plexippus.glb",
+  "title": "Female monarch butterfly after a heavy rain",
+  "author": "butterflybliss",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/female-monarch-butterfly-after-a-heavy-rain-b1c81619115b4aba9d8c579fcfa7715a",
+  "yaw": 0.9
+ },
+ "musca_domestica": {
+  "file": "models/musca_domestica.glb",
+  "title": "Housefly",
+  "author": "schmoldt.art",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/housefly-5fe7cbd25f9a446d8bae005893d010dd",
+  "yaw": 1.4
+ },
+ "mantis_religiosa": {
+  "file": "models/mantis_religiosa.glb",
+  "title": "Praying Mantis",
+  "author": "VirReal4",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/praying-mantis-ec088115ec8746d79c41f2db69665f15",
+  "yaw": 1.6
+ },
+ "apteryx_australis": {
+  "file": "models/apteryx_australis.glb",
+  "title": "Kiwi bird 3d model",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/kiwi-bird-3d-model-8645dee0d01f462cbdf622122623337e",
+  "yaw": 2.4
+ },
+ "alcedo_atthis": {
+  "file": "models/alcedo_atthis.glb",
+  "title": "Common Kingfisher - Flying 3D Bird",
+  "author": "Pigcraft",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/common-kingfisher-flying-3d-bird-44ef45b642164284af3fe15837f0b7c6",
+  "yaw": 2.0
  }
 }

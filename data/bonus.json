@@ -1889,5 +1889,1247 @@
     "w": "The Dutch word \"wijd\" would describe its wide mouth. It is a nice story, but no old text confirms it."
    }
   }
+ },
+ "suricata_suricatta": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans lequel de ces pays vivent des suricates sauvages ?",
+    "o": [
+     "Namibie",
+     "Kenya",
+     "Madagascar",
+     "Maroc"
+    ],
+    "w": "Il vit dans les terres sèches du sud de l'Afrique : Namibie, Botswana et Afrique du Sud."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which of these countries has wild meerkats?",
+    "o": [
+     "Namibia",
+     "Kenya",
+     "Madagascar",
+     "Morocco"
+    ],
+    "w": "It lives in the dry lands of southern Africa: Namibia, Botswana and South Africa."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que fait un adulte avant de donner un scorpion à un tout-petit ?",
+    "o": [
+     "Il lui arrache le dard",
+     "Il l'enterre dans le sable",
+     "Il le trempe dans l'eau",
+     "Il lui coupe les pattes"
+    ],
+    "w": "Le petit s'entraîne ainsi sans danger, avant de passer aux scorpions entiers."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does an adult do before giving a scorpion to a young pup?",
+    "o": [
+     "It removes the stinger",
+     "It buries it in sand",
+     "It dips it in water",
+     "It bites off the legs"
+    ],
+    "w": "That way the pup can practise safely before moving on to whole scorpions."
+   }
+  }
+ },
+ "hippopotamus_amphibius": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays, loin de l'Afrique, des hippopotames échappés du zoo de Pablo Escobar se sont-ils installés ?",
+    "o": [
+     "Colombie",
+     "Mexique",
+     "Cuba",
+     "Venezuela"
+    ],
+    "w": "Ils s'y reproduisent dans la nature : ils étaient une centaine au début des années 2020."
+   },
+   "en": {
+    "t": "Country",
+    "q": "In which country, far from Africa, did hippos escaped from Pablo Escobar's zoo settle?",
+    "o": [
+     "Colombia",
+     "Mexico",
+     "Cuba",
+     "Venezuela"
+    ],
+    "w": "They breed in the wild there: about a hundred were living there in the early 2020s."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quels sont ses plus proches parents vivants ?",
+    "o": [
+     "Les baleines et les dauphins",
+     "Les cochons",
+     "Les éléphants",
+     "Les rhinocéros"
+    ],
+    "w": "L'ADN l'a confirmé : malgré son allure de cochon, il est plus proche du dauphin."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which animals are its closest living relatives?",
+    "o": [
+     "Whales and dolphins",
+     "Pigs",
+     "Elephants",
+     "Rhinos"
+    ],
+    "w": "DNA confirmed it: it may look like a pig, but it is closer to a dolphin."
+   }
+  }
+ },
+ "osphranter_rufus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Lieu",
+    "q": "Où le kangourou roux vit-il surtout ?",
+    "o": [
+     "Dans les plaines sèches du centre de l'Australie",
+     "Dans les forêts de Tasmanie",
+     "Dans les Alpes australiennes",
+     "En Nouvelle-Zélande"
+    ],
+    "w": "Il supporte la sécheresse et tire une grande partie de son eau de l'herbe verte."
+   },
+   "en": {
+    "t": "Place",
+    "q": "Where does the red kangaroo mostly live?",
+    "o": [
+     "On the dry plains of central Australia",
+     "In the forests of Tasmania",
+     "In the Australian Alps",
+     "In New Zealand"
+    ],
+    "w": "It copes with drought and gets much of its water from green grass."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "À quoi lui sert sa queue quand il marche lentement ?",
+    "o": [
+     "De cinquième patte",
+     "De gouvernail",
+     "D'éventail",
+     "De réserve de graisse"
+    ],
+    "w": "Elle appuie sur le sol et pousse le corps vers l'avant, comme une vraie patte."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does its tail do when it walks slowly?",
+    "o": [
+     "It works as a fifth leg",
+     "It steers",
+     "It fans the body",
+     "It stores fat"
+    ],
+    "w": "It presses on the ground and pushes the body forward, like a real leg."
+   }
+  }
+ },
+ "varanus_komodoensis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays se trouve l'île de Komodo ?",
+    "o": [
+     "Indonésie",
+     "Philippines",
+     "Malaisie",
+     "Papouasie-Nouvelle-Guinée"
+    ],
+    "w": "Il ne vit à l'état sauvage que sur quelques îles d'Indonésie."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is Komodo island in?",
+    "o": [
+     "Indonesia",
+     "Philippines",
+     "Malaysia",
+     "Papua New Guinea"
+    ],
+    "w": "In the wild it lives only on a few Indonesian islands."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Où les jeunes se cachent-ils des adultes, qui peuvent les manger ?",
+    "o": [
+     "Dans les arbres",
+     "Dans la mer",
+     "Sous le sable",
+     "Dans des grottes"
+    ],
+    "w": "Trop lourds, les adultes ne grimpent plus. Certains jeunes se roulent même dans les excréments pour les dégoûter."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Where do the young hide from adults, which may eat them?",
+    "o": [
+     "In trees",
+     "In the sea",
+     "Under the sand",
+     "In caves"
+    ],
+    "w": "Adults are too heavy to climb. Some young even roll in droppings to put them off."
+   }
+  }
+ },
+ "canis_lupus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Lieu",
+    "q": "Dans quel parc américain des loups ont-ils été relâchés en 1995 ?",
+    "o": [
+     "Yellowstone",
+     "Yosemite",
+     "Grand Canyon",
+     "Everglades"
+    ],
+    "w": "Ils avaient disparu du parc depuis environ soixante-dix ans."
+   },
+   "en": {
+    "t": "Place",
+    "q": "In which American park were wolves released in 1995?",
+    "o": [
+     "Yellowstone",
+     "Yosemite",
+     "Grand Canyon",
+     "Everglades"
+    ],
+    "w": "They had been gone from the park for about seventy years."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qui forme une meute sauvage, le plus souvent ?",
+    "o": [
+     "Deux parents et leurs petits",
+     "Des mâles qui se battent pour être chef",
+     "Des femelles avec un seul mâle",
+     "Des loups sans lien de parenté"
+    ],
+    "w": "Une meute est d'abord une famille."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Who usually makes up a wild pack?",
+    "o": [
+     "Two parents and their young",
+     "Males fighting to be leader",
+     "Females with a single male",
+     "Unrelated wolves"
+    ],
+    "w": "A pack is first of all a family."
+   }
+  }
+ },
+ "gulo_gulo": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Lieu",
+    "q": "Quel État américain porte son nom comme surnom ?",
+    "o": [
+     "Le Michigan",
+     "L'Alaska",
+     "Le Montana",
+     "Le Maine"
+    ],
+    "w": "On l'appelle « the Wolverine State », alors que l'animal y est presque introuvable."
+   },
+   "en": {
+    "t": "Place",
+    "q": "Which US state is nicknamed after it?",
+    "o": [
+     "Michigan",
+     "Alaska",
+     "Montana",
+     "Maine"
+    ],
+    "w": "It is called the Wolverine State, although the animal is almost never seen there."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quelle famille est-il le plus grand membre sur la terre ferme ?",
+    "o": [
+     "Celle des belettes",
+     "Celle des ours",
+     "Celle des chiens",
+     "Celle des ratons laveurs"
+    ],
+    "w": "Il a l'air d'un petit ours, mais c'est un cousin géant de la belette et de la martre."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which family is it the largest land-dwelling member of?",
+    "o": [
+     "The weasel family",
+     "The bear family",
+     "The dog family",
+     "The raccoon family"
+    ],
+    "w": "It looks like a small bear, but it is a giant cousin of weasels and martens."
+   }
+  }
+ },
+ "phoenicopterus_roseus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Lieu",
+    "q": "Quelle région de France est célèbre pour ses flamants roses ?",
+    "o": [
+     "La Camargue",
+     "Le Marais poitevin",
+     "La baie de Somme",
+     "La Sologne"
+    ],
+    "w": "Ils nichent par milliers dans ses étangs salés."
+   },
+   "en": {
+    "t": "Place",
+    "q": "Which region of France is famous for its flamingos?",
+    "o": [
+     "The Camargue",
+     "The Marais Poitevin",
+     "The Bay of the Somme",
+     "Sologne"
+    ],
+    "w": "They nest by the thousands in its salty lagoons."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "L'articulation qui plie « à l'envers » au milieu de sa patte, c'est quoi ?",
+    "o": [
+     "Sa cheville",
+     "Son genou",
+     "Sa hanche",
+     "Son coude"
+    ],
+    "w": "Son vrai genou est plus haut, caché sous les plumes."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What is the joint that bends backwards halfway up its leg?",
+    "o": [
+     "Its ankle",
+     "Its knee",
+     "Its hip",
+     "Its elbow"
+    ],
+    "w": "Its real knee is higher up, hidden under the feathers."
+   }
+  }
+ },
+ "bradypus_variegatus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans lequel de ces pays vit-il ?",
+    "o": [
+     "Costa Rica",
+     "Cuba",
+     "Chili",
+     "Mexique"
+    ],
+    "w": "On le trouve du Honduras jusqu'au Brésil et en Bolivie."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which of these countries does it live in?",
+    "o": [
+     "Costa Rica",
+     "Cuba",
+     "Chile",
+     "Mexico"
+    ],
+    "w": "It is found from Honduras down to Brazil and Bolivia."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Tous les combien descend-il de son arbre pour faire ses besoins ?",
+    "o": [
+     "Environ une fois par semaine",
+     "Chaque nuit",
+     "Une fois par mois",
+     "Jamais, il reste en haut"
+    ],
+    "w": "C'est l'un des rares moments où il touche le sol."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How often does it climb down its tree to relieve itself?",
+    "o": [
+     "About once a week",
+     "Every night",
+     "Once a month",
+     "Never, it stays up there"
+    ],
+    "w": "It is one of the rare times it touches the ground."
+   }
+  }
+ },
+ "pan_troglodytes": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays Jane Goodall a-t-elle étudié les chimpanzés de Gombe ?",
+    "o": [
+     "Tanzanie",
+     "Gabon",
+     "Cameroun",
+     "Congo"
+    ],
+    "w": "Elle s'y est installée en 1960, au bord du lac Tanganyika."
+   },
+   "en": {
+    "t": "Country",
+    "q": "In which country did Jane Goodall study the chimpanzees of Gombe?",
+    "o": [
+     "Tanzania",
+     "Gabon",
+     "Cameroon",
+     "Congo"
+    ],
+    "w": "She settled there in 1960, on the shore of Lake Tanganyika."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que fait-il avant de dormir ?",
+    "o": [
+     "Il se construit un nid dans un arbre",
+     "Il creuse un trou",
+     "Il cherche une grotte",
+     "Il retourne toujours au même lit"
+    ],
+    "w": "Il plie des branches pour faire un matelas, qui ne sert le plus souvent qu'une seule nuit."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does it do before going to sleep?",
+    "o": [
+     "It builds a nest in a tree",
+     "It digs a hole",
+     "It looks for a cave",
+     "It always returns to the same bed"
+    ],
+    "w": "It bends branches into a mattress, usually used for just one night."
+   }
+  }
+ },
+ "acinonyx_jubatus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays survivent les derniers guépards d'Asie ?",
+    "o": [
+     "Iran",
+     "Mongolie",
+     "Pakistan",
+     "Arabie saoudite"
+    ],
+    "w": "Il en reste très peu, dans les déserts du centre du pays."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to the last Asiatic cheetahs?",
+    "o": [
+     "Iran",
+     "Mongolia",
+     "Pakistan",
+     "Saudi Arabia"
+    ],
+    "w": "Very few remain, in the deserts at the centre of the country."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quel cri étonnant pousse-t-il quand il est excité ?",
+    "o": [
+     "Un pépiement d'oiseau",
+     "Un aboiement grave",
+     "Un rugissement",
+     "Un ricanement de hyène"
+    ],
+    "w": "Il ne rugit pas : il pépie et il ronronne."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What surprising call does it make when excited?",
+    "o": [
+     "A bird-like chirp",
+     "A deep bark",
+     "A roar",
+     "A hyena-like giggle"
+    ],
+    "w": "It cannot roar: it chirps and purrs."
+   }
+  }
+ },
+ "equus_quagga": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Lieu",
+    "q": "Dans quel zoo est mort le dernier quagga, un zèbre rayé seulement à l'avant ?",
+    "o": [
+     "Amsterdam",
+     "Londres",
+     "Berlin",
+     "Paris"
+    ],
+    "w": "C'était le 12 août 1883. Le quagga est une sous-espèce du zèbre des plaines."
+   },
+   "en": {
+    "t": "Place",
+    "q": "In which zoo did the last quagga, a zebra striped only at the front, die?",
+    "o": [
+     "Amsterdam",
+     "London",
+     "Berlin",
+     "Paris"
+    ],
+    "w": "It was on 12 August 1883. The quagga was a subspecies of the plains zebra."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "À quoi ses rayures servent-elles, d'après les expériences menées dans les écuries ?",
+    "o": [
+     "À gêner les mouches qui piquent",
+     "À faire peur aux lions",
+     "À attirer la pluie",
+     "À réfléchir la lumière de la lune"
+    ],
+    "w": "Des chevaux couverts d'un tissu rayé ont reçu bien moins de mouches que les autres."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What are its stripes good for, according to stable experiments?",
+    "o": [
+     "Confusing biting flies",
+     "Scaring lions",
+     "Attracting rain",
+     "Reflecting moonlight"
+    ],
+    "w": "Horses wearing striped coats had far fewer flies landing on them than the others."
+   }
+  }
+ },
+ "okapia_johnstoni": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel est le seul pays où il vit à l'état sauvage ?",
+    "o": [
+     "République démocratique du Congo",
+     "Gabon",
+     "Cameroun",
+     "Kenya"
+    ],
+    "w": "Il ne vit que dans les forêts du nord-est du pays."
+   },
+   "en": {
+    "t": "Country",
+    "q": "What is the only country where it lives in the wild?",
+    "o": [
+     "Democratic Republic of the Congo",
+     "Gabon",
+     "Cameroon",
+     "Kenya"
+    ],
+    "w": "It lives only in the forests of the country's northeast."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que ne fait pas le bébé okapi pendant ses premières semaines ?",
+    "o": [
+     "Ses crottes",
+     "Dormir",
+     "Boire du lait",
+     "Se lever"
+    ],
+    "w": "Il attend un mois ou deux. Les chercheurs pensent que cela évite d'attirer les léopards par l'odeur."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does a baby okapi not do during its first weeks?",
+    "o": [
+     "Poop",
+     "Sleep",
+     "Drink milk",
+     "Stand up"
+    ],
+    "w": "It waits a month or two. Researchers think this keeps leopards from catching its scent."
+   }
+  }
+ },
+ "ornithorhynchus_anatinus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel est le seul pays où il vit à l'état sauvage ?",
+    "o": [
+     "Australie",
+     "Nouvelle-Zélande",
+     "Papouasie-Nouvelle-Guinée",
+     "Indonésie"
+    ],
+    "w": "Il nage dans les rivières de l'est du pays, jusqu'en Tasmanie."
+   },
+   "en": {
+    "t": "Country",
+    "q": "What is the only country where it lives in the wild?",
+    "o": [
+     "Australia",
+     "New Zealand",
+     "Papua New Guinea",
+     "Indonesia"
+    ],
+    "w": "It swims in the rivers of the country's east, down to Tasmania."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que cache le mâle sur ses pattes arrière ?",
+    "o": [
+     "Un éperon venimeux",
+     "Une poche à œufs",
+     "Une glande lumineuse",
+     "Une ventouse"
+    ],
+    "w": "Son venin est très douloureux. C'est l'un des rares mammifères venimeux."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does the male hide on its hind feet?",
+    "o": [
+     "A venomous spur",
+     "An egg pouch",
+     "A glowing gland",
+     "A sucker"
+    ],
+    "w": "Its venom is very painful. It is one of the few venomous mammals."
+   }
+  }
+ },
+ "panthera_onca": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays abrite le plus de jaguars ?",
+    "o": [
+     "Brésil",
+     "Mexique",
+     "Argentine",
+     "Costa Rica"
+    ],
+    "w": "L'Amazonie et le Pantanal, deux de ses grands refuges, s'y trouvent."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to the most jaguars?",
+    "o": [
+     "Brazil",
+     "Mexico",
+     "Argentina",
+     "Costa Rica"
+    ],
+    "w": "The Amazon and the Pantanal, two of its great strongholds, are there."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment reconnaître son pelage de celui du léopard ?",
+    "o": [
+     "Il a des points à l'intérieur de ses taches",
+     "Ses taches sont carrées",
+     "Son ventre est rayé",
+     "Il n'a pas de taches sur les pattes"
+    ],
+    "w": "Les taches en rond du léopard sont vides. Celles du jaguar ont souvent un ou plusieurs points au milieu."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How can you tell its coat from a leopard's?",
+    "o": [
+     "It has dots inside its spots",
+     "Its spots are square",
+     "Its belly is striped",
+     "It has no spots on its legs"
+    ],
+    "w": "A leopard's rosettes are empty. A jaguar's often have one or more dots in the middle."
+   }
+  }
+ },
+ "physeter_macrocephalus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Trésor",
+    "q": "Quelle matière précieuse des parfumeurs se forme dans son intestin ?",
+    "o": [
+     "L'ambre gris",
+     "Le musc",
+     "La nacre",
+     "L'encens"
+    ],
+    "w": "Elle se forme autour des becs de calmars qu'il n'arrive pas à digérer."
+   },
+   "en": {
+    "t": "Treasure",
+    "q": "Which substance prized by perfumers forms in its gut?",
+    "o": [
+     "Ambergris",
+     "Musk",
+     "Mother-of-pearl",
+     "Frankincense"
+    ],
+    "w": "It forms around the squid beaks it cannot digest."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment des groupes de cachalots font-ils la sieste ?",
+    "o": [
+     "À la verticale, comme des colonnes",
+     "Couchés sur le fond",
+     "Sur le dos, en surface",
+     "En nageant en cercle"
+    ],
+    "w": "Ils flottent debout sous la surface, immobiles, pendant de courts moments."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How do groups of sperm whales nap?",
+    "o": [
+     "Upright, like columns",
+     "Lying on the seabed",
+     "On their backs at the surface",
+     "Swimming in circles"
+    ],
+    "w": "They float upright below the surface, motionless, for short periods."
+   }
+  }
+ },
+ "rhincodon_typus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "De quoi la surface de ses yeux est-elle couverte ?",
+    "o": [
+     "De minuscules dents",
+     "D'écailles dorées",
+     "De poils",
+     "D'une coquille"
+    ],
+    "w": "Elles protègent ses yeux, qui n'ont pas de paupières."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What covers the surface of its eyes?",
+    "o": [
+     "Tiny teeth",
+     "Golden scales",
+     "Hairs",
+     "A shell"
+    ],
+    "w": "They protect its eyes, which have no eyelids."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien de petits portait la seule femelle enceinte étudiée de près ?",
+    "o": [
+     "Environ 300",
+     "Un seul",
+     "Une dizaine",
+     "Environ 3 000"
+    ],
+    "w": "Pêchée en 1995 au large de Taïwan, elle a montré que les œufs éclosent dans le ventre de la mère."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How many pups was the only pregnant female studied closely carrying?",
+    "o": [
+     "About 300",
+     "Just one",
+     "About ten",
+     "About 3,000"
+    ],
+    "w": "Caught in 1995 off Taiwan, she showed that the eggs hatch inside the mother."
+   }
+  }
+ },
+ "ursus_maritimus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays abrite la majorité des ours polaires ?",
+    "o": [
+     "Canada",
+     "Norvège",
+     "Russie",
+     "Groenland (Danemark)"
+    ],
+    "w": "Environ deux ours polaires sur trois vivent dans l'Arctique canadien."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country is home to most polar bears?",
+    "o": [
+     "Canada",
+     "Norway",
+     "Russia",
+     "Greenland (Denmark)"
+    ],
+    "w": "About two in three polar bears live in the Canadian Arctic."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quelle couleur est sa peau, sous la fourrure ?",
+    "o": [
+     "Noire",
+     "Blanche",
+     "Rose",
+     "Grise"
+    ],
+    "w": "Et ses poils ne sont pas blancs : ils sont transparents et creux."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What colour is its skin under the fur?",
+    "o": [
+     "Black",
+     "White",
+     "Pink",
+     "Grey"
+    ],
+    "w": "And its hairs are not white: they are transparent and hollow."
+   }
+  }
+ },
+ "harpia_harpyja": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "De quel pays est-elle l'oiseau national ?",
+    "o": [
+     "Panama",
+     "Brésil",
+     "Pérou",
+     "Mexique"
+    ],
+    "w": "Elle figure aussi sur les armoiries du pays."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country has it as its national bird?",
+    "o": [
+     "Panama",
+     "Brazil",
+     "Peru",
+     "Mexico"
+    ],
+    "w": "It also appears on the country's coat of arms."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quelle proie rapporte-t-elle le plus souvent à son nid ?",
+    "o": [
+     "Des paresseux",
+     "Des perroquets",
+     "Des serpents",
+     "Des poissons"
+    ],
+    "w": "Dans une étude menée sur les restes de ses repas, près de huit proies sur dix étaient des paresseux."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which prey does it bring back to its nest most often?",
+    "o": [
+     "Sloths",
+     "Parrots",
+     "Snakes",
+     "Fish"
+    ],
+    "w": "In one study of its meal remains, almost eight in ten prey were sloths."
+   }
+  }
+ },
+ "danaus_plexippus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Dans quel pays se trouvent les forêts où des millions de monarques passent l'hiver ?",
+    "o": [
+     "Mexique",
+     "Cuba",
+     "Canada",
+     "Brésil"
+    ],
+    "w": "Ils s'y serrent sur des sapins de montagne, dans l'État du Michoacán et à côté."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country has the forests where millions of monarchs spend the winter?",
+    "o": [
+     "Mexico",
+     "Cuba",
+     "Canada",
+     "Brazil"
+    ],
+    "w": "They huddle on mountain firs in and around the state of Michoacán."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quelle plante sa chenille se nourrit-elle ?",
+    "o": [
+     "L'asclépiade",
+     "L'ortie",
+     "Le chou",
+     "Le tournesol"
+    ],
+    "w": "La plante est toxique, et la chenille garde ce poison pour se défendre."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which plant does its caterpillar feed on?",
+    "o": [
+     "Milkweed",
+     "Nettle",
+     "Cabbage",
+     "Sunflower"
+    ],
+    "w": "The plant is toxic, and the caterpillar keeps that poison for its own defence."
+   }
+  }
+ },
+ "musca_domestica": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "Avec quoi goûte-t-elle le sucre avant de le manger ?",
+    "o": [
+     "Ses pattes",
+     "Ses ailes",
+     "Ses yeux",
+     "Ses poils du dos"
+    ],
+    "w": "Elle a des capteurs de goût au bout des pattes. Il lui suffit de marcher sur un aliment."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What does it taste sugar with before eating it?",
+    "o": [
+     "Its feet",
+     "Its wings",
+     "Its eyes",
+     "The hairs on its back"
+    ],
+    "w": "It has taste sensors at the tips of its legs. Walking on food is enough."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Pourquoi se frotte-t-elle sans arrêt les pattes ?",
+    "o": [
+     "Pour nettoyer ses capteurs de goût",
+     "Pour se réchauffer",
+     "Pour appeler les autres mouches",
+     "Pour aiguiser ses griffes"
+    ],
+    "w": "Une fois propres, ses pattes peuvent goûter ce qu'elle touche ensuite."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Why does it keep rubbing its legs together?",
+    "o": [
+     "To clean its taste sensors",
+     "To warm up",
+     "To call other flies",
+     "To sharpen its claws"
+    ],
+    "w": "Once clean, its legs can taste whatever it touches next."
+   }
+  }
+ },
+ "mantis_religiosa": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "Où se trouve son unique oreille ?",
+    "o": [
+     "Au milieu de la poitrine",
+     "Sur la tête",
+     "Sur une patte avant",
+     "Au bout de l'abdomen"
+    ],
+    "w": "Elle entend les ultrasons, comme les cris des chauves-souris qui chassent."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "Where is its only ear?",
+    "o": [
+     "In the middle of its chest",
+     "On its head",
+     "On a front leg",
+     "At the tip of its abdomen"
+    ],
+    "w": "It hears ultrasound, such as the calls of hunting bats."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Dans quoi la femelle range-t-elle ses œufs ?",
+    "o": [
+     "Une mousse qui durcit",
+     "Un trou dans la terre",
+     "Une feuille roulée",
+     "Une toile de soie"
+    ],
+    "w": "Ce petit paquet protège 100 à 200 œufs. On l'appelle une oothèque."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does the female keep her eggs in?",
+    "o": [
+     "A foam that hardens",
+     "A hole in the ground",
+     "A rolled leaf",
+     "A silk web"
+    ],
+    "w": "This small parcel protects 100 to 200 eggs. It is called an ootheca."
+   }
+  }
+ },
+ "apteryx_australis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel est le seul pays où il vit à l'état sauvage ?",
+    "o": [
+     "Nouvelle-Zélande",
+     "Australie",
+     "Papouasie-Nouvelle-Guinée",
+     "Fidji"
+    ],
+    "w": "Les Néo-Zélandais se surnomment eux-mêmes les Kiwis."
+   },
+   "en": {
+    "t": "Country",
+    "q": "What is the only country where it lives in the wild?",
+    "o": [
+     "New Zealand",
+     "Australia",
+     "Papua New Guinea",
+     "Fiji"
+    ],
+    "w": "New Zealanders call themselves Kiwis."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "De quel oiseau géant disparu est-il le plus proche cousin ?",
+    "o": [
+     "L'oiseau-éléphant de Madagascar",
+     "Le moa de Nouvelle-Zélande",
+     "Le dodo de l'île Maurice",
+     "L'aigle de Haast"
+    ],
+    "w": "L'ADN a surpris tout le monde : son voisin le moa est un cousin plus lointain."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which extinct giant bird is its closest cousin?",
+    "o": [
+     "Madagascar's elephant bird",
+     "New Zealand's moa",
+     "The dodo of Mauritius",
+     "Haast's eagle"
+    ],
+    "w": "DNA surprised everyone: its neighbour the moa is a more distant cousin."
+   }
+  }
+ },
+ "alcedo_atthis": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays s'est inspiré de son bec pour dessiner le nez d'un train rapide ?",
+    "o": [
+     "Japon",
+     "France",
+     "Allemagne",
+     "Chine"
+    ],
+    "w": "C'est le Shinkansen de la série 500, qui faisait trop de bruit en sortant des tunnels."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country took inspiration from its beak to design the nose of a high-speed train?",
+    "o": [
+     "Japan",
+     "France",
+     "Germany",
+     "China"
+    ],
+    "w": "It is the 500 Series Shinkansen, built to be quieter when leaving tunnels."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que fait-il au poisson avant de l'avaler ?",
+    "o": [
+     "Il le frappe contre son perchoir",
+     "Il le découpe en morceaux",
+     "Il le laisse sécher",
+     "Il lui retire les écailles"
+    ],
+    "w": "Puis il l'avale la tête la première, dans le sens des écailles."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does it do to a fish before swallowing it?",
+    "o": [
+     "It beats it against its perch",
+     "It cuts it into pieces",
+     "It lets it dry",
+     "It strips off the scales"
+    ],
+    "w": "Then it swallows it head first, along the lie of the scales."
+   }
+  }
  }
 }

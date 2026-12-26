@@ -198,8 +198,8 @@
    "nom_commun": "Poisson-ogre (fangtooth)",
    "nom_scientifique": "Anoplogaster cornuta",
    "coord": [
-    10,
-    -40
+    5.5,
+    -31.0
    ],
    "geographie": [
     "ocean_atlantique",
@@ -286,8 +286,8 @@
    "nom_commun": "Taupe à nez étoilé",
    "nom_scientifique": "Condylura cristata",
    "coord": [
-    45,
-    -73
+    45.6,
+    -72.9
    ],
    "geographie": [
     "amerique_nord"
@@ -332,8 +332,8 @@
    "nom_commun": "Argyronète (araignée à cloche de plongée)",
    "nom_scientifique": "Argyroneta aquatica",
    "coord": [
-    52,
-    13
+    52.45,
+    13.2
    ],
    "geographie": [
     "europe",
@@ -375,8 +375,8 @@
    "nom_commun": "Jaguarondi",
    "nom_scientifique": "Herpailurus yagouaroundi",
    "coord": [
-    10,
-    -84
+    9.65,
+    -83.95
    ],
    "geographie": [
     "amerique_nord",
@@ -638,8 +638,8 @@
    "nom_commun": "Chien des buissons",
    "nom_scientifique": "Speothos venaticus",
    "coord": [
-    -5,
-    -60
+    -7.2,
+    -62.6
    ],
    "geographie": [
     "amerique_sud",
@@ -858,8 +858,8 @@
    "nom_commun_en": "Platypus",
    "nom_scientifique": "Ornithorhynchus anatinus",
    "coord": [
-    -37.0,
-    145.0
+    -37.5,
+    146.6
    ],
    "geographie": [
     "oceanie"
@@ -900,8 +900,8 @@
    "nom_commun_en": "Pistol shrimp",
    "nom_scientifique": "Alpheus sp.",
    "coord": [
-    0.0,
-    -90.0
+    -1.15,
+    -90.4
    ],
    "geographie": [
     "ocean_pacifique",
@@ -1039,8 +1039,8 @@
    "nom_commun_en": "Peacock mantis shrimp",
    "nom_scientifique": "Odontodactylus scyllarus",
    "coord": [
-    -18.0,
-    147.0
+    -19.3,
+    148.7
    ],
    "geographie": [
     "ocean_pacifique",
@@ -1084,8 +1084,8 @@
    "nom_commun_en": "Immortal jellyfish",
    "nom_scientifique": "Turritopsis dohrnii",
    "coord": [
-    38.0,
-    15.0
+    38.25,
+    15.62
    ],
    "geographie": [
     "ocean_atlantique",
@@ -1177,8 +1177,8 @@
    "nom_commun_en": "Shoebill",
    "nom_scientifique": "Balaeniceps rex",
    "coord": [
-    1.0,
-    30.0
+    0.1,
+    32.3
    ],
    "geographie": [
     "afrique"
@@ -1261,8 +1261,8 @@
    "nom_commun_en": "Tongue-eating louse",
    "nom_scientifique": "Cymothoa exigua",
    "coord": [
-    12.0,
-    -92.0
+    13.5,
+    -91.6
    ],
    "geographie": [
     "ocean_pacifique"
@@ -1346,7 +1346,7 @@
    "nom_scientifique": "Somniosus microcephalus",
    "coord": [
     75.0,
-    -20.0
+    -16.0
    ],
    "geographie": [
     "ocean_arctique",
@@ -1561,8 +1561,8 @@
    "nom_commun_en": "Blue dragon (blue sea slug)",
    "nom_scientifique": "Glaucus atlanticus",
    "coord": [
-    -25.0,
-    30.0
+    -25.5,
+    36.5
    ],
    "geographie": [
     "ocean_atlantique",
@@ -1773,8 +1773,8 @@
    "nom_commun_en": "Common wombat",
    "nom_scientifique": "Vombatus ursinus",
    "coord": [
-    -37,
-    145
+    -38.4,
+    146.1
    ],
    "geographie": [
     "oceanie"
@@ -1815,8 +1815,8 @@
    "nom_commun_en": "Sea otter",
    "nom_scientifique": "Enhydra lutris",
    "coord": [
-    55,
-    -150
+    57.2,
+    -152.0
    ],
    "geographie": [
     "ocean_pacifique"
@@ -1946,8 +1946,8 @@
    "nom_commun_en": "Bar-tailed godwit",
    "nom_scientifique": "Limosa lapponica",
    "coord": [
-    64,
-    -160
+    61.3,
+    -164.5
    ],
    "geographie": [
     "ocean_pacifique",
@@ -2112,8 +2112,8 @@
    "nom_commun_en": "Banded archerfish",
    "nom_scientifique": "Toxotes jaculatrix",
    "coord": [
-    1,
-    104
+    1.44,
+    103.75
    ],
    "geographie": [
     "ocean_indien",
@@ -2196,8 +2196,8 @@
    "nom_commun_en": "Bluestreak cleaner wrasse",
    "nom_scientifique": "Labroides dimidiatus",
    "coord": [
-    -18,
-    147
+    -16.3,
+    146.1
    ],
    "geographie": [
     "ocean_pacifique",
@@ -2237,8 +2237,8 @@
    "nom_commun_en": "Common cuttlefish",
    "nom_scientifique": "Sepia officinalis",
    "coord": [
-    43,
-    5
+    43.02,
+    5.95
    ],
    "geographie": [
     "ocean_atlantique",
@@ -2280,8 +2280,8 @@
    "nom_commun_en": "Surinam toad",
    "nom_scientifique": "Pipa pipa",
    "coord": [
-    -3,
-    -60
+    -4.5,
+    -57.0
    ],
    "geographie": [
     "amerique_sud"
@@ -2324,8 +2324,8 @@
    "nom_commun_en": "Green basilisk",
    "nom_scientifique": "Basiliscus plumifrons",
    "coord": [
-    10,
-    -84
+    10.5,
+    -83.6
    ],
    "geographie": [
     "amerique_sud"
@@ -2364,8 +2364,8 @@
    "nom_commun_en": "Leafcutter ant",
    "nom_scientifique": "Atta cephalotes",
    "coord": [
-    -5,
-    -60
+    -2.2,
+    -57.4
    ],
    "geographie": [
     "amerique_sud"
@@ -2620,8 +2620,8 @@
    "nom_commun_en": "Jaguar",
    "nom_scientifique": "Panthera onca",
    "coord": [
-    -3,
-    -60
+    -3.8,
+    -66.0
    ],
    "geographie": [
     "amerique_sud"
@@ -2702,8 +2702,8 @@
    "nom_commun_en": "Green anaconda",
    "nom_scientifique": "Eunectes murinus",
    "coord": [
-    -4,
-    -62
+    -5.6,
+    -61.5
    ],
    "geographie": [
     "amerique_sud"
@@ -2742,8 +2742,8 @@
    "nom_commun_en": "Toco toucan",
    "nom_scientifique": "Ramphastos toco",
    "coord": [
-    -10,
-    -55
+    -15.5,
+    -54.8
    ],
    "geographie": [
     "amerique_sud"
@@ -2822,8 +2822,8 @@
    "nom_commun_en": "Emperor penguin",
    "nom_scientifique": "Aptenodytes forsteri",
    "coord": [
-    -75,
-    0
+    -70.8,
+    -8.0
    ],
    "geographie": [
     "antarctique",
@@ -2949,8 +2949,8 @@
    "nom_commun_en": "Blue-ringed octopus",
    "nom_scientifique": "Hapalochlaena maculosa",
    "coord": [
-    -35,
-    151
+    -33.95,
+    151.35
    ],
    "geographie": [
     "ocean_pacifique"
@@ -3072,8 +3072,8 @@
    "nom_commun_en": "Japanese giant salamander",
    "nom_scientifique": "Andrias japonicus",
    "coord": [
-    35,
-    135
+    35.15,
+    135.75
    ],
    "geographie": [
     "asie"
@@ -3112,8 +3112,8 @@
    "nom_commun_en": "Philippine tarsier",
    "nom_scientifique": "Carlito syrichta",
    "coord": [
-    10,
-    125
+    9.85,
+    124.2
    ],
    "geographie": [
     "asie"
@@ -3152,8 +3152,8 @@
    "nom_commun_en": "Cathedral termite",
    "nom_scientifique": "Macrotermes bellicosus",
    "coord": [
-    7,
-    3
+    7.6,
+    2.2
    ],
    "geographie": [
     "afrique"
@@ -3233,8 +3233,8 @@
    "nom_commun_en": "Box jellyfish",
    "nom_scientifique": "Chironex fleckeri",
    "coord": [
-    -16,
-    145
+    -16.4,
+    145.7
    ],
    "geographie": [
     "ocean_pacifique",
@@ -3359,8 +3359,8 @@
    "nom_commun_en": "Capybara",
    "nom_scientifique": "Hydrochoerus hydrochaeris",
    "coord": [
-    -15,
-    -58
+    -17.2,
+    -56.9
    ],
    "geographie": [
     "amerique_sud"
@@ -3401,8 +3401,8 @@
    "nom_commun_en": "Common vampire bat",
    "nom_scientifique": "Desmodus rotundus",
    "coord": [
-    -10,
-    -55
+    -9.0,
+    -42.0
    ],
    "geographie": [
     "amerique_sud"
@@ -3487,8 +3487,8 @@
    "nom_commun_en": "Binturong",
    "nom_scientifique": "Arctictis binturong",
    "coord": [
-    3,
-    110
+    3.2,
+    113.6
    ],
    "geographie": [
     "asie"
@@ -3567,8 +3567,8 @@
    "nom_commun_en": "Quokka",
    "nom_scientifique": "Setonix brachyurus",
    "coord": [
-    -32,
-    116
+    -32.0,
+    115.52
    ],
    "geographie": [
     "oceanie"
@@ -3649,8 +3649,8 @@
    "nom_commun_en": "Sperm whale",
    "nom_scientifique": "Physeter macrocephalus",
    "coord": [
-    20,
-    -150
+    19.6,
+    -156.6
    ],
    "geographie": [
     "ocean_pacifique",
@@ -3774,8 +3774,8 @@
    "nom_commun_en": "Short-beaked echidna",
    "nom_scientifique": "Tachyglossus aculeatus",
    "coord": [
-    -25,
-    134
+    -23.7,
+    133.0
    ],
    "geographie": [
     "oceanie"
@@ -3894,8 +3894,8 @@
    "nom_commun_en": "Arctic tern",
    "nom_scientifique": "Sterna paradisaea",
    "coord": [
-    70,
-    -40
+    69.2,
+    -53.0
    ],
    "geographie": [
     "arctique",
@@ -3977,8 +3977,8 @@
    "nom_commun_en": "Greater flamingo",
    "nom_scientifique": "Phoenicopterus roseus",
    "coord": [
-    10,
-    3
+    16.0,
+    -16.4
    ],
    "geographie": [
     "afrique",
@@ -4020,8 +4020,8 @@
    "nom_commun_en": "Kakapo",
    "nom_scientifique": "Strigops habroptilus",
    "coord": [
-    -45,
-    167
+    -45.76,
+    166.52
    ],
    "geographie": [
     "oceanie"
@@ -4101,8 +4101,8 @@
    "nom_commun_en": "Common kingfisher",
    "nom_scientifique": "Alcedo atthis",
    "coord": [
-    48,
-    5
+    47.3,
+    4.7
    ],
    "geographie": [
     "europe",
@@ -4142,8 +4142,8 @@
    "nom_commun_en": "Eurasian hoopoe",
    "nom_scientifique": "Upupa epops",
    "coord": [
-    40,
-    5
+    39.4,
+    -3.2
    ],
    "geographie": [
     "europe",
@@ -4186,8 +4186,8 @@
    "nom_commun_en": "Black woodpecker",
    "nom_scientifique": "Dryocopus martius",
    "coord": [
-    55,
-    20
+    55.2,
+    24.6
    ],
    "geographie": [
     "europe",
@@ -4310,8 +4310,8 @@
    "nom_commun_en": "Short-snouted seahorse",
    "nom_scientifique": "Hippocampus hippocampus",
    "coord": [
-    40,
-    5
+    39.75,
+    4.0
    ],
    "geographie": [
     "ocean_atlantique",
@@ -4351,8 +4351,8 @@
    "nom_commun_en": "Giant oceanic manta ray",
    "nom_scientifique": "Mobula birostris",
    "coord": [
-    0,
-    -90
+    1.4,
+    -91.8
    ],
    "geographie": [
     "ocean_pacifique",
@@ -4393,8 +4393,8 @@
    "nom_commun_en": "Ocean sunfish",
    "nom_scientifique": "Mola mola",
    "coord": [
-    35,
-    -30
+    37.2,
+    -29.2
    ],
    "geographie": [
     "ocean_atlantique",
@@ -4520,8 +4520,8 @@
    "nom_commun_en": "Atlantic horseshoe crab",
    "nom_scientifique": "Limulus polyphemus",
    "coord": [
-    38,
-    -75
+    38.85,
+    -75.1
    ],
    "geographie": [
     "ocean_atlantique",
@@ -4566,8 +4566,8 @@
    "nom_commun_en": "Great hammerhead",
    "nom_scientifique": "Sphyrna mokarran",
    "coord": [
-    10,
-    -75
+    12.0,
+    -76.0
    ],
    "geographie": [
     "ocean_atlantique",
@@ -4608,8 +4608,8 @@
    "nom_commun_en": "Basking shark",
    "nom_scientifique": "Cetorhinus maximus",
    "coord": [
-    55,
-    -10
+    56.6,
+    -7.4
    ],
    "geographie": [
     "ocean_atlantique"
@@ -4648,8 +4648,8 @@
    "nom_commun_en": "Electric eel",
    "nom_scientifique": "Electrophorus electricus",
    "coord": [
-    -4,
-    -62
+    -3.6,
+    -64.3
    ],
    "geographie": [
     "amerique_sud"
@@ -4688,8 +4688,8 @@
    "nom_commun_en": "Reef stonefish",
    "nom_scientifique": "Synanceia verrucosa",
    "coord": [
-    -15,
-    145
+    -14.7,
+    145.7
    ],
    "geographie": [
     "ocean_indien",
@@ -4729,8 +4729,8 @@
    "nom_commun_en": "Coconut crab",
    "nom_scientifique": "Birgus latro",
    "coord": [
-    -10,
-    105
+    -10.5,
+    105.65
    ],
    "geographie": [
     "ocean_indien",
@@ -4811,8 +4811,8 @@
    "nom_commun_en": "Komodo dragon",
    "nom_scientifique": "Varanus komodoensis",
    "coord": [
-    -8,
-    119
+    -8.58,
+    119.45
    ],
    "geographie": [
     "oceanie",
@@ -4892,8 +4892,8 @@
    "nom_commun_en": "King cobra",
    "nom_scientifique": "Ophiophagus hannah",
    "coord": [
-    10,
-    100
+    19.6,
+    99.6
    ],
    "geographie": [
     "asie"
@@ -5012,8 +5012,8 @@
    "nom_commun_en": "Gharial",
    "nom_scientifique": "Gavialis gangeticus",
    "coord": [
-    27,
-    84
+    27.55,
+    84.3
    ],
    "geographie": [
     "asie"
@@ -5052,8 +5052,8 @@
    "nom_commun_en": "Alligator snapping turtle",
    "nom_scientifique": "Macrochelys temminckii",
    "coord": [
-    31,
-    -90
+    30.3,
+    -91.5
    ],
    "geographie": [
     "amerique_nord"
@@ -5092,8 +5092,8 @@
    "nom_commun_en": "Ringed caecilian",
    "nom_scientifique": "Siphonops annulatus",
    "coord": [
-    -10,
-    -55
+    -14.8,
+    -39.4
    ],
    "geographie": [
     "amerique_sud"
@@ -5132,8 +5132,8 @@
    "nom_commun_en": "Western honey bee",
    "nom_scientifique": "Apis mellifera",
    "coord": [
-    46,
-    3
+    45.8,
+    1.5
    ],
    "geographie": [
     "europe",
@@ -5218,8 +5218,8 @@
    "nom_commun_en": "Sacred scarab",
    "nom_scientifique": "Scarabaeus sacer",
    "coord": [
-    30,
-    25
+    29.4,
+    30.6
    ],
    "geographie": [
     "afrique",
@@ -5259,8 +5259,8 @@
    "nom_commun_en": "Geography cone",
    "nom_scientifique": "Conus geographus",
    "coord": [
-    -5,
-    145
+    -4.9,
+    146.2
    ],
    "geographie": [
     "ocean_indien",
@@ -5300,8 +5300,8 @@
    "nom_commun_en": "Antarctic krill",
    "nom_scientifique": "Euphausia superba",
    "coord": [
-    -65,
-    0
+    -64.9,
+    -65.0
    ],
    "geographie": [
     "ocean_austral",
@@ -5860,7 +5860,7 @@
    "nom_commun_en": "Common swift",
    "nom_scientifique": "Apus apus",
    "coord": [
-    46.0,
+    46.9,
     8.0
    ],
    "geographie": [
@@ -6618,8 +6618,8 @@
    "nom_commun_en": "Snow goose",
    "nom_scientifique": "Anser caerulescens",
    "coord": [
-    64.5,
-    -96.0
+    47.1,
+    -70.8
    ],
    "geographie": [
     "amerique_nord",
@@ -6952,8 +6952,8 @@
    "nom_commun_en": "Grey wolf",
    "nom_scientifique": "Canis lupus",
    "coord": [
-    52.2,
-    -128.1
+    52.6,
+    -126.9
    ],
    "geographie": [
     "amerique_nord"
@@ -7191,8 +7191,8 @@
    "nom_commun_en": "Common octopus",
    "nom_scientifique": "Octopus vulgaris",
    "coord": [
-    43.0,
-    5.5
+    43.15,
+    5.3
    ],
    "geographie": [
     "europe",
@@ -7486,8 +7486,8 @@
    "nom_commun_en": "Housefly",
    "nom_scientifique": "Musca domestica",
    "coord": [
-    45.5,
-    -73.6
+    45.4,
+    -73.9
    ],
    "geographie": [
     "amerique_nord",
@@ -7885,8 +7885,8 @@
    "nom_commun_en": "Lion",
    "nom_scientifique": "Panthera leo",
    "coord": [
-    -2.3,
-    34.8
+    -3.0,
+    35.6
    ],
    "geographie": [
     "afrique",
@@ -7981,8 +7981,8 @@
    "nom_commun_en": "Humpback whale",
    "nom_scientifique": "Megaptera novaeangliae",
    "coord": [
-    -20.0,
-    -165.0
+    -20.6,
+    -160.6
    ],
    "geographie": [
     "ocean_pacifique",

@@ -24,7 +24,7 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Oie des neiges : « Snow goose Bird 3d model free » par iRahulRajput, CC BY 4.0
 - Poisson-lune : « Sunfish / Poisson Lune » par Batton, CC BY 4.0
 - Thon rouge : « Tuna Fish » par GoldenZtuff, CC BY 4.0
-- Limule : « Limulus Polyphemus » par APEX UniLaSalle, CC BY-NC-SA 4.0 (usage non commercial uniquement, à retirer si le projet devient payant)
+- Limule : « Horseshoe crab: Limulus polyphemus (PRI) » par Digital Atlas of Ancient Life, CC0, https://sketchfab.com/3d-models/horseshoe-crab-limulus-polyphemus-pri-1e425587f84e4b66913dec45850bbdb3
 - Orque : « Animals Of The Sea » (killer whale) par The WarVet, CC BY 4.0
 - Éléphant de savane d'Afrique et girafe : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0
 - Baudroie abyssale de Johnson : « Animals Of The Sea » (angler fish) par The WarVet, CC BY 4.0
@@ -34,6 +34,29 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Tigre, lion, autruche, raton laveur : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0
 - Ours brun : « Stylized Animals BIG PACK » par WildMesh 3D, CC BY 4.0
 - Baleine à bosse, grand dauphin, hippocampe, poisson-clown, pieuvre commune, squille, saumon atlantique, grand requin-marteau : « Animals Of The Sea » par The WarVet, CC BY 4.0
+- Suricate : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Hippopotame : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Kangourou roux : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Dragon de Komodo : « Komodo Dragon » par nathaniel, CC BY 4.0, https://sketchfab.com/3d-models/komodo-dragon-0b8679521991420a8b48a6e63018f52c
+- Loup gris : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Glouton : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Flamant rose : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Paresseux à trois doigts : « Sloth with Arms Raised » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/sloth-with-arms-raised-3ee1b60007f741139a98c751fe5ce150
+- Chimpanzé : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Guépard : « Cheetah » par planeta-elefante, CC BY 4.0, https://sketchfab.com/3d-models/cheetah-8d3ba32a2ff34acc9b5c590bc06cb561
+- Zèbre des plaines : « Zebra » par Direct Dimensions, CC BY 4.0, https://sketchfab.com/3d-models/zebra-bd7258ee007b4e0fb521abb74bfa99d0
+- Okapi : « Okapi (Okapia johnstoni) » par Museo [UV] Historia Natural, CC BY 4.0, https://sketchfab.com/3d-models/okapi-okapia-johnstoni-26a3c4a9bfdf4c8ca915d61a7f5a941e
+- Ornithorynque : « Monotrème Ornithorynque » par dpaliss, CC BY 4.0, https://sketchfab.com/3d-models/monotreme-ornithorynque-d6dfbe84f2874212bc3ddecc4967083c
+- Jaguar : « jaguar » par Ear.Rodriguez, CC BY 4.0, https://sketchfab.com/3d-models/jaguar-91c61c329d2a4668816f81f08dfcd492
+- Cachalot : « Animated Sperm Whale » par Anees Animates, CC BY 4.0, https://sketchfab.com/3d-models/animated-sperm-whale-3076676b30294c119ec2065c3bf3dc47
+- Requin-baleine : « Whale Shark Game Ready » par kenchoo, CC BY 4.0, https://sketchfab.com/3d-models/whale-shark-game-ready-e32a1b2715384935a7f23d1498463339
+- Ours polaire : « Polar Bear » par kenchoo, CC BY 4.0, https://sketchfab.com/3d-models/polar-bear-deeb7f4add9f4c36abaacdb73ce3e553
+- Harpie féroce : « Harpy Eagle » par G-Box, CC BY 4.0, https://sketchfab.com/3d-models/harpy-eagle-3ced481e50d24b38a87406708cb7a2c4
+- Papillon monarque : « Female monarch butterfly after a heavy rain » par butterflybliss, CC BY 4.0, https://sketchfab.com/3d-models/female-monarch-butterfly-after-a-heavy-rain-b1c81619115b4aba9d8c579fcfa7715a, dessin des ailes gravé en relief
+- Mouche domestique : « Housefly » par schmoldt.art, CC BY 4.0, https://sketchfab.com/3d-models/housefly-5fe7cbd25f9a446d8bae005893d010dd, socle et poils retirés
+- Mante religieuse : « Praying Mantis » par VirReal4, CC BY 4.0, https://sketchfab.com/3d-models/praying-mantis-ec088115ec8746d79c41f2db69665f15
+- Kiwi austral : « Kiwi bird 3d model » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/kiwi-bird-3d-model-8645dee0d01f462cbdf622122623337e, bec refermé
+- Martin-pêcheur d'Europe : « Common Kingfisher - Flying 3D Bird » par Pigcraft, CC BY 4.0, https://sketchfab.com/3d-models/common-kingfisher-flying-3d-bird-44ef45b642164284af3fe15837f0b7c6
 - Toucan toco (modes holographiques) : « Toco Toucan Bird 3D Model Free » par iRahulRajput, CC BY 4.0
 - Crabe des cocotiers (modes holographiques) : « Coconut Crab Birgus latro » par le Western Australian Museum, CC BY 4.0
 

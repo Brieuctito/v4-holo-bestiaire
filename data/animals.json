@@ -17,8 +17,8 @@
    "nom_commun_en": "Killer whale (Orca)",
    "nom_scientifique": "Orcinus orca",
    "coord": [
-    60,
-    -150
+    59.4,
+    -149.3
    ],
    "geographie": [
     "ocean_pacifique",
@@ -64,8 +64,8 @@
    "nom_commun_en": "Narwhal",
    "nom_scientifique": "Monodon monoceros",
    "coord": [
-    78,
-    -70
+    76.6,
+    -71.5
    ],
    "geographie": [
     "ocean_arctique",
@@ -256,8 +256,8 @@
    "nom_commun_en": "Southern brown kiwi",
    "nom_scientifique": "Apteryx australis",
    "coord": [
-    -43,
-    170
+    -47.0,
+    167.88
    ],
    "geographie": [
     "oceanie"
@@ -290,8 +290,8 @@
    "nom_commun_en": "Magnificent frigatebird",
    "nom_scientifique": "Fregata magnificens",
    "coord": [
-    0,
-    -90
+    -0.4,
+    -90.3
    ],
    "geographie": [
     "ocean_atlantique",
@@ -432,8 +432,8 @@
    "nom_commun_en": "Saltwater crocodile",
    "nom_scientifique": "Crocodylus porosus",
    "coord": [
-    -12,
-    131
+    -12.7,
+    132.4
    ],
    "geographie": [
     "asie",
@@ -614,8 +614,8 @@
    "nom_commun_en": "Rabbit fish (chimaera)",
    "nom_scientifique": "Chimaera monstrosa",
    "coord": [
-    60,
-    -10
+    61.3,
+    -8.4
    ],
    "geographie": [
     "ocean_atlantique"
