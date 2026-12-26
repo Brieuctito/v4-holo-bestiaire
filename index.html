@@ -11,7 +11,7 @@
 <meta name="theme-color" content="#07090c">
 <link rel="preload" as="image" href="assets/scene/couverture.jpg">
 <link rel="preload" as="image" href="assets/scene/p0L.jpg"><link rel="preload" as="image" href="assets/scene/p0R.jpg">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
 /* ===================== Polices (locales, aucune dépendance réseau) ===================== */
 @font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -166,7 +166,7 @@ input{font:inherit}
 .hud.on{pointer-events:auto}
 #topbar{top:0;left:0;right:0;display:flex;align-items:center;gap:14px;padding:14px max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
 .brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-width:0}
-.brand img{width:34px;height:34px;border-radius:50%;background:var(--parch);box-shadow:0 0 0 1px var(--gilt-2)}
+.brand img{width:46px;height:46px;margin:-6px 0;filter:drop-shadow(0 0 7px rgba(127,233,255,.28))}
 .brand b{font:800 15px/1 var(--serif);letter-spacing:.16em;text-transform:uppercase;color:var(--gilt);white-space:nowrap}
 .brand span{display:block;font:400 10px/1.2 var(--mono);letter-spacing:.2em;color:var(--holo-dim);text-transform:uppercase;margin-top:4px}
 .chip{font:500 11px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:10px 13px;border-radius:999px;
@@ -977,6 +977,15 @@ body.hcOpen #deskCodex .pl{transform:translateY(.05em) scale(.99)}
 #fils circle{fill:#fff;filter:drop-shadow(0 0 3px var(--s)) drop-shadow(0 0 8px var(--s))}
 #encre{position:fixed;inset:0;width:100%;height:100%;z-index:40;pointer-events:none}
 .plate .adn{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+/* CRÉDITS repliés */
+.cred{margin-top:8px}.cred[hidden]{display:none}
+.cred summary{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:0 2px;cursor:pointer;list-style:none;font:500 11px/1 var(--mono);letter-spacing:.06em;color:#8fc4d3}
+.cred summary::-webkit-details-marker{display:none}.cred summary i{display:grid;place-items:center;width:18px;height:18px;border:1px solid currentColor;border-radius:50%;font:600 11px/1 var(--mono);font-style:normal}
+.cred summary:hover,.cred[open] summary{color:#dff8ff}.cred summary:focus-visible{outline:2px solid #ffcf7a;outline-offset:3px;border-radius:3px}
+.cred .cz{margin:4px 0 6px;padding:10px 13px;border-left:2px solid rgba(127,233,255,.4);background:rgba(127,233,255,.06)}
+.cred .cz>*,#hgPanel .cred .credit3d{margin:0!important;font:400 14px/1.5 var(--read)!important;letter-spacing:0;color:#c9e9f1!important}.cred .cz>*+*{margin-top:7px!important}.cred a{color:#8fdcee!important;text-underline-offset:2px}
+#help .cred .cz{max-height:46vh;overflow:auto;overscroll-behavior:contain}#help .cred h5{margin:14px 0 4px!important;font:600 12px/1.4 var(--mono)!important;color:#ffb547!important}#help .cred h5:first-child{margin-top:0!important}
+@media (max-width:860px){.cred summary{min-height:44px}}
 </style>
 </head>
 <body>
@@ -1027,7 +1036,7 @@ body.hcOpen #deskCodex .pl{transform:translateY(.05em) scale(.99)}
 
 <!-- HUD -->
 <div class="hud" id="topbar">
-  <div class="brand"><img src="assets/logo.svg" alt=""><div><b>Faune Facts Atlas</b><span data-i="brandsub">Holo-bestiaire · v4</span></div></div>
+  <div class="brand"><img src="assets/logo-oeil.svg" alt=""><div><b>Faune Facts Atlas</b><span data-i="brandsub">Holo-bestiaire · v4</span></div></div>
   <button class="chip wallet" id="wallet" data-ia="wallet_a"><span class="gem">◈</span><b id="shardN">30</b><span class="lbl" data-i="wallet_l">éclats</span></button>
   <button class="chip gold" id="surprise" data-i="surprise">✦ Retrouver une créature</button>
   <button class="chip holo" id="hgBtn" title=""><span data-i="hg_btn">Hologuess</span></button>
@@ -1135,7 +1144,7 @@ body.hcOpen #deskCodex .pl{transform:translateY(.05em) scale(.99)}
     <label class="autochk"><input type="checkbox" id="hgAutoChk"><span data-i="hg_auto">Ouvrir la fiche automatiquement</span></label>
     <div class="row"><button class="pbtn ink" id="hgOpen" type="button" data-i="hg_open">Voir la fiche</button><button class="pbtn" id="hgNext" type="button" data-i="hg_next">Projection suivante</button></div>
   </div>
-  <p class="credit3d" id="hgCredit"></p>
+  <details class="cred"><summary><i aria-hidden="true">©</i><span data-i="cr_b">Crédits</span></summary><div class="cz"><p class="credit3d" id="hgCredit"></p></div></details>
 </section>
 <div id="dim"></div>
 <div id="tour" role="dialog" aria-modal="true" aria-labelledby="tourH" aria-describedby="tourP"><div class="hole"></div>
@@ -1179,7 +1188,7 @@ const I18N={
   codex_sub:"Les créatures que tu as consignées",logged:"Consignées",search:"Chercher une créature, un lieu…",all:"Tout",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"Comment explorer",ok:"Compris",
   help:[["Trouver une créature", "<ol><li>Touche un <b>losange</b> sur la Terre. Sa fiche s'ouvre : la photo est floue et le nom est effacé.</li><li>Lis la <b>légende</b> et le <b>fragment du codex</b>. C'est gratuit. La légende est vraie ou fausse, le fragment est toujours vrai.</li><li>Tu bloques ? Fais parler le <b>témoin</b> contre quelques éclats. Il est inventé, mais ce qu'il décrit est exact. Tu peux aussi faire revenir les <b>lettres</b> du nom.</li><li>Écris le <b>nom</b> de l'animal. La fiche est consignée : la science juge la légende, et tu découvres son <b>Faune Fact</b> et son portrait.</li></ol>"], ["Ce que ça coûte", "<dl><dt>Les trois premières lignes du témoin</dt><dd>1 ◈</dd><dt>Sa dernière ligne</dt><dd>3 ◈</dd><dt>L'hologramme, quand il existe</dt><dd>3 ◈</dd><dt>Les initiales du nom</dt><dd>2 ◈</dd><dt>Une lettre de plus</dt><dd>1 ◈</dd><dt>Révéler une énigme</dt><dd>8 ◈</dd><dt>Hologuess : premier et deuxième indice</dt><dd>1, puis 2 ◈</dd><dt>Hologuess : une lettre de plus</dt><dd>1 ◈</dd><dt>Hologuess : révéler</dt><dd>5 ◈</dd></dl><p>Une bonne réponse rapporte toujours plus que tes indices.</p>"], ["Ce que ça rapporte", "<dl><dt>Énigme, du plus connu au plus obscur</dt><dd>4, 6, 8 ◈</dd><dt>Hologuess</dt><dd>6, 8, 10 ◈</dd><dt>Sans indice et du premier coup</dt><dd>+2 ou +3 ◈</dd><dt>Chaque erreur</dt><dd>−1 ◈</dd></dl><p>Sois précis : « pieuvre » ne donne que la moitié, il y en a plusieurs dans l'Atlas. « Kiwi » suffit, il n'y en a qu'un.</p>"], ["Se repérer", "<ul><li><b>La Terre</b> tourne en glissant et grossit en pinçant ou à la molette. Un losange est un inconnu, un point plein est déjà consigné.</li><li><b>La roulette</b> projette l'océan, le ciel, la terre ferme ou les petites bêtes, avec les hologrammes que tu as découverts.</li><li><b>Le codex</b> garde toutes tes fiches consignées.</li><li><b>Hologuess</b> te fait deviner un animal à sa silhouette en 3D.</li><li><b>✦ Retrouver une créature</b> tire une créature au hasard.</li></ul>"], ["Au clavier", "<p><kbd>←</kbd> <kbd>→</kbd> fiche précédente ou suivante &nbsp; <kbd>/</kbd> chercher &nbsp; <kbd>Échap</kbd> fermer</p>"]],
-  let_0:"Lettres",let_1:"+1 lettre",let_fin:"Signes épuisés",let_msg:"Les signes du codex se réveillent.",let_aria:"Nom à compléter : ",unknown:"Créature inconnue",touch:"Touche pour deviner son nom",who:"Qui suis-je ? Lis la légende et écris mon nom.",guess_ph:"Écris son nom…",guess_go:"Valider",hint_b:"Indice",give:"Révéler",riddle_sub:"Créature à identifier",nope:"Ce n'est pas ça. Relis la légende.",warm:"Tu chauffes : un mot est juste.",hint1:"Indice : ",short:"Écris au moins 3 lettres.",hidden:"Une créature se cache ici. Touche le losange pour la consigner.",
+  cr_b:"Crédits",cr_all:"Tous les crédits",cr_in:"Photos, modèles 3D et sons viennent d'auteurs qui les partagent. Chaque fiche a son bouton Crédits.",cr_pd:"domaine public",cr_mp:"Image recadrée.",cr_mm:"Forme simplifiée, couleurs remplacées.",photo_c:"Photo\u00a0:",holo_c:"Hologramme\u00a0:",cr_so:"Sons",cr_ho:"Hologrammes",cr_ph:"Photos",cr_sons:"Musique\u00a0: The_Mountain et Monume, Pixabay. Hologramme\u00a0: vadim_makes_sound, Pixabay. Vagues\u00a0: DRAGON-STUDIO, Pixabay. Oiseaux, insectes, vent et rivière\u00a0: Pixabay. Pages du livre\u00a0: cori et planish, domaine public, Wikimedia Commons. Forêt et fond marin\u00a0: source en cours de vérification.",let_0:"Lettres",let_1:"+1 lettre",let_fin:"Signes épuisés",let_msg:"Les signes du codex se réveillent.",let_aria:"Nom à compléter : ",unknown:"Créature inconnue",touch:"Touche pour deviner son nom",who:"Qui suis-je ? Lis la légende et écris mon nom.",guess_ph:"Écris son nom…",guess_go:"Valider",hint_b:"Indice",give:"Révéler",riddle_sub:"Créature à identifier",nope:"Ce n'est pas ça. Relis la légende.",warm:"Tu chauffes : un mot est juste.",hint1:"Indice : ",short:"Écris au moins 3 lettres.",hidden:"Une créature se cache ici. Touche le losange pour la consigner.",
   newentry:"Nouvelle<br>entrée<br>consignée",q:"Pour aller plus loin",warn:"Fiche en cours de vérification scientifique.",checked:"Fiche vérifiée en décembre 2026",src:"source",
   photo:"Planche",nophoto:"Aucune planche libre trouvée pour cette créature.",loadphoto:"La planche se dessine…",didyou:"Le savais-tu ?",leg_t:"La légende",leg_a:"L'archive",leg_sci:"Faune Fact consigné",leg_v_ok:"Légende vérifiée",leg_d_ok:"Légende démentie",leg_a_ok:"Archive retrouvée",
   empty:"Aucune créature ne répond à ce nom.",specimens:"spécimens",scan:"balayage",found:"trouvées",
@@ -1204,7 +1213,7 @@ const I18N={
   codex_sub:"The creatures you have logged",logged:"Logged",search:"Search a creature, a place…",all:"All",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"How to explore",ok:"Got it",
   help:[["Finding a creature", "<ol><li>Tap a <b>diamond</b> on the Earth. Its entry opens: the photo is blurred and the name has faded.</li><li>Read the <b>legend</b> and the <b>codex fragment</b>. They are free. The legend is true or false, the fragment is always true.</li><li>Stuck? Make the <b>witness</b> talk for a few shards. The witness is invented, but what they describe is accurate. You can also bring back <b>letters</b> of the name.</li><li>Type the animal's <b>name</b>. The entry is logged: science judges the legend, and you discover its <b>Faune Fact</b> and its portrait.</li></ol>"], ["What it costs", "<dl><dt>The witness's first three lines</dt><dd>1 ◈</dd><dt>Their last line</dt><dd>3 ◈</dd><dt>The hologram, when there is one</dt><dd>3 ◈</dd><dt>The initials of the name</dt><dd>2 ◈</dd><dt>One more letter</dt><dd>1 ◈</dd><dt>Revealing a riddle</dt><dd>8 ◈</dd><dt>Hologuess: first and second hint</dt><dd>1, then 2 ◈</dd><dt>Hologuess: one more letter</dt><dd>1 ◈</dd><dt>Hologuess: revealing</dt><dd>5 ◈</dd></dl><p>A right answer always earns more than your hints cost.</p>"], ["What it earns", "<dl><dt>Riddle, from well known to obscure</dt><dd>4, 6, 8 ◈</dd><dt>Hologuess</dt><dd>6, 8, 10 ◈</dd><dt>No hint, first try</dt><dd>+2 or +3 ◈</dd><dt>Each mistake</dt><dd>−1 ◈</dd></dl><p>Be precise: “octopus” only earns half, the Atlas has several. “Kiwi” is enough, there is only one.</p>"], ["Finding your way", "<ul><li><b>The Earth</b> spins when you drag it and grows with a pinch or the wheel. A diamond is unknown, a solid dot is already logged.</li><li><b>The wheel</b> projects the ocean, the sky, dry land or critters, with the holograms you have discovered.</li><li><b>The codex</b> keeps all your logged entries.</li><li><b>Hologuess</b> asks you to guess an animal from its 3D silhouette.</li><li><b>✦ Find a creature</b> picks a creature at random.</li></ul>"], ["Keyboard", "<p><kbd>←</kbd> <kbd>→</kbd> previous or next entry &nbsp; <kbd>/</kbd> search &nbsp; <kbd>Esc</kbd> close</p>"]],
-  let_0:"Letters",let_1:"+1 letter",let_fin:"No signs left",let_msg:"The signs of the codex awaken.",let_aria:"Name to complete: ",unknown:"Unknown creature",touch:"Tap to guess its name",who:"Who am I? Read the legend and type my name.",guess_ph:"Type its name…",guess_go:"Check",hint_b:"Hint",give:"Reveal",riddle_sub:"Creature to identify",nope:"Not quite. Read the legend again.",warm:"Getting warm: one word is right.",hint1:"Hint: ",short:"Type at least 3 letters.",hidden:"A creature hides here. Tap the diamond to log it.",
+  cr_b:"Credits",cr_all:"All credits",cr_in:"Photos, 3D models and sounds come from authors who share them. Every entry has its own Credits button.",cr_pd:"public domain",cr_mp:"Image cropped.",cr_mm:"Shape simplified, colours replaced.",photo_c:"Photo:",holo_c:"Hologram:",cr_so:"Sounds",cr_ho:"Holograms",cr_ph:"Photos",cr_sons:"Music: The_Mountain and Monume, Pixabay. Hologram: vadim_makes_sound, Pixabay. Waves: DRAGON-STUDIO, Pixabay. Birds, insects, wind and river: Pixabay. Book pages: cori and planish, public domain, Wikimedia Commons. Forest and sea floor: source being checked.",let_0:"Letters",let_1:"+1 letter",let_fin:"No signs left",let_msg:"The signs of the codex awaken.",let_aria:"Name to complete: ",unknown:"Unknown creature",touch:"Tap to guess its name",who:"Who am I? Read the legend and type my name.",guess_ph:"Type its name…",guess_go:"Check",hint_b:"Hint",give:"Reveal",riddle_sub:"Creature to identify",nope:"Not quite. Read the legend again.",warm:"Getting warm: one word is right.",hint1:"Hint: ",short:"Type at least 3 letters.",hidden:"A creature hides here. Tap the diamond to log it.",
   newentry:"New<br>entry<br>logged",q:"Go further",warn:"Entry under scientific review.",checked:"Entry checked in December 2026",src:"source",
   photo:"Plate",nophoto:"No free plate found for this creature.",loadphoto:"The plate is being drawn…",didyou:"Did you know?",leg_t:"The legend",leg_a:"The archive",leg_sci:"Faune Fact logged",leg_v_ok:"Legend confirmed",leg_d_ok:"Legend debunked",leg_a_ok:"Archive found",
   empty:"No creature answers to that name.",specimens:"specimens",scan:"scan",found:"found",
@@ -1987,7 +1996,7 @@ function renderEntry(a,isNew,mys){
       <span class="cn a"></span><span class="cn b"></span><span class="cn c"></span><span class="cn d"></span>
       <figcaption><span>◈ ${t('hf_t')}</span><button type="button" id="hswap" aria-pressed="false" aria-label="${t('hf_big')}" title="${t('hf_big')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4v14M3.5 14.5 7 18l3.5-3.5M17 20V6M13.5 9.5 17 6l3.5 3.5"/></svg></button></figcaption>
       <p class="hmsg">${t('hf_load')}</p></figure>`:''}</div>
-    <div class="credit" id="plateCredit">&nbsp;</div>
+    <details class="cred"${mys?' hidden':''}><summary><i aria-hidden="true">©</i>${t('cr_b')}</summary><div class="cz"><div class="credit" id="plateCredit"></div></div></details>
     ${mys?sig:''}
     <div class="tags">
       <span class="tag iucn" style="--c:${IUCN_COLOR[iu]||'#6f6a60'};background:var(--c)">${t('iucn_k')} · ${t('iucn')[iu]||iu}</span>
@@ -2010,7 +2019,6 @@ function renderEntry(a,isNew,mys){
   setGuess(mys);
   loadPlate(a,mys);
   if(window.HoloFiche)HoloFiche.show(!mys||document.getElementById('hstage')?a:null,!!mys);
-  if(mys)document.getElementById('plateCredit').innerHTML='&nbsp;';
   // le tampon est posé sur la photo et défile avec elle : il ne cache plus jamais le texte
   document.getElementById('stamp')?.remove();const st=document.createElement('div');st.className='stamp';st.id='stamp';document.getElementById('plate').appendChild(st);
   if(isNew){st.innerHTML=t(perfectNow?'st_perfect':'newentry');perfectNow=false;gsap.fromTo(st,{scale:2.4,opacity:0,rotate:-30},{scale:1,opacity:.9,rotate:-14,duration:.5,delay:1.4,ease:'back.out(2)'});gsap.to(st,{opacity:0,duration:.6,delay:3.8});}
@@ -2038,6 +2046,14 @@ function flipPage(){
 
 /* ---------- Planches : photos libres de droits, stockées dans le projet (photos/) ---------- */
 let PHOTOS={}, SCAN={};
+/* une licence mène toujours à son texte */
+function licLien(l){l=l||'';const m=l.match(/^CC BY(-SA)? (\d\.\d)(?: (de|ch))?/),u=/^CC0/.test(l)?'https://creativecommons.org/publicdomain/zero/1.0/':m?`https://creativecommons.org/licenses/by${m[1]?'-sa':''}/${m[2]}/${m[3]?m[3]+'/':''}`:/^GFDL/.test(l)?'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html':'';const x=esc(/^Public/.test(l)?t('cr_pd'):l);return u?`<a href="${u}" target="_blank" rel="noopener">${x}</a>`:x;}
+const lien=(u,x)=>/^https:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(x)}</a>`:esc(x);
+const credPhoto=p=>`${esc(p.artist||'')}, ${licLien(p.license)}, ${lien(p.desc||p.page,/commons\.wikimedia/.test(p.desc||p.page||'')?'Wikimedia Commons':'Wikipedia')}.`;
+const credModel=(m,plein)=>`${plein?`${LANG==='fr'?'« '+esc(m.title)+' »':'“'+esc(m.title)+'”'}, `:''}${esc(m.author)}, ${licLien(m.license)}${plein?`, ${lien(m.source,/sketchfab/.test(m.source||'')?'Sketchfab':'source')}`:''}.`;
+/* liste complète, écrite seulement quand on l'ouvre ; un animal encore inconnu n'y montre que son numéro */
+async function tousCredits(z){const M=await loadModelsIndex()||{},n=a=>found.has(a.id)?esc(nm(a)):'N° '+String(a.num).padStart(3,'0'),A=[...ANIMALS].sort((a,b)=>a.num-b.num);
+  z.innerHTML=`<h5>${t('cr_so')}</h5><p>${t('cr_sons')}</p><h5>${t('cr_ho')}</h5>${A.filter(a=>M[a.id]).map(a=>`<p>${n(a)} : ${credModel(M[a.id],found.has(a.id))}</p>`).join('')}<h5>${t('cr_ph')}</h5>${A.filter(a=>PHOTOS[a.id]).map(a=>`<p>${n(a)} : ${found.has(a.id)?credPhoto(PHOTOS[a.id]):`${esc(PHOTOS[a.id].artist||'')}, ${licLien(PHOTOS[a.id].license)}.`}</p>`).join('')}`;}
 function fetchImg(a){
   const p=PHOTOS[a.id]; if(!p)return null;
   return {url:'photos/'+a.id+'.jpg',credit:[p.artist,p.license].filter(Boolean).join(' · '),src:p.desc||p.page||''};
@@ -2068,7 +2084,7 @@ function loadPlate(a,mys){
   pre.onload=()=>{if(selected!==a)return;im.style.backgroundImage=`url("${res.url}")`;im.style.backgroundPosition=(PHOTOS[a.id]&&PHOTOS[a.id].pos)||'50% 50%';ph.remove();mys?veil():play();};
   pre.onerror=()=>{ph.textContent=t('nophoto');gsap.set(words,{opacity:1});};
   pre.src=res.url;
-  cr.innerHTML=`${t('photo')} : ${esc(res.credit)}${res.src?` · <a href="${esc(res.src)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:''}`;
+  cr.innerHTML=`${t('photo_c')} ${credPhoto(PHOTOS[a.id])} ${t('cr_mp')}`;
 }
 
 /* =========================================================================
@@ -2157,6 +2173,7 @@ function applyLang(){
   document.getElementById('langBtn').textContent=LANG==='fr'?'EN':'FR';
   document.getElementById('spinBtn').textContent=t(spin?'spin_on':'spin_off');
   document.getElementById('helpList').innerHTML=t('help').map(([h,x],i,A)=>`<section class="hs${i===A.length-1?' kb':''}"><h6>${h}</h6><div>${x}</div></section>`).join('');
+  {const k=document.querySelector('#helpList .kb'),c=document.createElement('section');c.className='hs';c.innerHTML=`<h6>${t('cr_b')}</h6><div><p>${t('cr_in')}</p><details class="cred"><summary><i aria-hidden="true">©</i>${t('cr_all')}</summary><div class="cz"></div></details></div>`;k.before(c);c.querySelector('details').ontoggle=e=>{if(e.target.open)tousCredits(e.target.querySelector('.cz'));};}
   if(ANIMALS.length){renderLegend();renderChapters();renderList();if(selected)renderEntry(selected,false,mystery===selected);}
 }
 let toastT=null;
@@ -2556,9 +2573,7 @@ const HG=window.HG=(()=>{
     hb.innerHTML=`${t(hint===0?'hg_clue1':hint===1?'hg_clue2':plus?'let_1':'let_fin')}${hint<2||plus?`<span class="cost">−${hc}◈</span>`:''}`;hb.disabled=(hint>=2&&!plus)||solved;
     gb.innerHTML=`${t('hg_reveal')}<span class="cost">−${HG_GIVE}◈</span>`;gb.disabled=solved;
   }
-  function credit(full){const m=MODELS[cur.id];const tpl=full?t('hg_model_full'):t('hg_model');
-    const txt=esc(tpl.replace('{t}',m.title).replace('{a}',m.author).replace('{l}',m.license));
-    document.getElementById('hgCredit').innerHTML=full&&/^https:\/\//.test(m.source)?`<a href="${esc(m.source)}" target="_blank" rel="noopener">${txt}</a>`:txt;}
+  function credit(full){document.getElementById('hgCredit').innerHTML=`${t('holo_c')} ${credModel(MODELS[cur.id],full)} ${t('cr_mm')}`;}
   function clue(){
     const a=cur;let out='';const s=scanOf(a),m=x=>esc(maskName(a)(x)),L=t('scan_l');
     if(s){ // l'hologramme montre déjà le gabarit : on donne le fragment du codex, puis la note la plus parlante du témoin et les lettres
@@ -2738,7 +2753,7 @@ window.HoloFiche=(()=>{
     try{const L=await init(),M=await loadModelsIndex(),m=M[a.id];const g=await new L.GLTFLoader().loadAsync(m.file);if(!EN)EN=await import('./env.js').catch(()=>null);if(my!==tok||!st.isConnected)return;
       frame(g,m,a.id);if(env&&entryShown)Sfx.nature('fiche',env.userData.type);st.classList.toggle('decor',!!env);st.prepend(cv);seen=true;io.observe(st);yaw=-.6;vel=0;pitch=-.08;rev.v=0;gsap.killTweensOf(rev);gsap.to(rev,{v:1,duration:REDUCED?.01:1.9,delay:REDUCED?0:.35,ease:'power2.inOut'});
       msg.textContent=t('hf_drag');setTimeout(()=>{msg.style.opacity=0;},4200);
-      const c=document.getElementById('plateCredit');if(c&&!mys){const s=esc(t('hg_model_full').replace('{t}',m.title).replace('{a}',m.author).replace('{l}',m.license));const d=document.createElement('div');d.className='credit';d.innerHTML=/^https:\/\//.test(m.source)?`<a href="${esc(m.source)}" target="_blank" rel="noopener">${s}</a>`:s;c.after(d);}
+      const c=document.getElementById('plateCredit');if(c&&!mys){const d=document.createElement('div');d.className='credit';d.innerHTML=`${t('holo_c')} ${credModel(m,true)} ${t('cr_mm')}`;c.after(d);}
       go();
     }catch(e){console.warn(e);if(my===tok)msg.textContent=t('hf_ko');}}
   cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing';});
