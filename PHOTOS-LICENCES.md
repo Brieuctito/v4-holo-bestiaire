@@ -101,4 +101,13 @@ Musiques d'ambiance (Pixabay, licence de contenu Pixabay), normalisées et réen
 Bruitage de l'hologramme (Pixabay, licence de contenu Pixabay) :
 - `assets/sfx/holo.mp3` : « Futuristic Holographic Interface Menu Opening » par vadim_makes_sound, Pixabay (n° 566063).
 
+Sons de nature (extraits découpés, adoucis et mis en boucle) :
+- `assets/sfx/nature-foret.mp3` : tiré de « ambient-forest-soundscape » (source à compléter).
+- `assets/sfx/nature-oiseaux.mp3` : tiré de « SOUND-birds » n° 457856 (source à compléter).
+- `assets/sfx/nature-insectes.mp3` : tiré de « insect_sound » n° 206330 (source à compléter).
+- `assets/sfx/nature-mer.mp3` : tiré de « underwster-sounds-ambient » (source à compléter).
+- `assets/sfx/nature-vagues.mp3` : tiré de « ocean-waves » n° 372489 (source à compléter).
+- `assets/sfx/nature-vent.mp3` : tiré de « wind » n° 402331 (source à compléter).
+- `assets/sfx/nature-riviere.mp3` : tiré de « sound-of-flowing-river » n° 346329 (source à compléter).
+
 Tous les autres sons (cloches, éclats, projecteur, balayage, ambiance, bougie) sont synthétisés dans le navigateur par le code de l'Atlas.

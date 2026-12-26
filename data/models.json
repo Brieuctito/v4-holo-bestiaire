@@ -30,7 +30,13 @@
   "author": "varin",
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/Varin",
-  "yaw": 0.3
+  "yaw": 0.3,
+  "roue": {
+   "m": "sea",
+   "size": 0.42,
+   "yw": -79,
+   "walk": 1
+  }
  },
  "plecoglossus_altivelis": {
   "file": "models/plecoglossus_altivelis.glb",
@@ -38,7 +44,12 @@
   "author": "ffish.asia / floraZia.com",
   "license": "CC0 1.0",
   "source": "https://sketchfab.com/ffishAsia-and-floraZia",
-  "yaw": 0
+  "yaw": 0,
+  "roue": {
+   "m": "sea",
+   "size": 0.42,
+   "yw": 95
+  }
  },
  "crocodylus_niloticus": {
   "file": "models/crocodylus_niloticus.glb",
@@ -47,7 +58,12 @@
   "author": "Animal Animator",
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/animalanimator",
-  "yaw": 1.57
+  "yaw": 1.57,
+  "roue": {
+   "m": "land",
+   "size": 1.15,
+   "yw": 12
+  }
  },
  "smutsia_temminckii": {
   "file": "models/smutsia_temminckii.glb",
@@ -71,7 +87,12 @@
   "author": "GentryHS EAST",
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/gentryhsEAST",
-  "yaw": 0.3
+  "yaw": 0.3,
+  "roue": {
+   "m": "sea",
+   "size": 1.0,
+   "yw": 95
+  }
  },
  "anser_caerulescens": {
   "file": "models/anser_caerulescens.glb",
@@ -104,7 +125,13 @@
   "author": "Digital Atlas of Ancient Life",
   "license": "CC0",
   "source": "https://sketchfab.com/3d-models/horseshoe-crab-limulus-polyphemus-pri-1e425587f84e4b66913dec45850bbdb3",
-  "yaw": 0.6
+  "yaw": 0.6,
+  "roue": {
+   "m": "sea",
+   "size": 0.6,
+   "yw": 101,
+   "walk": 1
+  }
  },
  "orcinus_orca": {
   "file": "models/orcinus_orca.glb",
@@ -168,7 +195,12 @@
   "author": "Thomas Flynn",
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/nebulousflynn",
-  "yaw": 0.3
+  "yaw": 0.3,
+  "roue": {
+   "m": "land",
+   "size": 1.15,
+   "yw": -75
+  }
  },
  "panthera_tigris": {
   "file": "models/panthera_tigris.glb",
@@ -384,7 +416,12 @@
   "author": "dpaliss",
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/3d-models/monotreme-ornithorynque-d6dfbe84f2874212bc3ddecc4967083c",
-  "yaw": -1.05
+  "yaw": -1.05,
+  "roue": {
+   "m": "sea",
+   "size": 0.5,
+   "yw": 146
+  }
  },
  "panthera_onca": {
   "file": "models/panthera_onca.glb",
