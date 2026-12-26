@@ -1,6 +1,6 @@
 # Photos du bestiaire : sources et licences
 
-Les 206 photos du dossier `photos/` viennent de Wikimedia Commons, choisies comme image principale de l'article Wikipédia de chaque espèce.
+Les 301 photos du dossier `photos/` viennent de Wikimedia Commons, le plus souvent d'un article Wikipédia sur l'espèce.
 Toutes sont sous licence libre : Creative Commons (BY, BY-SA), CC0, domaine public ou GFDL. Aucune n'interdit l'usage commercial.
 
 Ce que ça implique pour un usage Instagram / TikTok :
@@ -57,6 +57,31 @@ Avant toute publication, vérifier le lien Commons de la photo utilisée : une l
 - Mante religieuse : « Praying Mantis » par VirReal4, CC BY 4.0, https://sketchfab.com/3d-models/praying-mantis-ec088115ec8746d79c41f2db69665f15
 - Kiwi austral : « Kiwi bird 3d model » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/kiwi-bird-3d-model-8645dee0d01f462cbdf622122623337e, bec refermé
 - Martin-pêcheur d'Europe : « Common Kingfisher - Flying 3D Bird » par Pigcraft, CC BY 4.0, https://sketchfab.com/3d-models/common-kingfisher-flying-3d-bird-44ef45b642164284af3fe15837f0b7c6
+- Chat domestique : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Chien : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Chèvre : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Cheval : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0, https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f
+- Koala : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Souris grise : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Chien de prairie du Colorado : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Éléphant d'Asie : « Low poly Elephant 3d model free » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/low-poly-elephant-3d-model-free-a927ab7138b74f4e9937222b69906b1b
+- Rat brun : « Low poly Realistic Rat 3d model free » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/low-poly-realistic-rat-3d-model-free-a1d7eabc3d704e5e929d695904bd8f42
+- Élan (orignal) : « Stylized Animals BIG PACK » par WildMesh 3D, CC BY 4.0, https://sketchfab.com/3d-models/stylized-animals-big-pack-c861b2baefa54cc4b2deb64abc5afbf4
+- Cerf élaphe : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Antilope d'Amérique : « Stylized Animals BIG PACK » par WildMesh 3D, CC BY 4.0, https://sketchfab.com/3d-models/stylized-animals-big-pack-c861b2baefa54cc4b2deb64abc5afbf4
+- Lynx boréal : « Eurasian Lynx - Standing 3D Model » par Pigcraft, CC BY 4.0, https://sketchfab.com/3d-models/eurasian-lynx-standing-3d-model-47fc38bfdc7b4a8b971c2ff917176de6
+- Coq et poule : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0, https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f
+- Rouge-gorge familier : « Eurasian Robin (Free download) » par Nestaeric, CC BY 4.0, https://sketchfab.com/3d-models/eurasian-robin-free-download-1fe1c2ba2c854eaca7703cce3c296b57
+- Pygargue à tête blanche : « Low Poly Eagle 3d model free » par iRahulRajput, CC BY 4.0, https://sketchfab.com/3d-models/low-poly-eagle-3d-model-free-1fc0cbc9d111428e92552ba41dbf9ab4
+- Pigeon biset : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0, https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f
+- Moineau domestique : « Collection with 17 Animals » par Jungle Jim, CC BY 4.0, https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f
+- Canard colvert : « Animals Of The Land » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced
+- Tortue verte : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
+- Rainette aux yeux rouges : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
+- Grand requin blanc : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
+- Bernard-l'ermite terrestre : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
+- Carpe commune : « Animals Of The Sea » par The WarVet, CC BY 4.0, https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d
+- Grand pic : « Pileated Woodpecker » par Innovation Studio, CC BY 4.0, https://sketchfab.com/3d-models/pileated-woodpecker-4474051b2496481fa9e59d89531f3cbc
 - Toucan toco (modes holographiques) : « Toco Toucan Bird 3D Model Free » par iRahulRajput, CC BY 4.0
 - Crabe des cocotiers (modes holographiques) : « Coconut Crab Birgus latro » par le Western Australian Museum, CC BY 4.0
 

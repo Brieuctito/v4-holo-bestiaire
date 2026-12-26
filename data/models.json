@@ -465,5 +465,205 @@
   "license": "CC BY 4.0",
   "source": "https://sketchfab.com/3d-models/common-kingfisher-flying-3d-bird-44ef45b642164284af3fe15837f0b7c6",
   "yaw": 2.0
+ },
+ "felis_catus": {
+  "file": "models/felis_catus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0
+ },
+ "canis_familiaris": {
+  "file": "models/canis_familiaris.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0
+ },
+ "capra_hircus": {
+  "file": "models/capra_hircus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 2.36
+ },
+ "equus_caballus": {
+  "file": "models/equus_caballus.glb",
+  "title": "Collection with 17 Animals",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f",
+  "yaw": 0
+ },
+ "phascolarctos_cinereus": {
+  "file": "models/phascolarctos_cinereus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 2.36
+ },
+ "mus_musculus": {
+  "file": "models/mus_musculus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0.79
+ },
+ "cynomys_gunnisoni": {
+  "file": "models/cynomys_gunnisoni.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0
+ },
+ "elephas_maximus": {
+  "file": "models/elephas_maximus.glb",
+  "title": "Low poly Elephant 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/low-poly-elephant-3d-model-free-a927ab7138b74f4e9937222b69906b1b",
+  "yaw": 5.7
+ },
+ "rattus_norvegicus": {
+  "file": "models/rattus_norvegicus.glb",
+  "title": "Low poly Realistic Rat 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/low-poly-realistic-rat-3d-model-free-a1d7eabc3d704e5e929d695904bd8f42",
+  "yaw": 1.57
+ },
+ "alces_alces": {
+  "file": "models/alces_alces.glb",
+  "title": "Stylized Animals BIG PACK",
+  "author": "WildMesh 3D",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/stylized-animals-big-pack-c861b2baefa54cc4b2deb64abc5afbf4",
+  "yaw": 0
+ },
+ "cervus_elaphus": {
+  "file": "models/cervus_elaphus.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 1.57
+ },
+ "antilocapra_americana": {
+  "file": "models/antilocapra_americana.glb",
+  "title": "Stylized Animals BIG PACK",
+  "author": "WildMesh 3D",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/stylized-animals-big-pack-c861b2baefa54cc4b2deb64abc5afbf4",
+  "yaw": 0.79
+ },
+ "lynx_lynx": {
+  "file": "models/lynx_lynx.glb",
+  "title": "Eurasian Lynx - Standing 3D Model",
+  "author": "Pigcraft",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/eurasian-lynx-standing-3d-model-47fc38bfdc7b4a8b971c2ff917176de6",
+  "yaw": 0
+ },
+ "gallus_gallus": {
+  "file": "models/gallus_gallus.glb",
+  "title": "Collection with 17 Animals",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f",
+  "yaw": 3.93
+ },
+ "erithacus_rubecula": {
+  "file": "models/erithacus_rubecula.glb",
+  "title": "Eurasian Robin (Free download)",
+  "author": "Nestaeric",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/eurasian-robin-free-download-1fe1c2ba2c854eaca7703cce3c296b57",
+  "yaw": 0
+ },
+ "haliaeetus_leucocephalus": {
+  "file": "models/haliaeetus_leucocephalus.glb",
+  "title": "Low Poly Eagle 3d model free",
+  "author": "iRahulRajput",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/low-poly-eagle-3d-model-free-1fc0cbc9d111428e92552ba41dbf9ab4",
+  "yaw": 0
+ },
+ "columba_livia": {
+  "file": "models/columba_livia.glb",
+  "title": "Collection with 17 Animals",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f",
+  "yaw": 0.79
+ },
+ "passer_domesticus": {
+  "file": "models/passer_domesticus.glb",
+  "title": "Collection with 17 Animals",
+  "author": "Jungle Jim",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/collection-with-17-animals-9d27c353c65e46409d29170449925b8f",
+  "yaw": 0.79
+ },
+ "anas_platyrhynchos": {
+  "file": "models/anas_platyrhynchos.glb",
+  "title": "Animals Of The Land",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-land-1c790bb4d48e4eab9a47b5f72a1f3ced",
+  "yaw": 0
+ },
+ "chelonia_mydas": {
+  "file": "models/chelonia_mydas.glb",
+  "title": "Animals Of The Sea",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d",
+  "yaw": 0
+ },
+ "agalychnis_callidryas": {
+  "file": "models/agalychnis_callidryas.glb",
+  "title": "Animals Of The Sea",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d",
+  "yaw": 0
+ },
+ "carcharodon_carcharias": {
+  "file": "models/carcharodon_carcharias.glb",
+  "title": "Animals Of The Sea",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d",
+  "yaw": 4.9
+ },
+ "coenobita_clypeatus": {
+  "file": "models/coenobita_clypeatus.glb",
+  "title": "Animals Of The Sea",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d",
+  "yaw": 0
+ },
+ "cyprinus_carpio": {
+  "file": "models/cyprinus_carpio.glb",
+  "title": "Animals Of The Sea",
+  "author": "The WarVet",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/animals-of-the-sea-8f2237ee73cd45ab95d14b7342b88b6d",
+  "yaw": 1.57
+ },
+ "dryocopus_pileatus": {
+  "file": "models/dryocopus_pileatus.glb",
+  "title": "Pileated Woodpecker",
+  "author": "Innovation Studio",
+  "license": "CC BY 4.0",
+  "source": "https://sketchfab.com/3d-models/pileated-woodpecker-4474051b2496481fa9e59d89531f3cbc",
+  "yaw": 0.79
  }
 }

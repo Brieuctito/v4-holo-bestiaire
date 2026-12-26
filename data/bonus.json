@@ -3131,5 +3131,1355 @@
     "w": "Then it swallows it head first, along the lie of the scales."
    }
   }
+ },
+ "felis_catus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "À quoi lui servent surtout ses moustaches ?",
+    "o": [
+     "À sentir les objets et l'air autour de lui",
+     "À goûter sa nourriture",
+     "À refroidir son visage",
+     "À entendre les sons aigus"
+    ],
+    "w": "Chaque poil est planté dans une zone très sensible. Il sent un obstacle même dans le noir."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What are its whiskers mainly for?",
+    "o": [
+     "Feeling objects and air around it",
+     "Tasting its food",
+     "Cooling its face",
+     "Hearing high sounds"
+    ],
+    "w": "Each hair is rooted in a very sensitive spot. It feels an obstacle even in the dark."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "À qui l'adulte réserve-t-il presque toujours ses miaulements ?",
+    "o": [
+     "Aux humains",
+     "Aux autres chats",
+     "Aux souris",
+     "Aux oiseaux"
+    ],
+    "w": "Entre adultes, les chats miaulent rarement. Le miaulement est d'abord un appel de chaton à sa mère."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Who does the adult save almost all its meows for?",
+    "o": [
+     "Humans",
+     "Other cats",
+     "Mice",
+     "Birds"
+    ],
+    "w": "Adult cats rarely meow at each other. A meow is first a kitten calling its mother."
+   }
+  }
+ },
+ "canis_familiaris": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Origine",
+    "q": "De quel animal sauvage descend-il ?",
+    "o": [
+     "Un loup",
+     "Un renard",
+     "Un chacal",
+     "Une hyène"
+    ],
+    "w": "C'est le premier animal que les humains ont domestiqué, bien avant la vache ou le mouton."
+   },
+   "en": {
+    "t": "Origin",
+    "q": "Which wild animal does it descend from?",
+    "o": [
+     "A wolf",
+     "A fox",
+     "A jackal",
+     "A hyena"
+    ],
+    "w": "It was the first animal that humans domesticated, long before cows or sheep."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Comment se refroidit-il surtout ?",
+    "o": [
+     "En haletant",
+     "En transpirant du dos",
+     "En battant des oreilles",
+     "En clignant des yeux"
+    ],
+    "w": "L'air passe sur sa langue humide et emporte la chaleur. Il ne transpire que par les pattes."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How does it mainly cool down?",
+    "o": [
+     "By panting",
+     "By sweating from its back",
+     "By flapping its ears",
+     "By blinking"
+    ],
+    "w": "Air passes over its wet tongue and carries the heat away. It only sweats through its paws."
+   }
+  }
+ },
+ "capra_hircus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "À quoi servent ses pupilles en rectangle ?",
+    "o": [
+     "À surveiller un très large horizon",
+     "À voir à travers l'eau",
+     "À attirer un partenaire",
+     "À lire les couleurs des fleurs"
+    ],
+    "w": "Elle repère un prédateur sur les côtés sans lever la tête, même au soleil."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What are its rectangular pupils for?",
+    "o": [
+     "Watching a very wide horizon",
+     "Seeing through water",
+     "Attracting a mate",
+     "Reading flower colours"
+    ],
+    "w": "It spots a predator to the side without raising its head, even in bright sun."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Selon une légende, quelle boisson aurait-elle fait découvrir à un berger ?",
+    "o": [
+     "Le café",
+     "Le thé",
+     "Le chocolat",
+     "Le vin"
+    ],
+    "w": "Le berger aurait vu son troupeau tout excité après avoir mangé les fruits du caféier."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "According to legend, which drink did it help a herder discover?",
+    "o": [
+     "Coffee",
+     "Tea",
+     "Chocolate",
+     "Wine"
+    ],
+    "w": "The herder is said to have seen his flock full of energy after eating coffee berries."
+   }
+  }
+ },
+ "equus_caballus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Parenté",
+    "q": "Quel cousin sauvage a survécu uniquement dans des zoos avant de retrouver la Mongolie ?",
+    "o": [
+     "Le cheval de Przewalski",
+     "Le zèbre de Grévy",
+     "Le poney shetland",
+     "Le tapir de Malaisie"
+    ],
+    "w": "Il avait disparu de la nature. Tous ceux d'aujourd'hui descendent d'une poignée d'animaux captifs."
+   },
+   "en": {
+    "t": "Family",
+    "q": "Which wild cousin survived only in zoos before returning to Mongolia?",
+    "o": [
+     "Przewalski's horse",
+     "Grévy's zebra",
+     "The Shetland pony",
+     "The Malayan tapir"
+    ],
+    "w": "It had vanished from the wild. All of today's animals descend from a handful of captives."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que regarde-t-on pour estimer son âge ?",
+    "o": [
+     "Ses dents",
+     "Ses sabots",
+     "Sa crinière",
+     "Ses oreilles"
+    ],
+    "w": "Elles sortent et s'usent selon un calendrier connu. D'où le dicton sur le cheval offert."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What do people look at to estimate its age?",
+    "o": [
+     "Its teeth",
+     "Its hooves",
+     "Its mane",
+     "Its ears"
+    ],
+    "w": "They grow and wear down on a known schedule. Hence the saying about a gift horse."
+   }
+  }
+ },
+ "phascolarctos_cinereus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "Que mange-t-il presque uniquement ?",
+    "o": [
+     "Des feuilles d'eucalyptus",
+     "Des pousses de bambou",
+     "Des fruits mûrs",
+     "Des fourmis"
+    ],
+    "w": "Elles sont toxiques et peu nourrissantes. Il économise ses forces en dormant beaucoup."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What does it eat almost exclusively?",
+    "o": [
+     "Eucalyptus leaves",
+     "Bamboo shoots",
+     "Ripe fruit",
+     "Ants"
+    ],
+    "w": "They are toxic and not very nourishing. It saves energy by sleeping a lot."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que mange le petit avant de passer aux feuilles ?",
+    "o": [
+     "Une bouillie de crottes de sa mère",
+     "Des fleurs",
+     "Du miel",
+     "Des insectes mâchés"
+    ],
+    "w": "Cette bouillie molle est pleine de bactéries utiles. Sans elles, il ne digérerait pas les feuilles."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does the baby eat before moving on to leaves?",
+    "o": [
+     "A mush of its mother's droppings",
+     "Flowers",
+     "Honey",
+     "Chewed insects"
+    ],
+    "w": "This soft mush is full of useful bacteria. Without them, it could not digest the leaves."
+   }
+  }
+ },
+ "mus_musculus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "Que fait le mâle pour séduire une femelle ?",
+    "o": [
+     "Il chante trop aigu pour nous",
+     "Il danse sur deux pattes",
+     "Il lui apporte des graines",
+     "Il gonfle sa queue"
+    ],
+    "w": "Ses chants en ultrasons sont assez riches pour être comparés à ceux des oiseaux."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What does the male do to court a female?",
+    "o": [
+     "He sings too high for us to hear",
+     "He dances on two legs",
+     "He brings her seeds",
+     "He puffs up his tail"
+    ],
+    "w": "His ultrasonic songs are complex enough to be compared with birdsong."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Dans quelle ville une statue la montre-t-elle en train de tricoter de l'ADN ?",
+    "o": [
+     "Novossibirsk",
+     "Genève",
+     "Boston",
+     "Tokyo"
+    ],
+    "w": "Cette statue de Sibérie remercie les souris de laboratoire pour leur aide à la science."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "In which city does a statue show it knitting DNA?",
+    "o": [
+     "Novosibirsk",
+     "Geneva",
+     "Boston",
+     "Tokyo"
+    ],
+    "w": "This statue in Siberia thanks laboratory mice for their help to science."
+   }
+  }
+ },
+ "cynomys_gunnisoni": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Parenté",
+    "q": "À quelle famille appartient-il ?",
+    "o": [
+     "Les écureuils",
+     "Les chiens",
+     "Les lapins",
+     "Les mangoustes"
+    ],
+    "w": "Son nom vient de son cri, qui ressemble à un petit aboiement."
+   },
+   "en": {
+    "t": "Family",
+    "q": "Which family does it belong to?",
+    "o": [
+     "Squirrels",
+     "Dogs",
+     "Rabbits",
+     "Mongooses"
+    ],
+    "w": "Its name comes from its call, which sounds like a little bark."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quel animal rare vit dans les terriers des chiens de prairie et s'en nourrit ?",
+    "o": [
+     "Le putois à pieds noirs",
+     "Le lynx roux",
+     "Le raton laveur",
+     "Le coati"
+    ],
+    "w": "On l'a cru disparu, jusqu'à ce qu'un chien de ferme en rapporte un dans le Wyoming, en 1981."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which rare animal lives in prairie dog burrows and feeds on their owners?",
+    "o": [
+     "The black-footed ferret",
+     "The bobcat",
+     "The raccoon",
+     "The coati"
+    ],
+    "w": "It was thought extinct until a farm dog brought one home in Wyoming in 1981."
+   }
+  }
+ },
+ "elephas_maximus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "À quoi le distingue-t-on tout de suite de son cousin d'Afrique ?",
+    "o": [
+     "Ses oreilles plus petites",
+     "Son cou plus long",
+     "Ses sabots fendus",
+     "Sa trompe rayée"
+    ],
+    "w": "Son dos est aussi bombé, alors que celui du cousin se creuse."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What sets it apart at once from its African cousin?",
+    "o": [
+     "Its smaller ears",
+     "Its longer neck",
+     "Its split hooves",
+     "Its striped trunk"
+    ],
+    "w": "Its back is also rounded, while its cousin's back dips."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Combien de « doigts » a le bout de sa trompe ?",
+    "o": [
+     "Un",
+     "Deux",
+     "Trois",
+     "Aucun"
+    ],
+    "w": "Son cousin d'Afrique en a deux, et pince les objets entre les deux."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "How many 'fingers' does the tip of its trunk have?",
+    "o": [
+     "One",
+     "Two",
+     "Three",
+     "None"
+    ],
+    "w": "Its African cousin has two, and pinches things between them."
+   }
+  }
+ },
+ "rattus_norvegicus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Origine",
+    "q": "Son nom latin le dit norvégien. D'où vient-il vraiment ?",
+    "o": [
+     "Du nord de la Chine et ses environs",
+     "De Norvège",
+     "D'Australie",
+     "Du Mexique"
+    ],
+    "w": "Il a voyagé avec les humains et vit aujourd'hui sur tous les continents sauf l'Antarctique."
+   },
+   "en": {
+    "t": "Origin",
+    "q": "Its Latin name says Norwegian. Where does it really come from?",
+    "o": [
+     "Northern China and nearby areas",
+     "Norway",
+     "Australia",
+     "Mexico"
+    ],
+    "w": "It travelled with humans and now lives on every continent except Antarctica."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "À quel jeu des chercheurs de Berlin lui ont-ils appris à jouer ?",
+    "o": [
+     "Cache-cache",
+     "Les dames",
+     "Le football",
+     "La marelle"
+    ],
+    "w": "Les rats sautaient de joie en trouvant l'humain caché, sans autre récompense que des chatouilles."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which game did Berlin researchers teach it to play?",
+    "o": [
+     "Hide-and-seek",
+     "Draughts",
+     "Football",
+     "Hopscotch"
+    ],
+    "w": "The rats jumped for joy when they found the hidden human, with tickles as their only reward."
+   }
+  }
+ },
+ "alces_alces": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Parenté",
+    "q": "Quelle place occupe-t-il dans la famille des cerfs ?",
+    "o": [
+     "Le plus grand de tous",
+     "Le plus petit",
+     "Le seul sans bois",
+     "Le plus rapide"
+    ],
+    "w": "Un gros mâle dépasse la demi-tonne."
+   },
+   "en": {
+    "t": "Family",
+    "q": "What is its place in the deer family?",
+    "o": [
+     "The biggest of all",
+     "The smallest",
+     "The only one without antlers",
+     "The fastest"
+    ],
+    "w": "A big male weighs more than half a tonne."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que devient le bois du mâle après la saison des amours ?",
+    "o": [
+     "Il tombe",
+     "Il change de couleur",
+     "Il durcit pour toujours",
+     "Il rentre dans le crâne"
+    ],
+    "w": "Un nouveau pousse chaque année. Les petits rongeurs grignotent l'ancien."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What happens to the male's antlers after the mating season?",
+    "o": [
+     "They fall off",
+     "They change colour",
+     "They harden for good",
+     "They sink into the skull"
+    ],
+    "w": "New ones grow every year. Small rodents nibble the old ones."
+   }
+  }
+ },
+ "cervus_elaphus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Voix",
+    "q": "Comment s'appelle son cri d'automne ?",
+    "o": [
+     "Le brame",
+     "Le glapissement",
+     "Le feulement",
+     "Le hululement"
+    ],
+    "w": "Le mâle garde ainsi son groupe de femelles et prévient ses rivaux."
+   },
+   "en": {
+    "t": "Voice",
+    "q": "What does its autumn call sound like?",
+    "o": [
+     "A roar",
+     "A whistle",
+     "A bark",
+     "A hoot"
+    ],
+    "w": "The male uses it to keep his group of females and warn his rivals."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qu'est-ce qui nourrit ses bois pendant qu'ils poussent ?",
+    "o": [
+     "Une peau velue pleine de sang",
+     "La sève des arbres",
+     "Ses larmes",
+     "La rosée"
+    ],
+    "w": "On l'appelle le velours. Il s'en débarrasse en se frottant aux arbres."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What feeds its antlers while they grow?",
+    "o": [
+     "Furry skin full of blood",
+     "Tree sap",
+     "Its tears",
+     "Dew"
+    ],
+    "w": "It is called velvet. The stag rubs it off against trees."
+   }
+  }
+ },
+ "antilocapra_americana": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Parenté",
+    "q": "De quels animaux est-elle la plus proche parente ?",
+    "o": [
+     "La girafe et l'okapi",
+     "Le bison et la vache",
+     "Le cheval et le zèbre",
+     "Le chameau et le lama"
+    ],
+    "w": "Malgré son nom, elle n'est pas une vraie antilope."
+   },
+   "en": {
+    "t": "Family",
+    "q": "Which animals are its closest living relatives?",
+    "o": [
+     "The giraffe and okapi",
+     "The bison and cow",
+     "The horse and zebra",
+     "The camel and llama"
+    ],
+    "w": "Despite its nickname, it is not a true antelope."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que devient l'étui de ses cornes chaque année ?",
+    "o": [
+     "Il tombe et repousse",
+     "Il devient blanc",
+     "Il se fend en quatre",
+     "Il fond au soleil"
+    ],
+    "w": "L'os reste en place, et un étui neuf pousse dessus."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What happens to the sheath of its horns every year?",
+    "o": [
+     "It falls off and regrows",
+     "It turns white",
+     "It splits into four",
+     "It melts in the sun"
+    ],
+    "w": "The bone stays in place, and a new sheath grows over it."
+   }
+  }
+ },
+ "lynx_lynx": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Repas",
+    "q": "Quelle proie préfère-t-il là où elle est commune ?",
+    "o": [
+     "Le chevreuil",
+     "La truite",
+     "Le hérisson",
+     "L'écureuil"
+    ],
+    "w": "Un chevreuil pèse souvent autant que lui."
+   },
+   "en": {
+    "t": "Meal",
+    "q": "Which prey does it prefer where it is common?",
+    "o": [
+     "Roe deer",
+     "Trout",
+     "Hedgehogs",
+     "Squirrels"
+    ],
+    "w": "A roe deer often weighs as much as it does."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays l'a fait revenir dans ses forêts au début des années 1970 ?",
+    "o": [
+     "La Suisse",
+     "L'Irlande",
+     "Le Portugal",
+     "L'Islande"
+    ],
+    "w": "Le dernier y avait été vu en 1904, près du col du Simplon."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country brought it back to its forests in the early 1970s?",
+    "o": [
+     "Switzerland",
+     "Ireland",
+     "Portugal",
+     "Iceland"
+    ],
+    "w": "The last one there had been seen in 1904, near the Simplon Pass."
+   }
+  }
+ },
+ "gallus_gallus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Origine",
+    "q": "De quel oiseau sauvage d'Asie descend-il ?",
+    "o": [
+     "Le coq sauvage de la jungle",
+     "Le paon",
+     "Le faisan de Colchide",
+     "La dinde"
+    ],
+    "w": "Il vit encore en liberté dans les forêts d'Asie du Sud et du Sud-Est."
+   },
+   "en": {
+    "t": "Origin",
+    "q": "Which wild Asian bird does it descend from?",
+    "o": [
+     "The red junglefowl",
+     "The peacock",
+     "The common pheasant",
+     "The turkey"
+    ],
+    "w": "It still lives free in the forests of South and Southeast Asia."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quand plusieurs coqs vivent ensemble, lequel chante le premier à l'aube ?",
+    "o": [
+     "Le chef du groupe",
+     "Le plus jeune",
+     "Le plus affamé",
+     "Le plus petit"
+    ],
+    "w": "Des chercheurs japonais l'ont vérifié : les autres attendent leur tour, par ordre de rang."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "When several roosters live together, which one crows first at dawn?",
+    "o": [
+     "The leader of the group",
+     "The youngest",
+     "The hungriest",
+     "The smallest"
+    ],
+    "w": "Japanese researchers checked: the others wait their turn, in order of rank."
+   }
+  }
+ },
+ "erithacus_rubecula": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Voix",
+    "q": "En hiver, qui défend un territoire en chantant ?",
+    "o": [
+     "Le mâle et la femelle",
+     "Le mâle seulement",
+     "Les petits",
+     "Personne"
+    ],
+    "w": "Chez la plupart des petits oiseaux d'Europe, la femelle chante beaucoup moins."
+   },
+   "en": {
+    "t": "Voice",
+    "q": "In winter, who defends a territory by singing?",
+    "o": [
+     "Both male and female",
+     "The male only",
+     "The young",
+     "Nobody"
+    ],
+    "w": "In most small European birds, the female sings far less."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Où le retrouve-t-on chaque hiver au Royaume-Uni ?",
+    "o": [
+     "Sur les cartes de Noël",
+     "Sur les billets de train",
+     "Sur les pièces d'une livre",
+     "Sur les casques de police"
+    ],
+    "w": "Il y tient la vedette depuis le milieu du dix-neuvième siècle."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Where does it turn up every winter in the United Kingdom?",
+    "o": [
+     "On Christmas cards",
+     "On train tickets",
+     "On one-pound coins",
+     "On police helmets"
+    ],
+    "w": "It has been the star of them since the middle of the nineteenth century."
+   }
+  }
+ },
+ "haliaeetus_leucocephalus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "De quel pays est-il l'emblème ?",
+    "o": [
+     "Les États-Unis",
+     "Le Mexique",
+     "L'Allemagne",
+     "L'Égypte"
+    ],
+    "w": "Il figure sur le sceau du pays, un rameau d'olivier dans une patte et des flèches dans l'autre."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country has it as its emblem?",
+    "o": [
+     "The United States",
+     "Mexico",
+     "Germany",
+     "Egypt"
+    ],
+    "w": "It appears on the country's seal, with an olive branch in one foot and arrows in the other."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "À quel âge sa tête devient-elle toute blanche ?",
+    "o": [
+     "Vers cinq ans",
+     "À la naissance",
+     "Vers six mois",
+     "Vers vingt ans"
+    ],
+    "w": "Avant cet âge, il est brun tacheté, et on le confond avec l'aigle royal."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "At what age does its head turn all white?",
+    "o": [
+     "Around five years",
+     "At birth",
+     "Around six months",
+     "Around twenty years"
+    ],
+    "w": "Before that, it is a mottled brown and often mistaken for a golden eagle."
+   }
+  }
+ },
+ "columba_livia": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays a décoré des pigeons d'une médaille pendant la Seconde Guerre mondiale ?",
+    "o": [
+     "Le Royaume-Uni",
+     "Le Brésil",
+     "La Suisse",
+     "Le Japon"
+    ],
+    "w": "La médaille Dickin a récompensé trente-deux pigeons messagers."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country gave pigeons a medal during the Second World War?",
+    "o": [
+     "The United Kingdom",
+     "Brazil",
+     "Switzerland",
+     "Japan"
+    ],
+    "w": "The Dickin Medal honoured thirty-two messenger pigeons."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Pourquoi hoche-t-il la tête en marchant ?",
+    "o": [
+     "Pour garder une image nette",
+     "Pour garder l'équilibre",
+     "Pour saluer les autres",
+     "Pour avaler"
+    ],
+    "w": "Sur un tapis roulant, il arrête : le décor ne bouge plus."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Why does it bob its head when it walks?",
+    "o": [
+     "To keep a sharp image",
+     "To keep its balance",
+     "To greet others",
+     "To swallow"
+    ],
+    "w": "On a treadmill it stops: the scenery is no longer moving."
+   }
+  }
+ },
+ "passer_domesticus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays a lancé une campagne pour l'éliminer en 1958 ?",
+    "o": [
+     "La Chine",
+     "L'Inde",
+     "Le Canada",
+     "L'Italie"
+    ],
+    "w": "Sans moineaux, les insectes ont ravagé les récoltes. La campagne a dû changer de cible."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country launched a campaign to wipe it out in 1958?",
+    "o": [
+     "China",
+     "India",
+     "Canada",
+     "Italy"
+    ],
+    "w": "Without sparrows, insects ravaged the crops. The campaign had to change its target."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Il mange surtout des graines. Que donne-t-il à ses petits ?",
+    "o": [
+     "Des insectes",
+     "Du pain",
+     "Des baies",
+     "De la boue"
+    ],
+    "w": "Les petits ont besoin de viande pour grandir vite."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "It mostly eats seeds. What does it feed its chicks?",
+    "o": [
+     "Insects",
+     "Bread",
+     "Berries",
+     "Mud"
+    ],
+    "w": "Chicks need meat to grow quickly."
+   }
+  }
+ },
+ "anas_platyrhynchos": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Voix",
+    "q": "Qui pousse le fameux « coin-coin » ?",
+    "o": [
+     "La femelle",
+     "Le mâle",
+     "Les canetons",
+     "Tout le monde"
+    ],
+    "w": "Le mâle a une voix bien plus faible et un peu enrouée."
+   },
+   "en": {
+    "t": "Voice",
+    "q": "Who makes the famous 'quack'?",
+    "o": [
+     "The female",
+     "The male",
+     "The ducklings",
+     "All of them"
+    ],
+    "w": "The male has a much weaker, slightly hoarse voice."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Que perd-il pendant quelques semaines, en été ?",
+    "o": [
+     "La capacité de voler",
+     "La voix",
+     "La vue des couleurs",
+     "Le sommeil"
+    ],
+    "w": "Il remplace toutes ses grandes plumes d'un coup. Il se cache dans les roseaux en attendant."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What does it lose for a few weeks in summer?",
+    "o": [
+     "The ability to fly",
+     "Its voice",
+     "Its colour vision",
+     "Its sleep"
+    ],
+    "w": "It replaces all its big feathers at once. It hides in the reeds until they grow back."
+   }
+  }
+ },
+ "chelonia_mydas": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Repas",
+    "q": "Que mange surtout l'adulte ?",
+    "o": [
+     "De l'herbe marine et des algues",
+     "Des crabes",
+     "Des petits poissons",
+     "Des éponges"
+    ],
+    "w": "Les petites, elles, avalent aussi des animaux."
+   },
+   "en": {
+    "t": "Meal",
+    "q": "What does the adult mainly eat?",
+    "o": [
+     "Seagrass and algae",
+     "Crabs",
+     "Small fish",
+     "Sponges"
+    ],
+    "w": "The young ones also swallow animals."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qu'est-ce qui décide si un œuf donnera un mâle ou une femelle ?",
+    "o": [
+     "La chaleur du sable",
+     "La marée",
+     "La taille de l'œuf",
+     "La lune"
+    ],
+    "w": "Un sable chaud donne surtout des femelles."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "What decides whether an egg becomes a male or a female?",
+    "o": [
+     "The heat of the sand",
+     "The tide",
+     "The size of the egg",
+     "The moon"
+    ],
+    "w": "Warm sand produces mostly females."
+   }
+  }
+ },
+ "agalychnis_callidryas": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Défense",
+    "q": "À quoi sert son regard rouge vif quand on la réveille ?",
+    "o": [
+     "À surprendre l'attaquant",
+     "À voir l'infrarouge",
+     "À appeler ses petits",
+     "À sécher ses yeux"
+    ],
+    "w": "L'attaquant hésite une seconde. Elle en profite pour sauter."
+   },
+   "en": {
+    "t": "Defence",
+    "q": "What is its bright red stare for when something wakes it?",
+    "o": [
+     "Startling the attacker",
+     "Seeing infrared",
+     "Calling its young",
+     "Drying its eyes"
+    ],
+    "w": "The attacker hesitates for a second. It uses that moment to jump."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Où pond-elle ses œufs ?",
+    "o": [
+     "Sur une feuille, au-dessus de l'eau",
+     "Au fond d'une mare",
+     "Dans la terre",
+     "Dans sa bouche"
+    ],
+    "w": "À l'éclosion, les têtards tombent directement dans la mare."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Where does it lay its eggs?",
+    "o": [
+     "On a leaf above water",
+     "At the bottom of a pond",
+     "In the ground",
+     "In its mouth"
+    ],
+    "w": "When they hatch, the tadpoles drop straight into the pond."
+   }
+  }
+ },
+ "carcharodon_carcharias": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Physiologie",
+    "q": "À quoi servent les petits trous sur son museau ?",
+    "o": [
+     "À sentir l'électricité de ses proies",
+     "À respirer",
+     "À cracher du sel",
+     "À refroidir son cerveau"
+    ],
+    "w": "On les appelle les ampoules de Lorenzini. Ils captent le courant d'un muscle qui bouge."
+   },
+   "en": {
+    "t": "Physiology",
+    "q": "What are the tiny holes on its snout for?",
+    "o": [
+     "Sensing its prey's electricity",
+     "Breathing",
+     "Spitting out salt",
+     "Cooling its brain"
+    ],
+    "w": "They are called the ampullae of Lorenzini. They pick up the current of a moving muscle."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Quel animal le chasse parfois ?",
+    "o": [
+     "L'orque",
+     "Le dauphin",
+     "Le thon",
+     "Le phoque"
+    ],
+    "w": "Quand elle arrive, il quitte la zone, parfois pour des mois."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Which animal sometimes hunts it?",
+    "o": [
+     "The killer whale",
+     "The dolphin",
+     "The tuna",
+     "The seal"
+    ],
+    "w": "When one shows up, it leaves the area, sometimes for months."
+   }
+  }
+ },
+ "coenobita_clypeatus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Maison",
+    "q": "D'où vient sa coquille ?",
+    "o": [
+     "D'un escargot de mer mort",
+     "Il la fabrique",
+     "De sa mère",
+     "D'une noix de coco"
+    ],
+    "w": "Il en change en grandissant, comme on change de chaussures."
+   },
+   "en": {
+    "t": "Home",
+    "q": "Where does its shell come from?",
+    "o": [
+     "A dead sea snail",
+     "It makes it",
+     "Its mother",
+     "A coconut"
+    ],
+    "w": "It swaps shells as it grows, the way we change shoes."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Il vit sur la terre ferme. Où la femelle relâche-t-elle ses œufs ?",
+    "o": [
+     "Dans la mer",
+     "Dans un arbre",
+     "Dans une rivière",
+     "Sous une pierre"
+    ],
+    "w": "Les petits flottent dans l'océan avant de revenir sur la plage."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "It lives on dry land. Where does the female release her eggs?",
+    "o": [
+     "In the sea",
+     "In a tree",
+     "In a river",
+     "Under a stone"
+    ],
+    "w": "The young drift in the ocean before coming back to the beach."
+   }
+  }
+ },
+ "cyprinus_carpio": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Tradition",
+    "q": "Quel soir la mange-t-on dans de nombreuses familles d'Europe centrale ?",
+    "o": [
+     "Le soir de Noël",
+     "Le soir de Pâques",
+     "Le soir du Nouvel An chinois",
+     "Le soir d'Halloween"
+    ],
+    "w": "En Tchéquie, certaines familles la gardent quelques jours dans la baignoire."
+   },
+   "en": {
+    "t": "Tradition",
+    "q": "On which evening do many Central European families eat it?",
+    "o": [
+     "Christmas Eve",
+     "Easter",
+     "Chinese New Year",
+     "Halloween"
+    ],
+    "w": "In the Czech Republic, some families keep it in the bathtub for a few days."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Pays",
+    "q": "Quel pays a annoncé en 2016 un plan pour la combattre avec un virus ?",
+    "o": [
+     "L'Australie",
+     "La Pologne",
+     "Le Japon",
+     "La Tchéquie"
+    ],
+    "w": "Elle y a envahi le plus grand bassin de rivières du pays."
+   },
+   "en": {
+    "t": "Country",
+    "q": "Which country announced a plan in 2016 to fight it with a virus?",
+    "o": [
+     "Australia",
+     "Poland",
+     "Japan",
+     "The Czech Republic"
+    ],
+    "w": "It has invaded the country's largest river basin."
+   }
+  }
+ },
+ "dryocopus_pileatus": {
+  "q1": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Repas",
+    "q": "Que cherche-t-il surtout au cœur des troncs ?",
+    "o": [
+     "Des fourmis charpentières",
+     "De la sève sucrée",
+     "Des graines cachées",
+     "Des escargots"
+    ],
+    "w": "Sa langue longue et collante les attrape dans leurs galeries."
+   },
+   "en": {
+    "t": "Meal",
+    "q": "What is it mostly looking for inside tree trunks?",
+    "o": [
+     "Carpenter ants",
+     "Sweet sap",
+     "Hidden seeds",
+     "Snails"
+    ],
+    "w": "Its long, sticky tongue catches them in their tunnels."
+   }
+  },
+  "final": {
+   "a": 0,
+   "fixed": false,
+   "fr": {
+    "t": "Question finale",
+    "q": "Qui s'installe dans ses vieux nids ?",
+    "o": [
+     "Des chouettes et des canards",
+     "Des castors",
+     "Des serpents de mer",
+     "Des hérons"
+    ],
+    "w": "Certains canards nichent dans les arbres et ne peuvent pas creuser eux-mêmes."
+   },
+   "en": {
+    "t": "Final question",
+    "q": "Who moves into its old nest holes?",
+    "o": [
+     "Owls and ducks",
+     "Beavers",
+     "Sea snakes",
+     "Herons"
+    ],
+    "w": "Some ducks nest in trees and cannot dig a hole themselves."
+   }
+  }
  }
 }

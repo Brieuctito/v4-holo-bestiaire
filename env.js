@@ -17,10 +17,14 @@ export const HABITATS={
   megaptera_novaeangliae:['large',10.5,0],physeter_macrocephalus:['large',15,0],rhincodon_typus:['large',9,0],mola_mola:['large',2.4,0],thunnus_thynnus:['large',2.4,0],tursiops_truncatus:['large',2.2,0],
   sphyrna_mokarran:['recif',3.2,0],odontodactylus_scyllarus:['recif',.14,1],amphiprion_ocellaris:['anemones',.08,0],octopus_vulgaris:['rochers',.8,1],hippocampus_hippocampus:['herbier',.11,0],
   melanocetus_johnsonii:['nuit',.13,0],opisthoteuthis:['abysses',.3,0],salmo_salar:['riviere',.65,0],plecoglossus_altivelis:['riviere',.2,0],acipenser_nudiventris:['riviere',1.6,0],ornithorhynchus_anatinus:['riviere',.35,0],ambystoma_mexicanum:['canal',.23,0],
+  felis_catus:['ville',.62,1],canis_familiaris:['jardin',1.2,1],capra_hircus:['jardin',1.25,1],equus_caballus:['steppe',2.3,1],phascolarctos_cinereus:['eucalyptus',.68,0],mus_musculus:['jardin',.17,1],
+  cynomys_gunnisoni:['desert',.33,1],elephas_maximus:['jungle',3.2,1],rattus_norvegicus:['ville',.27,1],alces_alces:['foret',2.7,1],cervus_elaphus:['foret',2.1,1],antilocapra_americana:['steppe',1.4,1],lynx_lynx:['foret',1.1,1],
+  gallus_gallus:['jardin',.6,1],erithacus_rubecula:['jardin',.21,0],haliaeetus_leucocephalus:['foret',2.1,0],columba_livia:['ville',.33,1],passer_domesticus:['ville',.16,1],anas_platyrhynchos:['berge',.56,1],dryocopus_pileatus:['foret',.62,1],
+  chelonia_mydas:['recif',1.3,0],agalychnis_callidryas:['grande_feuille',.07,1],carcharodon_carcharias:['large',4.5,0],coenobita_clypeatus:['plage',.09,1],cyprinus_carpio:['riviere',.65,0],
   apis_mellifera:['corolle',.013,0],danaus_plexippus:['fleurs',.095,0],mantis_religiosa:['fleurs',.065,1],musca_domestica:['sucre',.009,1]};
 
 const TEINTE={savane:'#ffb964',cerrado:'#ffb964',desert:'#ffc98a',steppe:'#e9cf86',hautes_herbes:'#b9e07a',jungle:'#6fe39a',hauts_plateaux:'#b7d98f',foret:'#7fdcae',toundra:'#bfe3e8',
-  berge:'#a9d98c',plage:'#ffd9a0',banquise:'#bfeaff',large:'#4fc8f2',recif:'#ff9fb2',abysses:'#5b8dff',riviere:'#67dcd0',canal:'#86dba0',herbier:'#7fe0a0',anemones:'#ff9fb2',rochers:'#a99cff',outback:'#ff9a5c',fleurs:'#ffd45e',corolle:'#ffd45e',sucre:'#dfeef2',canopee:'#6fe39a',ile:'#e8b765',lagune:'#ff9fb8',nuit:'#5b8dff',banquise_terre:'#bfeaff'};
+  berge:'#a9d98c',plage:'#ffd9a0',banquise:'#bfeaff',large:'#4fc8f2',recif:'#ff9fb2',abysses:'#5b8dff',riviere:'#67dcd0',canal:'#86dba0',herbier:'#7fe0a0',anemones:'#ff9fb2',rochers:'#a99cff',outback:'#ff9a5c',fleurs:'#ffd45e',jardin:'#a8e07f',ville:'#ffc98a',eucalyptus:'#8fe0b0',grande_feuille:'#7de08f',corolle:'#ffd45e',sucre:'#dfeef2',canopee:'#6fe39a',ile:'#e8b765',lagune:'#ff9fb8',nuit:'#5b8dff',banquise_terre:'#bfeaff'};
 
 const RAYON=2.45; // rayon du décor, en unités de la scène
 
@@ -71,7 +75,7 @@ export function buildEnv(THREE,id,o={}){
   const n2=(x,z)=>Math.sin(x*1.7+1.3)*Math.cos(z*1.5-.4)*.5+Math.sin(x*3.1-z*2.3)*.28+Math.cos(z*4.7+x*3.9)*.13;
   /* relief : plat sous l'animal, plus marqué sur les bords */
   const plat=(x,z)=>{const r=Math.hypot(x,z),t=Math.min(1,Math.max(0,(r-.85)/1.3));return t*t*(3-2*t);};
-  const REL={savane:.16,cerrado:.2,desert:.46,steppe:.16,hautes_herbes:.12,jungle:.24,hauts_plateaux:.5,foret:.3,toundra:.12,berge:.26,plage:.14,banquise:.3,large:.34,recif:.3,abysses:.26,riviere:.24,canal:.2,herbier:.18,anemones:.3,rochers:.42,outback:.2,fleurs:.16,corolle:.0,sucre:.0,canopee:.1,ile:.24,lagune:.08,nuit:.05,banquise_terre:.3}[type];
+  const REL={savane:.16,cerrado:.2,desert:.46,steppe:.16,hautes_herbes:.12,jungle:.24,hauts_plateaux:.5,foret:.3,toundra:.12,berge:.26,plage:.14,banquise:.3,large:.34,recif:.3,abysses:.26,riviere:.24,canal:.2,herbier:.18,anemones:.3,rochers:.42,outback:.2,fleurs:.16,jardin:.1,ville:.0,eucalyptus:.1,grande_feuille:.0,corolle:.0,sucre:.0,canopee:.1,ile:.24,lagune:.08,nuit:.05,banquise_terre:.3}[type];
   const alt=(x,z)=>{const q=plat(x,z);let h=type==='desert'?(Math.abs(Math.sin(x*1.25+z*.55+Math.sin(z*1.3)*.6))*1.5-.55):type==='berge'?(Math.tanh((x+.2)*1.6)*-.9+n2(x,z)*.3):type==='plage'?(-x*.55+n2(x,z)*.18):n2(x,z);
     let y=h*REL*q;if(type==='desert')y+=Math.sin((x*.8+z*.35)*16+Math.sin(z*3)*1.2)*.008;return bas+y;};
   /* ---- fabriques : tout est fusionné en deux gros objets (volumes et fils) ---- */
@@ -140,7 +144,7 @@ export function buildEnv(THREE,id,o={}){
       autour(5,1.05,2.2,()=>{});lianes(5);autour(9,1.2,2.25,(x,z)=>fougere(x,z,m(f*R(.55,.95)),8),.55);
       autour(4,1.45,2.15,(x,z)=>{for(let i=0;i<4;i++){const a=R(0,6.28),h=Math.min(2,RM(.5,1.3)),p=V(x+Math.cos(a)*.1,alt(x,z)+h,z+Math.sin(a)*.1);fil(V(x,alt(x,z),z),p,0,.02);feuille(p,a,Math.min(1.1,RM(.3,.6)),Math.min(.3,RM(.09,.16)),.75);}},.9);
       herbe(90,m(.1),0,.3,RAYON,4);litiere(46,.07,.16);pierres(6,.04,.25);pts=['lucioles',90];break;}
-    case'canopee':{fond=.22;const g=m(sol?.13:.055),yb=sol?bas-g*.98:1.0;branche(V(-2.4,yb-.12,-.12),V(0,yb,0),V(2.4,yb+.2,.1),g);
+    case'canopee':{fond=.22;const g=Math.min(.3,m(sol?.13:.055)),yb=sol?bas-g*.98:1.0;branche(V(-2.4,yb-.12,-.12),V(0,yb,0),V(2.4,yb+.2,.1),g);
       if(sol){branche(V(-.9,yb-.02,0),V(-1.5,yb+.5,.7),V(-1.9,yb+1.3,1.3),g*.5);branche(V(1.1,yb+.05,.05),V(1.6,yb+.45,-.7),V(2,yb+1.4,-1.3),g*.45);}
       autour(4,1.75,2.3,(x,z,a,r,i)=>tronc(x,z,Math.min([.22,.14,.3,.1][i],.55/u)),1.4);
       const nf=sol?16:7;for(let i=0;i<nf;i++){const a=i/nf*6.283+R(-.2,.2),d=R(1.25,2.1),y=sol?R(-1.1,1.4):R(-.7,1.5),P=V(Math.cos(a)*d,y,Math.sin(a)*d);if(sol){for(let j=0;j<6;j++)feuille(V(P.x+R(-.2,.2),P.y+R(-.12,.12),P.z+R(-.2,.2)),R(0,6.28),RM(.1,.2),RM(.028,.05),R(.5,1),1,.04);}else palmee(P,RM(.2,.3),a);} // feuilles de cecropia, 40 à 60 cm de large
@@ -155,7 +159,31 @@ export function buildEnv(THREE,id,o={}){
       for(let j=0;j<13;j++){const z=-2+j*.33;let q=null;for(let i=0;i<=22;i++){const x=-2.35+i*.06,p=V(x,bas+.26,z+Math.sin(i*.9+j)*.035);if(q&&p.x<-.95&&Math.hypot(p.x,p.z)<RAYON)fil(q,p,.012,.012,1);q=p;}}pts=['lucioles',50];break;}
     case'lagune':{niv=24;caust=.5;for(let k=1;k<9;k++){const rr=.25*k+.05*(k%2);let q=null;for(let i=0;i<=70;i++){const a=i/70*6.283,p=V(Math.cos(a)*rr,bas+.05+.012*Math.sin(a*6+k*2),Math.sin(a)*rr);if(q)fil(q,p,.02,.02,k%3?0:1);q=p;}} // eau peu profonde
       autour(6,1.15,2.15,(x,z)=>{const y=alt(x,z),h=RM(.25,.4),w=h*.75;poser(new THREE.CylinderGeometry(w*.62,w,h,14,1,true),M(x,y+h/2,z),0);for(let j=0;j<4;j++){let q=null;for(let i=0;i<=20;i++){const a=i/20*6.283,rr=w*(1-.38*j/3)*(1+.03*Math.sin(a*5+j)),p=V(x+Math.cos(a)*rr,y+h*j/3,z+Math.sin(a)*rr);if(q)fil(q,p,0,0,1);q=p;}}},.8);pierres(6,.03,.12);pts=['poussiere',50];break;} // nids de boue, 25 à 40 cm
-    case'plage':niv=22;autour(30,.8,2.25,(x,z)=>{const t=RM(.018,.05)*.6;poser(blob(1,.1),M(x,alt(x,z)+t*.2,z,0,R(0,6),R(-.3,.3),t*1.3,t*.45,t),rnd()<.5?1:0);});autour(5,1.2,2.2,(x,z)=>{for(let i=0;i<8;i++)feuille(V(x,alt(x,z),z),R(0,6.28),RM(.08,.16),m(.006),R(.6,.95),0,.01);},.8);
+    case'jardin':{const pl=Math.min(.42,m(.095)),pas=pl*1.55,h=Math.min(2.5,m(.95)),ep=Math.max(.012,m(.02)); // barrière de 95 cm, pâquerettes
+      for(let x=-1.85;x<=1.85;x+=pas){const z=-Math.sqrt(Math.max(.1,4.1-x*x*.55)),y=alt(x,z),hh=h*R(.94,1.04);poser(new THREE.BoxGeometry(pl,hh,ep),M(x,y+hh/2,z,0,R(-.03,.03),R(-.025,.025)),1);const a=V(x-pl/2,y+hh,z),b=V(x,y+hh+pl*.5,z),c=V(x+pl/2,y+hh,z);tri(a,b,c,0,0,0,1);tri(c,b,a,0,0,0,1);fil(a,b,0,0,1);fil(b,c,0,0,1);}
+      for(const q of [.28,.74]){let o0=null;for(let x=-1.95;x<=1.96;x+=.13){const p=V(x,bas+h*q,-Math.sqrt(Math.max(.1,4.1-x*x*.55))-ep*1.6);if(o0)cyl(o0,p,Math.min(.05,m(.028)),Math.min(.05,m(.028)),1);o0=p;}}
+      const g=Math.min(.75,m(.09));herbe(150,g*.6,0,.2,1.1,4);herbe(250,g,0,1.05,RAYON,5);
+      autour(u>5?9:26,.85,2.2,(x,z)=>{const y=alt(x,z),h2=Math.min(1.7,RM(.1,.17)),t=Math.min(.24,m(.012)),e=V(x+R(-.05,.05),y+h2,z);fil(V(x,y,z),e,0,.03);poser(new THREE.IcosahedronGeometry(t*.45,1),M(e.x,e.y,e.z),1,.03);for(let i=0;i<9;i++)feuille(e,i/9*6.283,t*1.25,t*.24,.25,1,.03);},.2);
+      autour(u>5?2:5,1.3,2.1,(x,z)=>roche(x,z,Math.min(.24,RM(.04,.14)*.5),0));pts=['poussiere',60];break;}
+    case'ville':{niv=0;const p=lim(m(.12),.13,.85),n=Math.ceil(2.35/p); // pavés de 12 cm, trottoir et réverbère
+      for(let i=-n;i<=n;i++)for(let j=-n;j<=n;j++){const x=(i+(j%2?.5:0))*p,z=j*p*.86;if(Math.hypot(x,z)>2.3||z<-1.35)continue;const w=p*R(.4,.45),d=p*.86*R(.38,.44),y=bas+R(.004,.02),A=V(x-w,y,z-d*.8),B=V(x-w*.8,y,z-d),C=V(x+w*.8,y,z-d),D=V(x+w,y,z-d*.8),E=V(x+w,y,z+d*.8),G=V(x+w*.8,y,z+d),H=V(x-w*.8,y,z+d),I=V(x-w,y,z+d*.8),c=rnd()<.16?1:0;const L=[A,B,C,D,E,G,H,I];L.forEach((q,k)=>fil(q,L[(k+1)%8],0,0,c));if(rnd()<.3)for(let k=1;k<7;k++)tri(L[0],L[k+1],L[k],0,0,0,c);}
+      const b=lim(m(.13),.09,.75);for(let x=-1.75;x<1.7;x+=.72)poser(new THREE.BoxGeometry(.69,b,.2),M(x+.36,bas+b/2,-1.5,0,R(-.01,.01)),0);
+      const rr=Math.min(.24,m(.055)),x0=-1.25,z0=-1.95;tube([V(x0,bas+b,z0),V(x0,bas+b+1,z0),V(x0,bas+3.3,z0)],[rr,rr*.8],1,0,12);for(const [y,k] of [[.05,2],[.16,1.6],[.3,1.75],[.42,1.3]])cyl(V(x0,bas+b+y*Math.min(1.6,m(.55)),z0),V(x0,bas+b+(y+.08)*Math.min(1.6,m(.55)),z0),rr*k,rr*k*.92,1);
+      const c0=Math.min(.5,m(.03));autour(7,.9,2,(x,z)=>{if(z>-1.2){const a=R(0,6.28);feuille(V(x,bas+.02,z),a,c0*R(1.2,2),c0*.5,.4,1,0);}},.4);pts=['poussiere',70];break;}
+    case'grande_feuille':{fond=.12;const L=2.3,W=1.15,n=26,P=(t,q)=>{const x=-L+2*L*t,w=W*Math.pow(Math.sin(Math.PI*Math.min(1,t*.96+.02)),.62);return V(x,bas-.02-.34*Math.pow(Math.abs(t-.5)*2,2.4)-Math.abs(q)*.13*Math.sin(t*3.14)+.06*q*q,q*w);}; // l'animal dort sur une feuille large comme une main
+      for(let i=0;i<n;i++)for(const q of [-1,1])for(let j=0;j<3;j++){const a=P(i/n,q*j/3),b=P((i+1)/n,q*j/3),c=P((i+1)/n,q*(j+1)/3),d=P(i/n,q*(j+1)/3);if(q>0){tri(a,d,b,0,0,0,0);tri(b,d,c,0,0,0,0);}else{tri(a,b,d,0,0,0,0);tri(b,c,d,0,0,0,0);}}
+      for(let i=0;i<n;i++){for(const q of [-1,0,1])fil(P(i/n,q),P((i+1)/n,q),0,0,q?0:1);if(i%2)for(const q of [-1,1]){let o0=P(i/n,0);for(let j=1;j<=4;j++){const p=P(Math.min(.99,i/n+j*.022),q*j/4);fil(o0,p,0,0,1);o0=p;}}}
+      tube([P(1,0),V(2.5,bas-.75,0),V(2.55,bas-1.7,-.2)],[.045,.06],0,0,7);
+      for(const [x,z,h] of [[-1.55,-1.5,2.3],[1.35,-1.75,1.7],[-.2,-2.1,2.6],[1.95,.9,1.1]]){const y=bas-.8;tube([V(x,y,z),V(x*.97,y+h*.55,z*.97),V(x*.92,y+h,z*.92)],[.035,.02],0,.03,6);for(let j=0;j<4;j++)feuille(V(x*.95,y+h*(.4+j*.18),z*.95),j*1.9+x,R(.55,.85),.13,.75,1,.05);}
+      autour(16,1,2.2,(x,z)=>{poser(new THREE.IcosahedronGeometry(R(.02,.045),1),M(x,bas+R(.4,1.9),z),1,.05);});pts=['lucioles',70];break;}
+    case'eucalyptus':{fond=.2;const zt=.5,xt=-.74,rr=m(.07); // le tronc que l'animal serre, l'écorce qui pèle, les feuilles qui pendent
+      tube([V(xt+.02,-2.4,zt+.05),V(xt,-.8,zt),V(xt+.02,.7,zt-.03),V(xt-.1,2.5,zt-.2)],[rr*1.12,rr*.86],0,0,16);
+      for(let i=0;i<9;i++){const a=i/9*6.283;let q=null;for(let j=0;j<=16;j++){const y=-2.2+j*.27,w=rr*1.02,p=V(xt+.02+Math.cos(a+Math.sin(j*.8+i)*.16)*w,y,zt+Math.sin(a+Math.sin(j*.8+i)*.16)*w);if(q)fil(q,p);q=p;}}
+      branche(V(xt,1.25,zt),V(.35,1.55,zt-.6),V(1.8,1.75,zt-.9),rr*.4);branche(V(xt,-1.3,zt),V(-1.3,-1.0,zt+.1),V(-2.1,-.4,zt+.2),rr*.45);
+      const T=[];for(let i=0;i<11;i++)T.push(V(.35+i*.14,1.45+R(-.05,.3),zt-.7+R(-.4,.4)));for(let i=0;i<8;i++)T.push(V(-1.2-i*.12,-.85+i*.07+R(0,.3),zt+R(-.3,.4)));
+      T.forEach(P=>{for(let j=0;j<5;j++){const a=R(0,6.28),l=RM(.1,.16),e=V(P.x+Math.cos(a)*l*.45,P.y-l*.9,P.z+Math.sin(a)*l*.45);feuille(P,a,l,l*.11,1.5,1,.05);fil(P,e,.02,.06,1);}});
+      autour(3,1.9,2.3,(x,z,a,r,i)=>tronc(x,z,[.09,.13,.07][i],.12),1.6);pts=['lucioles',60];break;}
+    case'plage':niv=22;autour(30,.8,2.25,(x,z)=>{const t=Math.min(.24,RM(.018,.05)*.6);poser(blob(1,.1),M(x,alt(x,z)+t*.2,z,0,R(0,6),R(-.3,.3),t*1.3,t*.45,t),rnd()<.5?1:0);});autour(5,1.2,2.2,(x,z)=>{for(let i=0;i<8;i++)feuille(V(x,alt(x,z),z),R(0,6.28),Math.min(1.1,RM(.08,.16)),Math.min(.05,m(.006)),R(.6,.95),0,.01);},.8);
       for(let j=0;j<9;j++){let q=null;for(let i=0;i<=40;i++){const z=-2.3+i*.115,x=1.05+j*.17+Math.sin(z*2.2+j*.8)*.09,p=V(x,alt(x,z)+.03,z);if(q&&Math.hypot(p.x,p.z)<RAYON)fil(q,p,.02,.02,1);q=p;}}pts=['poussiere',60];break;
     case'banquise_terre':{niv=9;autour(8,1.35,2.25,(x,z)=>iceberg(x,z,RM(.25,.8)*.7,alt(x,z)+.06),.6);
       for(let k=0;k<9;k++){const a0=k/9*6.283+.2;let q=null,a=a0;for(let i=0;i<16;i++){const rr=.55+i*.12;a+=R(-.1,.1);const p=V(Math.cos(a)*rr,0,Math.sin(a)*rr);p.y=alt(p.x,p.z)+.012;if(q)fil(q,p,0,0,1);q=p;}}for(const rr of [.95,1.55,2.05]){let q=null;for(let i=0;i<=46;i++){const a=i/46*6.283,w=rr*(1+.09*Math.sin(a*7+rr*5)),p=V(Math.cos(a)*w,0,Math.sin(a)*w);p.y=alt(p.x,p.z)+.012;if(q)fil(q,p,0,0,1);q=p;}}pts=['neige',190];break;}
@@ -195,7 +223,7 @@ export function buildEnv(THREE,id,o={}){
   /* ---- assemblage ---- */
   const G=new THREE.Group();G.name='env';const mats=[],col=new THREE.Color(TEINTE[type]),col2=col.clone().lerp(new THREE.Color(type==='recif'||type==='anemones'?'#7fe9ff':'#eafcff'),type==='recif'||type==='anemones'?.55:.42);
   /* gros volumes proches : on baisse la lumière pour que l'animal reste le plus clair */
-  const gain=({jungle:.6,foret:u>1.6?.5:.62,canopee:.62,hauts_plateaux:.5,anemones:.42,rochers:.45,herbier:.55,hautes_herbes:.75,toundra:.75,cerrado:.8,canal:.7,sucre:.36,corolle:.55,fleurs:.7,plage:.9,berge:u>3?.6:1}[type]||(type==='savane'?(u>1.2?.58:.8):type==='recif'&&taille<1?.5:1));
+  const gain=({jungle:.6,foret:u>1.6?.5:.62,canopee:.62,hauts_plateaux:.5,anemones:.42,rochers:.45,herbier:.55,hautes_herbes:.75,toundra:.75,cerrado:.8,canal:.7,sucre:.36,corolle:.55,fleurs:.7,plage:.9,berge:u>3?.6:1,jardin:u>5?.6:.8,ville:.55,eucalyptus:.62,grande_feuille:.5}[type]||(type==='savane'?(u>1.2?.58:.8):type==='recif'&&taille<1?.5:1));
   const base={transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide};
   const mat=(vs,fs,un={})=>{const q=new THREE.ShaderMaterial({...base,vertexShader:vs,fragmentShader:fs,uniforms:{uT:{value:0},uRev:{value:0},uDist:{value:7.2},uA:{value:1},uAmp:{value:.3},uCol:{value:col},uCol2:{value:col2}}});for(const k in un)q.uniforms[k]={value:un[k]};mats.push(q);return q;};
   const geo=a=>{const g=new THREE.BufferGeometry();for(const [k,v,n] of a)g.setAttribute(k,new THREE.Float32BufferAttribute(v,n));return g;};

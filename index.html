@@ -6,8 +6,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Faune Facts Atlas</title>
-<meta name="claude:search" content="Un bestiaire interactif : un grimoire relié cuir s'ouvre et projette la Terre en hologramme cyan avec 206 points d'intérêt animaliers. On fait tourner le globe, on touche les créatures pour les consigner dans un codex, et chaque fiche affiche une photo avec son fait insoupçonné animé en surimpression. Style carnet naturaliste ancien et interface rétro-futuriste, façon pokédex ou bestiaire de jeu.">
-<meta name="description" content="Un bestiaire du monde : ouvre le grimoire, fais jaillir la Terre en hologramme et consigne 206 créatures aux faits insoupçonnés.">
+<meta name="claude:search" content="Un bestiaire interactif : un grimoire relié cuir s'ouvre et projette la Terre en hologramme cyan avec 301 points d'intérêt animaliers. On fait tourner le globe, on touche les créatures pour les consigner dans un codex, et chaque fiche affiche une photo avec son fait insoupçonné animé en surimpression. Style carnet naturaliste ancien et interface rétro-futuriste, façon pokédex ou bestiaire de jeu.">
+<meta name="description" content="Un bestiaire du monde : ouvre le grimoire, fais jaillir la Terre en hologramme et consigne 301 créatures aux faits insoupçonnés.">
 <meta name="theme-color" content="#07090c">
 <link rel="preload" as="image" href="assets/scene/couverture.jpg">
 <link rel="preload" as="image" href="assets/scene/p0L.jpg"><link rel="preload" as="image" href="assets/scene/p0R.jpg">
@@ -309,6 +309,11 @@ input{font:inherit}
 #help .ft{display:flex;gap:10px;padding:14px 26px 18px;border-top:1px solid rgba(127,233,255,.22)}
 #help .pbtn{min-height:44px;padding:0 18px;border-radius:4px;border-color:rgba(127,233,255,.35);color:#bfefff}#help .pbtn:hover{background:rgba(127,233,255,.12)}#help .pbtn.ink{background:#7fe9ff;color:#03141b;border-color:#7fe9ff;font-weight:700}#help .pbtn.ink:hover{background:#b4f3ff}
 @media (max-width:640px){#help h4{padding:18px 18px 13px;font-size:24px}#help .hb{padding:2px 18px 10px}#help .hs{grid-template-columns:1fr;gap:9px;padding:15px 0}#help .ft{padding:12px 18px 14px}#help .kb{display:none}}
+#help #helpZero{margin-left:auto;border-color:rgba(255,181,71,.4);color:#ffd9a0}#help #helpZero:hover{background:rgba(255,181,71,.12)}
+#help .zero{position:absolute;inset:0;z-index:2;display:grid;place-items:center;padding:24px;background:rgba(3,15,21,.95);border-radius:4px;text-align:center}#help .zero[hidden]{display:none}
+#help .zero p{font:400 21px/1.4 var(--read);color:#e3f9ff;max-width:430px;margin:0 auto 20px;text-wrap:balance}#help .zero .za{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+#help #zeroYes{border-color:rgba(255,181,71,.6);color:#ffd9a0}
+@media (max-width:640px){#help .ft{flex-wrap:wrap}#help .ft .pbtn{flex:1;white-space:nowrap}#help #helpZero{margin-left:0;flex-basis:100%}}
 #help kbd{font:500 13px/1 var(--mono);padding:4px 7px;border:1px solid rgba(127,233,255,.4);border-radius:4px;background:rgba(127,233,255,.12);color:#fff}
 
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -829,7 +834,7 @@ body.seaOpen #modeCap{opacity:1}
 body.hg #modeCap,body.hcOpen #modeCap,body.entryOn #modeCap,body.codexOpen #modeCap{opacity:0!important}
 #modeCap .mt{display:inline-block;font:600 30px/1 var(--serif);letter-spacing:.01em;color:#f3fdff;text-shadow:0 0 18px rgba(var(--mcr),.85),0 0 2px rgb(var(--mcr))}
 #modeCap .mc{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:9px;font:600 11px/1.3 var(--mono);letter-spacing:.08em;text-shadow:0 0 8px rgba(var(--mcr),.6),0 1px 3px #000}
-#modeCap .mc .dots{display:inline-flex;gap:4px}
+#modeCap .mc .dots{display:inline-flex;gap:4px}#modeCap .mc .dots:has(i:nth-child(25)){display:none}
 #modeCap .mc .dots i{width:7px;height:7px;transform:rotate(45deg);border:1px solid rgb(var(--mcr));opacity:.65}
 #modeCap .mc .dots i.f{background:rgb(var(--mcr));opacity:1;box-shadow:0 0 7px rgb(var(--mcr))}
 #modeCap .mh{margin-top:8px;font:400 16px/1.35 var(--read);color:#cfeef6;opacity:.85;text-shadow:0 1px 4px #000}
@@ -986,7 +991,7 @@ body.seaOpen #readout,body.seaOpen #nudge{opacity:0!important;pointer-events:non
   <div class="hc-in">
     <header class="hc-h">
       <svg id="hcGauge" viewBox="0 0 64 64" aria-hidden="true"><circle class="g2" cx="32" cy="32" r="30"/><circle class="g0" cx="32" cy="32" r="23.500"/><circle class="g1" cx="32" cy="32" r="23.500" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 32 32)"/><circle class="g3" cx="32" cy="32" r="17.500"/><text x="32" y="36.500" id="hcPct">0</text></svg>
-      <div><small>CODEX · <span data-i="hc_sub">Archives holographiques</span></small><h2><b id="hcN">0</b><i>/<span id="hcT">206</span></i> <span data-i="hc_found">découvertes</span></h2></div>
+      <div><small>CODEX · <span data-i="hc_sub">Archives holographiques</span></small><h2><b id="hcN">0</b><i>/<span id="hcT">301</span></i> <span data-i="hc_found">découvertes</span></h2></div>
       <div class="hc-tools"><input id="hcQ" type="search" autocomplete="off" data-iph="search" placeholder="Chercher…"><button class="hc-x" id="hcClose" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     </header>
     <nav class="hc-tabs" id="hcTabs"></nav>
@@ -1072,7 +1077,8 @@ body.seaOpen #readout,body.seaOpen #nudge{opacity:0!important;pointer-events:non
 <div id="help" role="dialog" aria-modal="true" aria-labelledby="helpT"><div class="page">
   <h4 id="helpT" data-i="help_t">Comment explorer</h4>
   <div class="hb" id="helpList" tabindex="0"></div>
-  <div class="ft"><button class="pbtn ink" id="helpClose" data-i="ok">Compris</button><button class="pbtn" id="helpTour" data-i="tour_again">Revoir la visite</button></div>
+  <div class="ft"><button class="pbtn ink" id="helpClose" data-i="ok">Compris</button><button class="pbtn" id="helpTour" data-i="tour_again">Revoir la visite</button><button class="pbtn" id="helpZero" data-i="zero_b">Repartir de zéro</button></div>
+  <div class="zero" id="zero" hidden role="alertdialog" aria-labelledby="zeroT"><div><p id="zeroT"></p><div class="za"><button class="pbtn ink" id="zeroNo" data-i="zero_no">Garder mon codex</button><button class="pbtn" id="zeroYes" data-i="zero_yes">Tout effacer</button></div></div></div>
 </div></div>
 
 <script src="vendor/d3.min.js"></script>
@@ -1095,8 +1101,8 @@ const REDUCED=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ---------- Langue ---------- */
 let LANG=store.get('lang','fr');
 const I18N={
- fr:{title:"Faune<br>Facts Atlas",subtitle:"Bestiaire du monde vivant",count:"CCVI · CRÉATURES",tagline:"Chaque créature cache un fait que presque personne ne connaît.",
-  open:"Ouvrir le bestiaire",hint:"ou appuie sur Entrée",brandsub:"Holo-bestiaire",surprise:"✦ Retrouver une créature",wake:"Une créature cherche son nom…",spin_on:"Rotation : on",spin_off:"Rotation : off",
+ fr:{title:"Faune<br>Facts Atlas",subtitle:"Bestiaire du monde vivant",count:"CCCI · CRÉATURES",tagline:"Chaque créature cache un fait que presque personne ne connaît.",
+  open:"Ouvrir le bestiaire",hint:"ou appuie sur Entrée",brandsub:"Holo-bestiaire",surprise:"✦ Retrouver une créature",zero_b:"Repartir de zéro",zero_no:"Garder mon codex",zero_yes:"Tout effacer",zero_t:"Tes {n} créatures consignées et tes {s} ◈ vont disparaître de ce navigateur. On ne pourra pas revenir en arrière.",wake:"Une créature cherche son nom…",spin_on:"Rotation : on",spin_off:"Rotation : off",
   codex_sub:"Les créatures que tu as consignées",logged:"Consignées",search:"Chercher une créature, un lieu…",all:"Tout",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"Comment explorer",ok:"Compris",
   help:[["Trouver une créature", "<ol><li>Touche un <b>losange</b> sur la Terre. Sa fiche s'ouvre : la photo est floue et le nom est effacé.</li><li>Lis la <b>légende</b> et le <b>fragment du codex</b>. C'est gratuit. La légende est vraie ou fausse, le fragment est toujours vrai.</li><li>Tu bloques ? Fais parler le <b>témoin</b> contre quelques éclats. Il est inventé, mais ce qu'il décrit est exact.</li><li>Écris le <b>nom</b> de l'animal. La fiche est consignée : la science juge la légende, et tu découvres son <b>Faune Fact</b> et son portrait.</li></ol>"], ["Ce que ça coûte", "<dl><dt>Les trois premières lignes du témoin</dt><dd>1 ◈</dd><dt>Sa dernière ligne</dt><dd>3 ◈</dd><dt>L'hologramme, quand il existe</dt><dd>4 ◈</dd><dt>Révéler une énigme</dt><dd>8 ◈</dd><dt>Hologuess : premier et deuxième indice</dt><dd>1, puis 2 ◈</dd><dt>Hologuess : révéler</dt><dd>5 ◈</dd></dl><p>Une bonne réponse rapporte toujours plus que tes indices.</p>"], ["Ce que ça rapporte", "<dl><dt>Énigme, du plus connu au plus obscur</dt><dd>4, 6, 8 ◈</dd><dt>Hologuess</dt><dd>6, 8, 10 ◈</dd><dt>Sans indice et du premier coup</dt><dd>+2 ou +3 ◈</dd><dt>Chaque erreur</dt><dd>−1 ◈</dd></dl><p>Sois précis : « pieuvre » ne donne que la moitié, il y en a plusieurs dans l'Atlas. « Kiwi » suffit, il n'y en a qu'un.</p>"], ["Se repérer", "<ul><li><b>La Terre</b> tourne en glissant et grossit en pinçant ou à la molette. Un losange est un inconnu, un point plein est déjà consigné.</li><li><b>La roulette</b> projette l'océan, le ciel, la terre ferme ou les petites bêtes, avec les hologrammes que tu as découverts.</li><li><b>Le codex</b> garde toutes tes fiches consignées.</li><li><b>Hologuess</b> te fait deviner un animal à sa silhouette en 3D.</li><li><b>✦ Retrouver une créature</b> tire une créature au hasard.</li></ul>"], ["Au clavier", "<p><kbd>←</kbd> <kbd>→</kbd> fiche précédente ou suivante &nbsp; <kbd>/</kbd> chercher &nbsp; <kbd>Échap</kbd> fermer</p>"]],
@@ -1120,8 +1126,8 @@ const I18N={
   cats:{mammifere:"Mammifères",oiseau:"Oiseaux",marin:"Vie marine",reptile_amphibien:"Reptiles & amphibiens",insecte:"Insectes & invertébrés"},
   iucn:{LC:"Préoccupation mineure",NT:"Quasi menacé",VU:"Vulnérable",EN:"En danger",CR:"En danger critique",DD:"Données insuffisantes",NE:"Non évalué"},
   reg:{ocean_pacifique:"Océan Pacifique",amerique_sud:"Amérique du Sud",ocean_indien:"Océan Indien",ocean_atlantique:"Océan Atlantique",afrique:"Afrique",asie:"Asie",oceanie:"Océanie",europe:"Europe",amerique_nord:"Amérique du Nord",ocean_austral:"Océan Austral",arctique:"Arctique",ocean_arctique:"Océan Arctique",antarctique:"Antarctique"}},
- en:{title:"Faune<br>Facts Atlas",subtitle:"A bestiary of the living world",count:"CCVI · CREATURES",tagline:"Every creature hides a fact almost nobody knows.",
-  open:"Open the bestiary",hint:"or press Enter",brandsub:"Holo-bestiary",surprise:"✦ Find a creature",wake:"A creature seeks its name…",spin_on:"Spin: on",spin_off:"Spin: off",
+ en:{title:"Faune<br>Facts Atlas",subtitle:"A bestiary of the living world",count:"CCCI · CREATURES",tagline:"Every creature hides a fact almost nobody knows.",
+  open:"Open the bestiary",hint:"or press Enter",brandsub:"Holo-bestiary",surprise:"✦ Find a creature",zero_b:"Start over",zero_no:"Keep my codex",zero_yes:"Erase everything",zero_t:"Your {n} logged creatures and your {s} ◈ will disappear from this browser. This cannot be undone.",wake:"A creature seeks its name…",spin_on:"Spin: on",spin_off:"Spin: off",
   codex_sub:"The creatures you have logged",logged:"Logged",search:"Search a creature, a place…",all:"All",
   ex_post:"Post 4:5",ex_story:"Story 9:16",help_t:"How to explore",ok:"Got it",
   help:[["Finding a creature", "<ol><li>Tap a <b>diamond</b> on the Earth. Its entry opens: the photo is blurred and the name has faded.</li><li>Read the <b>legend</b> and the <b>codex fragment</b>. They are free. The legend is true or false, the fragment is always true.</li><li>Stuck? Make the <b>witness</b> talk for a few shards. The witness is invented, but what they describe is accurate.</li><li>Type the animal's <b>name</b>. The entry is logged: science judges the legend, and you discover its <b>Faune Fact</b> and its portrait.</li></ol>"], ["What it costs", "<dl><dt>The witness's first three lines</dt><dd>1 ◈</dd><dt>Their last line</dt><dd>3 ◈</dd><dt>The hologram, when there is one</dt><dd>4 ◈</dd><dt>Revealing a riddle</dt><dd>8 ◈</dd><dt>Hologuess: first and second hint</dt><dd>1, then 2 ◈</dd><dt>Hologuess: revealing</dt><dd>5 ◈</dd></dl><p>A right answer always earns more than your hints cost.</p>"], ["What it earns", "<dl><dt>Riddle, from well known to obscure</dt><dd>4, 6, 8 ◈</dd><dt>Hologuess</dt><dd>6, 8, 10 ◈</dd><dt>No hint, first try</dt><dd>+2 or +3 ◈</dd><dt>Each mistake</dt><dd>−1 ◈</dd></dl><p>Be precise: “octopus” only earns half, the Atlas has several. “Kiwi” is enough, there is only one.</p>"], ["Finding your way", "<ul><li><b>The Earth</b> spins when you drag it and grows with a pinch or the wheel. A diamond is unknown, a solid dot is already logged.</li><li><b>The wheel</b> projects the ocean, the sky, dry land or critters, with the holograms you have discovered.</li><li><b>The codex</b> keeps all your logged entries.</li><li><b>Hologuess</b> asks you to guess an animal from its 3D silhouette.</li><li><b>✦ Find a creature</b> picks a creature at random.</li></ul>"], ["Keyboard", "<p><kbd>←</kbd> <kbd>→</kbd> previous or next entry &nbsp; <kbd>/</kbd> search &nbsp; <kbd>Esc</kbd> close</p>"]],
@@ -1640,57 +1646,93 @@ function guessOk(a,g){const G=clean(g);if(G.length<3)return false;return nameLis
    FAMILLES : plusieurs animaux possibles (« pieuvre », « loup »). Le témoin répond : la moitié tout de suite, ou chercher le nom exact.
    Une famille notée ~ n'a qu'un membre pour l'instant : son nom suffit, jusqu'à l'arrivée du deuxième.
    Un deuxième kiwi arrive un jour ? « Kiwi » redevient tout seul une réponse générale. */
-const FAMILLES=`pieuvre,poulpe,octopus|une pieuvre|pieuvres|an octopus|octopuses|f|octopus_vulgaris hapalochlaena_maculosa enteroctopus_dofleini thaumoctopus_mimicus opisthoteuthis grimpoteuthis
+const FAMILLES=`pieuvre,poulpe,octopus|une pieuvre|pieuvres|an octopus|octopuses|f|octopus_vulgaris hapalochlaena_maculosa enteroctopus_dofleini thaumoctopus_mimicus opisthoteuthis grimpoteuthis octopus_cyanea
 loup,wolf|un loup|loups|a wolf|wolves|m|canis_lupus canis_simensis chrysocyon_brachyurus
-ours,bear|un ours|ours|a bear|bears|m|ursus_arctos ursus_maritimus
-baleine,whale|une baleine|baleines|a whale|whales|f|megaptera_novaeangliae balaenoptera_musculus physeter_macrocephalus
-requin,shark|un requin|requins|a shark|sharks|m|somniosus_microcephalus cetorhinus_maximus rhincodon_typus sphyrna_mokarran
-grenouille,frog|une grenouille|grenouilles|a frog|frogs|f|breviceps_macrops hyalinobatrachium_valerioi lithobates_sylvaticus phyllobates_terribilis conraua_goliath trichobatrachus_robustus
-crapaud,toad|un crapaud|crapauds|a toad|toads|m|pipa_pipa
+ours,bear|un ours|ours|a bear|bears|m|ursus_arctos ursus_maritimus helarctos_malayanus
+baleine,whale|une baleine|baleines|a whale|whales|f|megaptera_novaeangliae balaenoptera_musculus physeter_macrocephalus balaena_mysticetus delphinapterus_leucas
+requin,shark|un requin|requins|a shark|sharks|m|somniosus_microcephalus cetorhinus_maximus rhincodon_typus sphyrna_mokarran carcharodon_carcharias
+grenouille,frog|une grenouille|grenouilles|a frog|frogs|f|breviceps_macrops hyalinobatrachium_valerioi lithobates_sylvaticus phyllobates_terribilis conraua_goliath trichobatrachus_robustus xenopus_laevis agalychnis_callidryas
+crapaud,toad|un crapaud|crapauds|a toad|toads|m|pipa_pipa bufo_bufo
 gecko|un gecko|geckos|a gecko|geckos|m|uroplatus_leaftail gekko_gecko
 crocodile|un crocodile|crocodiles|a crocodile|crocodiles|m|crocodylus_niloticus crocodylus_porosus gavialis_gangeticus
-tortue,turtle|une tortue|tortues|a turtle|turtles|f|dermochelys_coriacea macrochelys_temminckii
-meduse,jellyfish|une méduse|méduses|a jellyfish|jellyfish|f|turritopsis_dohrnii chironex_fleckeri
-fourmi,ant|une fourmi|fourmis|an ant|ants|f|atta_cephalotes eciton_burchellii
-guepe,wasp|une guêpe|guêpes|a wasp|wasps|f|ampulex_compressa
-rat|un rat|rats|a rat|rats|m|lophiomys_imhausi macroscelides_proboscideus heterocephalus_glaber
-chauve souris,bat|une chauve-souris|chauves-souris|a bat|bats|f|ectophylla_alba desmodus_rotundus
-chien,dog,chien sauvage,wild dog|un chien|chiens|a dog|dogs|m|speothos_venaticus cuon_alpinus
+tortue,turtle,tortoise|une tortue|tortues|a turtle|turtles|f|dermochelys_coriacea macrochelys_temminckii chelonia_mydas chelonoidis_carbonarius
+meduse,jellyfish|une méduse|méduses|a jellyfish|jellyfish|f|turritopsis_dohrnii chironex_fleckeri cassiopea_sp
+fourmi,ant|une fourmi|fourmis|an ant|ants|f|atta_cephalotes eciton_burchellii camponotus_floridanus
+guepe,wasp|une guêpe|guêpes|a wasp|wasps|f|ampulex_compressa polistes_fuscatus
+rat|un rat|rats|a rat|rats|m|lophiomys_imhausi macroscelides_proboscideus heterocephalus_glaber rattus_norvegicus hydromys_chrysogaster dipodomys_merriami
+chauve souris,bat|une chauve-souris|chauves-souris|a bat|bats|f|ectophylla_alba desmodus_rotundus rousettus_aegyptiacus
+chien,dog,chien sauvage,wild dog|un chien|chiens|a dog|dogs|m|speothos_venaticus cuon_alpinus lycaon_pictus
 rhinoceros,rhino|un rhinocéros|rhinocéros|a rhino|rhinos|m|ceratotherium_simum rhinoceros_unicornis
-calmar,squid|un calmar|calmars|a squid|squid|m|architeuthis_dux vampyroteuthis_infernalis
-perroquet,parrot|un perroquet|perroquets|a parrot|parrots|m|strigops_habroptilus nestor_notabilis
-serpent,snake|un serpent|serpents|a snake|snakes|m|eunectes_murinus ophiophagus_hannah
+calmar,squid|un calmar|calmars|a squid|squid|m|architeuthis_dux vampyroteuthis_infernalis euprymna_scolopes
+perroquet,parrot|un perroquet|perroquets|a parrot|parrots|m|strigops_habroptilus nestor_notabilis psittacus_erithacus cacatua_galerita
+serpent,snake|un serpent|serpents|a snake|snakes|m|eunectes_murinus ophiophagus_hannah thamnophis_sirtalis python_bivittatus
 lezard,lizard|un lézard|lézards|a lizard|lizards|m|phrynosoma_cornutum basiliscus_plumifrons moloch_horridus bipes_biporus varanus_komodoensis amblyrhynchus_cristatus
-salamandre,salamander|une salamandre|salamandres|a salamander|salamanders|f|andrias_japonicus ambystoma_mexicanum proteus_anguinus
+salamandre,salamander|une salamandre|salamandres|a salamander|salamanders|f|andrias_japonicus ambystoma_mexicanum proteus_anguinus ambystoma_maculatum
 ver,worm|un ver|vers|a worm|worms|m|ramisyllis_multicaudata euperipatoides_velvet lampyris_noctiluca
-araignee,spider|une araignée|araignées|a spider|spiders|f|mastophora_bolas argyroneta_aquatica
+araignee,spider|une araignée|araignées|a spider|spiders|f|mastophora_bolas argyroneta_aquatica evarcha_arcuata deinopis_spinosa
 coleoptere,beetle,scarabee|un coléoptère|coléoptères|a beetle|beetles|m|brachinus_bombardier scarabaeus_sacer
-papillon,butterfly|un papillon|papillons|a butterfly|butterflies|m|danaus_plexippus
-crabe,crab|un crabe|crabes|a crab|crabs|m|birgus_latro
+papillon,butterfly,moth|un papillon|papillons|a butterfly|butterflies|m|danaus_plexippus vanessa_cardui acherontia_atropos
+crabe,crab|un crabe|crabes|a crab|crabs|m|birgus_latro coenobita_clypeatus lybia_tessellata
 crevette,shrimp|une crevette|crevettes|a shrimp|shrimp|f|alpheus_pistol odontodactylus_scyllarus euphausia_superba
 escargot,snail|un escargot|escargots|a snail|snails|m|chrysomallon_squamiferum conus_geographus
 limace,slug,limace de mer,sea slug,nudibranche|une limace|limaces|a slug|slugs|f|elysia_marginata glaucus_atlanticus
 eponge,sponge|une éponge|éponges|a sponge|sponges|f|euplectella_aspergillum
-raie,ray|une raie|raies|a ray|rays|f|mobula_birostris
+raie,ray|une raie|raies|a ray|rays|f|mobula_birostris potamotrygon_motoro
 anguille,eel|une anguille|anguilles|an eel|eels|f|electrophorus_electricus
 phoque,seal|un phoque|phoques|a seal|seals|m|cystophora_cristata
-aigle,eagle|un aigle|aigles|an eagle|eagles|m|harpia_harpyja
-chouette,hibou,owl|une chouette|chouettes|an owl|owls|f|bubo_scandiacus
+aigle,eagle|un aigle|aigles|an eagle|eagles|m|harpia_harpyja haliaeetus_leucocephalus pandion_haliaetus
+chouette,hibou,owl|une chouette|chouettes|an owl|owls|f|bubo_scandiacus tyto_alba
 renard,fox|un renard|renards|a fox|foxes|m|vulpes_zerda
-antilope,antelope|une antilope|antilopes|an antelope|antelopes|f|saiga_tatarica pseudoryx_nghetinhensis
+antilope,antelope|une antilope|antilopes|an antelope|antelopes|f|saiga_tatarica pseudoryx_nghetinhensis antilocapra_americana
 chevre,goat|une chèvre|chèvres|a goat|goats|f|capra_falconeri
-cerf,deer|un cerf|cerfs|a deer|deer|m|pudu_puda rangifer_tarandus
-blaireau,badger|un blaireau|blaireaux|a badger|badgers|m|mellivora_capensis
+cerf,deer|un cerf|cerfs|a deer|deer|m|pudu_puda rangifer_tarandus cervus_elaphus odocoileus_virginianus
+blaireau,badger|un blaireau|blaireaux|a badger|badgers|m|mellivora_capensis taxidea_taxus
 ecureuil,squirrel|un écureuil|écureuils|a squirrel|squirrels|m|urocitellus_parryii
-singe,monkey,ape|un singe|singes|an ape|apes|m|pan_troglodytes gorilla_gorilla pongo_abelii
-pic,woodpecker|un pic|pics|a woodpecker|woodpeckers|m|dryocopus_martius
-manchot,penguin|un manchot|manchots|a penguin|penguins|m|aptenodytes_forsteri
-elephant|un éléphant|éléphants|an elephant|elephants|m~|loxodonta_africana
-condor|un condor|condors|a condor|condors|m~|vultur_gryphus
-colibri,hummingbird,oiseau mouche|un colibri|colibris|a hummingbird|hummingbirds|m~|mellisuga_helenae
-tatou,armadillo|un tatou|tatous|an armadillo|armadillos|m~|chlamyphorus_truncatus
-dauphin,dolphin|un dauphin|dauphins|a dolphin|dolphins|m|orcinus_orca`.split('\n').map(x=>{const q=x.split('|');return {mots:q[0].split(','),fr:[q[1],q[2]],en:[q[3],q[4]],g:q[5][0],auto:q[5][1]==='~',ids:q[6].split(' ')};});
-const NOMS=Object.fromEntries(`tachyglossus_aculeatus:echidne,echidna
+singe,monkey,ape|un singe|singes|an ape|apes|m|pan_troglodytes gorilla_gorilla pongo_abelii macaca_fascicularis
+pic,woodpecker|un pic|pics|a woodpecker|woodpeckers|m|dryocopus_martius dryocopus_pileatus melanerpes_carolinus
+manchot,penguin|un manchot|manchots|a penguin|penguins|m|aptenodytes_forsteri pygoscelis_antarcticus
+elephant|un éléphant|éléphants|an elephant|elephants|m~|loxodonta_africana elephas_maximus
+condor|un condor|condors|a condor|condors|m~|vultur_gryphus gymnogyps_californianus
+colibri,hummingbird,oiseau mouche|un colibri|colibris|a hummingbird|hummingbirds|m~|mellisuga_helenae calypte_anna
+tatou,armadillo|un tatou|tatous|an armadillo|armadillos|m~|chlamyphorus_truncatus dasypus_novemcinctus
+dauphin,dolphin|un dauphin|dauphins|a dolphin|dolphins|m|orcinus_orca
+hyene,hyena|une hyène|hyènes|a hyena|hyenas|f|crocuta_crocuta proteles_cristata
+mesange,tit|une mésange|mésanges|a tit|tits|f|parus_major poecile_atricapillus`.split('\n').map(x=>{const q=x.split('|');return {mots:q[0].split(','),fr:[q[1],q[2]],en:[q[3],q[4]],g:q[5][0],auto:q[5][1]==='~',ids:q[6].split(' ')};});
+const NOMS=Object.fromEntries(`phascolarctos_cinereus:koala
+vicugna_pacos:alpaga,alpaca
+felis_catus:chat,cat
+canis_familiaris:chien,dog
+equus_caballus:cheval,horse,poney
+mus_musculus:souris,mouse
+mungos_mungo:mangouste,mongoose
+alces_alces:elan,orignal,moose
+ailuropoda_melanoleuca:panda
+castor_canadensis:castor,beaver
+erinaceus_europaeus:herisson,hedgehog
+panthera_pardus:leopard,panthere
+nycticebus_coucang:loris
+notamacropus_eugenii:wallaby
+lynx_lynx:lynx
+gallus_gallus:coq,poule,chicken,hen,rooster
+tyto_alba:effraie
+pandion_haliaetus:balbuzard,osprey
+erithacus_rubecula:rouge gorge,robin
+columba_livia:pigeon,dove
+larus_argentatus:goeland,gull,seagull
+passer_domesticus:moineau,sparrow
+corvus_corax:corbeau,raven
+ciconia_ciconia:cigogne,stork
+cacatua_galerita:cacatoes,cockatoo
+alligator_mississippiensis:alligator
+python_bivittatus:python
+thamnophis_sirtalis:couleuvre,garter snake
+agalychnis_callidryas:rainette,tree frog
+schistocerca_gregaria:criquet,locust
+cyprinus_carpio:carpe,carp
+coenobita_clypeatus:bernard l ermite,hermit crab
+patiria_miniata:etoile de mer,starfish,sea star
+latimeria_chalumnae:coelacanthe,coelacanth
+tachyglossus_aculeatus:echidne,echidna
 gorilla_gorilla:gorille,gorilla
 osphranter_rufus:kangourou,kangaroo
 hydrochoerus_hydrochaeris:cabiai
@@ -2741,6 +2783,9 @@ const SEA=window.SEA=(()=>{
       {id:'monodon_monoceros',size:1.5,f:[0,1],r:2.8,y:-.1,sp:-.11,anim:'swim'},
       {id:'physeter_macrocephalus',size:2.3,yw:0,r:2.45,y:-.75,sp:.07,wait:1},
       {id:'rhincodon_typus',size:2.0,yw:-90,r:2.75,y:.85,sp:-.09,wait:1},
+      {id:'chelonia_mydas',size:.75,yw:0,r:1.9,y:.45,sp:-.12,wait:1},
+      {id:'carcharodon_carcharias',size:1.45,yw:-35,r:2.75,y:-.4,sp:.14,wait:1},
+      {id:'cyprinus_carpio',size:.6,yw:10,r:1.15,y:.6,sp:-.18,wait:1},
       {id:'thunnus_thynnus',size:.8,f:[0,1],r:1.3,y:-1.25,sp:.3,anim:'Swim'},
       {id:'amphiprion_ocellaris',size:.38,f:[0,1],r:.7,y:.1,sp:.45},
       {id:'salmo_salar',size:.7,f:[0,1],r:2.5,y:.75,sp:-.2},
@@ -2765,6 +2810,7 @@ const SEA=window.SEA=(()=>{
       {id:'harpia_harpyja',size:.62,yw:0,perch:2,wait:1},
       {id:'alcedo_atthis',size:.55,yw:0,r:1.7,y:.75,sp:.28,bank:1,wait:1},
       {id:'apteryx_australis',size:.5,yw:180,r:2.1,sp:.04,walk:1,lag:2.6,wait:1},
+      {id:'dryocopus_pileatus',size:.72,yw:-90,r:2.7,sp:0,walk:1,wait:1},
       {id:'anas_platyrhynchos',size:.42,yw:0,r:1.15,sp:.05,walk:1,wait:1},
       {id:'gallus_gallus',size:.5,yw:-60,r:1.8,sp:-.05,walk:1,wait:1}]},
     land:{key:'sea_land',col:'#ffb066',ambient:'herd',ground:true,crea:[
@@ -2794,7 +2840,21 @@ const SEA=window.SEA=(()=>{
       {id:'varanus_komodoensis',size:0.85,yw:-90,r:1.85,sp:0.05,walk:1,wait:1},
       {id:'suricata_suricatta',size:0.4,yw:45,r:0.6,sp:0.03,walk:1,wait:1},
       {id:'pan_troglodytes',size:0.6,yw:80,r:1.25,sp:-0.03,walk:1,wait:1},
-      {id:'bradypus_variegatus',size:0.5,yw:0,r:2.3,sp:0.015,walk:1,wait:1}]},
+      {id:'bradypus_variegatus',size:0.5,yw:0,r:2.3,sp:0.015,walk:1,wait:1},
+      {id:'elephas_maximus',size:1.35,yw:0,r:2.6,sp:0.045,walk:1,wait:1},
+      {id:'equus_caballus',size:1.0,yw:-90,r:1.7,sp:-0.13,walk:1,wait:1},
+      {id:'alces_alces',size:1.1,yw:0,r:2.9,sp:0.04,walk:1,wait:1},
+      {id:'cervus_elaphus',size:0.95,yw:-5,r:2.2,sp:-0.07,walk:1,wait:1},
+      {id:'antilocapra_americana',size:0.7,yw:30,r:1.45,sp:0.17,walk:1,wait:1},
+      {id:'lynx_lynx',size:0.5,yw:0,r:2.75,sp:-0.08,walk:1,wait:1},
+      {id:'felis_catus',size:0.32,yw:0,r:0.8,sp:0.14,walk:1,wait:1},
+      {id:'canis_familiaris',size:0.5,yw:-10,r:1.2,sp:-0.15,walk:1,wait:1},
+      {id:'capra_hircus',size:0.6,yw:145,r:1.95,sp:0.06,walk:1,wait:1},
+      {id:'phascolarctos_cinereus',size:0.42,yw:-170,r:2.45,sp:0.008,walk:1,wait:1},
+      {id:'mus_musculus',size:0.2,yw:55,r:0.5,sp:0.2,walk:1,wait:1},
+      {id:'cynomys_gunnisoni',size:0.3,yw:0,r:0.95,sp:0.01,walk:1,wait:1},
+      {id:'rattus_norvegicus',size:0.26,yw:95,r:1.3,sp:0.02,walk:1,wait:1},
+      {id:'agalychnis_callidryas',size:0.24,yw:0,r:0.65,sp:-0.03,walk:1,wait:1}]},
     bugs:{key:'sea_bugs',col:'#d8f26a',ambient:'insects',ground:true,crea:[
       {id:'birgus_latro',size:1.1,f:[1,0],r:1.3,sp:.06,walk:1,side:1},
       {id:'apis_mellifera',size:.5,yw:0,r:1.7,y:-.3,sp:.35,bank:1,wait:1},
@@ -2991,7 +3051,10 @@ void main(){vec3 n=length(vN)>1e-5?normalize(vN):vec3(0.,0.,1.);float fr=pow(cla
     if(M.ambient==='herd'){M.herd=buildHerd(M);M.group.add(M.herd.mesh);}
     else if(M.ambient==='insects'){M.flock=buildFlock(M);M.group.add(M.flock.mesh);M.grass=buildGrass(M.col);M.group.add(M.grass);}
     else{M.flock=buildFlock(M);M.group.add(M.flock.mesh);}
-    M.crea.forEach((c,i)=>{c.a=byId[c.id];c.i=i;c.phase=(M===MODES.land?i*2.4:i*.83)+(c.lag||0);c.root=new THREE.Group();c.root.visible=false;M.group.add(c.root);if(found.has(c.id))charge(M,c);});
+    M.crea.forEach((c,i)=>{c.a=byId[c.id];c.i=i;c.phase=(M===MODES.land?i*2.4:i*.83)+(c.lag||0);c.root=new THREE.Group();c.root.visible=false;M.group.add(c.root);});
+    /* 20 créatures au plus (12 sur téléphone), tirées au sort à chaque visite ; celles que tu viens de trouver passent toujours */
+    {const L=M.crea.filter(c=>found.has(c.id)),max=innerWidth>860?20:12;if(L.length>max){for(let i=L.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[L[i],L[j]]=[L[j],L[i]];}L.slice(max).forEach(c=>c.repos=1);}}
+    M.crea.forEach(c=>{if(found.has(c.id)&&!c.repos)charge(M,c);});
     return M;}
   // un modèle n'est chargé, donc montré, qu'une fois l'animal découvert
   function charge(M,c){if(c.asked)return;c.asked=true;const i=c.i;
@@ -3070,7 +3133,7 @@ void main(){vec3 n=length(vN)>1e-5?normalize(vN):vec3(0.,0.,1.);float fr=pow(cla
     M.pmat.uniforms.uT.value=t;M.pmat.uniforms.uA.value=s;
     M.mats.forEach(m=>{m.uniforms.uTime.value=t;m.uniforms.uAlpha.value=(m.wireframe?.18-.06*m.uniforms.uGl.value:.95-.35*m.uniforms.uGl.value)*Math.pow(s,1.5);});
     if(M.T)stepTree(M.T,t,s);
-    M.crea.forEach((c,ci)=>{if(!c.ready){if(!c.asked&&found.has(c.id))charge(M,c);return;}c.mixer&&c.mixer.update(dt);c.root.visible=s>.05;
+    M.crea.forEach((c,ci)=>{if(!c.ready){if(!c.asked&&!c.repos&&found.has(c.id))charge(M,c);return;}c.mixer&&c.mixer.update(dt);c.root.visible=s>.05;
       // l'hologramme se stabilise en apparaissant
       {c.gl-=c.gl*Math.min(1,dt*2.6);if(c.gl<.005)c.gl=0;c.mats.forEach(m=>m.uniforms.uGl.value=c.gl);}
       if(c.perch!=null&&M.T){const sl=M.T.slots[c.perch%M.T.slots.length];c.root.position.copy(sl.p).multiplyScalar(s*TK);c.root.position.y+=GROUND;
@@ -3287,6 +3350,11 @@ document.getElementById('langBtn').onclick=()=>{LANG=LANG==='fr'?'en':'fr';store
 const help=document.getElementById('help');
 document.getElementById('helpBtn').onclick=()=>{help.style.display='grid';gsap.fromTo(help.querySelector('.page'),{y:20,opacity:0},{y:0,opacity:1,duration:.4});};
 document.getElementById('helpClose').onclick=()=>help.style.display='none';
+/* repartir de zéro : efface les découvertes, les éclats et la visite ; garde la langue et le son */
+{const Z=document.getElementById('zero'),no=document.getElementById('zeroNo');
+ document.getElementById('helpZero').onclick=()=>{document.getElementById('zeroT').textContent=t('zero_t').replace('{n}',found.size).replace('{s}',store.get('shards',0));Z.hidden=false;no.focus();};
+ no.onclick=()=>{Z.hidden=true;document.getElementById('helpZero').focus();};
+ document.getElementById('zeroYes').onclick=()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('ffa_')&&!['ffa_lang','ffa_sound','ffa_volMus','ffa_volSfx','ffa_spin'].includes(k)).forEach(k=>localStorage.removeItem(k));}catch(e){}location.reload();};}
 help.addEventListener('click',e=>{if(e.target===help)help.style.display='none';});
 const qEl=document.getElementById('q');let qT=null;
 qEl.addEventListener('input',()=>{clearTimeout(qT);qT=setTimeout(()=>{query=qEl.value.trim();renderList();},120);});
@@ -3294,7 +3362,7 @@ addEventListener('keydown',e=>{
   if(!opened){if(e.key==='Enter')openBook();return;}
   if(e.target===qEl){if(e.key==='Escape'){qEl.value='';query='';renderList();qEl.blur();}return;}
   if(e.target===gIn){if(e.key==='Escape')gIn.blur();return;}
-  if(e.key==='Escape'){if(help.style.display==='grid')help.style.display='none';else closeEntry();}
+  if(e.key==='Escape'){if(!document.getElementById('zero').hidden)document.getElementById('zeroNo').click();else if(help.style.display==='grid')help.style.display='none';else closeEntry();}
   else if(e.key==='ArrowRight')step(1);else if(e.key==='ArrowLeft')step(-1);
   else if(e.key==='/'){e.preventDefault();if(W<=860){HC.show();return;}qEl.focus();}
 });
